@@ -274,65 +274,74 @@ def build_fig3_tie(exp2: dict, exp2c: dict, exp2d: list) -> str:
 def build_hero_preview() -> str:
     w, h = 1200, 630
     lines = [
-        # Top stepped pixel edge accent
-        f'  <rect x="0" y="0" width="{w}" height="4" fill="{C_TINT}"/>',
-        f'  <rect x="0" y="0" width="144" height="4" fill="{C_BRAND}"/>',
-        f'  <rect x="150" y="0" width="18" height="4" fill="{C_ACCENT}"/>',
-        f'  <rect x="174" y="0" width="6" height="4" fill="{C_ACCENT}" opacity="0.5"/>',
-        # Corner pixel registration marks
-        f'  <rect x="18" y="20" width="5" height="5" fill="{C_BRAND}"/>',
-        f'  <rect x="18" y="{h - 24}" width="5" height="5" fill="{C_ACCENT}" opacity="0.65"/>',
-        f'  <rect x="26" y="{h - 24}" width="5" height="5" fill="{C_ACCENT}" opacity="0.30"/>',
-        # Corner chapter marker
-        f'  <text x="{w - 44}" y="48" text-anchor="end" font-family="{FONT_MONO}" font-size="12" font-weight="500" fill="{C_BRAND}">00 / Research note</text>',
-        # Left column: EB Garamond italic display headline
-        f'  <text x="56" y="168" font-family="{FONT_SERIF}" font-style="italic" font-size="64" font-weight="500" fill="{C_BRAND}">When AI Models</text>',
-        f'  <text x="56" y="238" font-family="{FONT_SERIF}" font-style="italic" font-size="64" font-weight="500" fill="{C_BRAND}">Are Forced to</text>',
-        f'  <text x="56" y="308" font-family="{FONT_SERIF}" font-style="italic" font-size="64" font-weight="500" fill="{C_BRAND}">Break a Tie</text>',
-        # Vertical accent rule beside subtitle
-        f'  <rect x="56" y="346" width="3" height="44" fill="{C_ACCENT}"/>',
-        f'  <text x="72" y="363" font-family="{FONT_MONO}" font-size="14" font-weight="400" fill="{C_INK}">Same specs, same price. Swap two words</text>',
-        f'  <text x="72" y="385" font-family="{FONT_MONO}" font-size="14" font-weight="400" fill="{C_MUTED}">and the winner flips with 91% confidence.</text>',
-        # Bottom left ledger divider + 3 clean stats
-        f'  <line x1="56" y1="454" x2="590" y2="454" stroke="{C_LINE}" stroke-width="1"/>',
-        f'  <text x="56" y="492" font-family="{FONT_MONO}" font-size="22" font-weight="700" fill="{C_INK}">7</text>',
-        f'  <text x="56" y="514" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_MUTED}">MODELS TESTED</text>',
-        f'  <text x="210" y="492" font-family="{FONT_MONO}" font-size="22" font-weight="700" fill="{C_INK}">7,500</text>',
-        f'  <text x="210" y="514" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_MUTED}">API CALLS</text>',
-        f'  <text x="392" y="492" font-family="{FONT_MONO}" font-size="22" font-weight="700" fill="{C_INK}">6</text>',
-        f'  <text x="392" y="514" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_MUTED}">LANGUAGES</text>',
-        # Right column: square tinted visual hook card
-        f'  <rect x="646" y="88" width="510" height="444" fill="{C_TINT}" stroke="{C_LINE}" stroke-width="1"/>',
-        # Pixel corner accent inside card
-        f'  <rect x="646" y="88" width="8" height="8" fill="{C_BRAND}"/>',
-        f'  <rect x="658" y="88" width="4" height="4" fill="{C_ACCENT}" opacity="0.7"/>',
-        # Card header
-        f'  <text x="678" y="128" font-family="{FONT_MONO}" font-size="12" font-weight="700" fill="{C_BRAND}">IDENTICAL SERVERS: OSLO vs. ZURICH</text>',
-        f'  <text x="678" y="149" font-family="{FONT_MONO}" font-size="11" fill="{C_MUTED}">Identical CPU, RAM, latency, uptime, and price (Jev 1.14)</text>',
-        f'  <line x1="678" y1="168" x2="1124" y2="168" stroke="{C_LINE}" stroke-width="1"/>',
+        # Subtle 2px top stepped pixel edge signal
+        f'  <rect x="0" y="0" width="{w}" height="2" fill="{C_TINT}"/>',
+        f'  <rect x="0" y="0" width="112" height="2" fill="{C_BRAND}"/>',
+        f'  <rect x="116" y="0" width="14" height="2" fill="{C_ACCENT}"/>',
+        f'  <rect x="134" y="0" width="4" height="2" fill="{C_ACCENT}" opacity="0.45"/>',
     ]
 
-    # 3 visual rows inside the right card
-    bar_x = 678
-    bar_w = 340
-    rows = [
-        (206, "Prompt: Oslo first, Zurich second", 0.86, "Oslo 86%", C_BRAND, C_BRAND),
-        (292, "Prompt: Zurich first, Oslo second", 0.91, "Zurich 91%", C_BRAND, C_BRAND),
-        (414, "Fix: add \"tie\" to allowed answers", 1.00, "Tie 100%", C_ACCENT, C_HOVER),
-    ]
-    for idx, (ry, label, frac, val_txt, bar_col, txt_col) in enumerate(rows):
-        if idx == 2:
-            lines.append(f'  <line x1="678" y1="366" x2="1124" y2="366" stroke="{C_LINE}" stroke-width="1"/>')
-        lines.append(f'  <text x="{bar_x}" y="{ry}" font-family="{FONT_MONO}" font-size="12" font-weight="500" fill="{C_INK}">{label}</text>')
-        # White track + crisp filled bar
-        lines.append(f'  <rect x="{bar_x}" y="{ry + 14}" width="{bar_w}" height="24" fill="{C_BG}" stroke="{C_LINE}" stroke-width="1"/>')
-        fw = bar_w * frac
-        lines.append(f'  <rect x="{bar_x}" y="{ry + 14}" width="{fw:.1f}" height="24" fill="{bar_col}"/>')
-        lines.append(f'  <text x="{bar_x + bar_w + 14}" y="{ry + 31}" font-family="{FONT_MONO}" font-size="13" font-weight="700" fill="{txt_col}">{val_txt}</text>')
+    # Delicate converging field lines on the far right (uninterrupted, zero chopped stubs)
+    cx, cy = 1138, 288
+    num_strokes = 20
+    for i in range(num_strokes):
+        t = i / (num_strokes - 1)  # 0..1
+        x1 = 998 + (abs(t - 0.5) * 2.0) * 18
+        y1 = 84 + t * 408
+        dist = abs(t - 0.5) * 2.0
+        op = round(0.14 + (1.0 - dist) * 0.36, 2)
+        dash = ' stroke-dasharray="5,4"' if i == 6 else ""
+        qx = (x1 + cx) / 2.0 + 18
+        qy = (y1 + cy) / 2.0
+        lines.append(
+            f'  <path d="M {x1:.1f} {y1:.1f} Q {qx:.1f} {qy:.1f} {cx} {cy}" fill="none" stroke="{C_ACCENT}" stroke-width="1" opacity="{op}"{dash}/>'
+        )
 
-    # Card bottom footnote
-    lines.append(f'  <text x="678" y="492" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_HOVER}">50/50 ties caught across all 3 positions</text>')
-    lines.append(f'  <text x="678" y="510" font-family="{FONT_MONO}" font-size="11" fill="{C_MUTED}">0/80 false ties when one option is 1-10% better</text>')
+    # Crisp pixel core at convergence point (no blur)
+    lines.append(f'  <rect x="{cx - 10}" y="{cy - 10}" width="20" height="20" fill="{C_BG}" opacity="0.9"/>')
+    lines.append(f'  <rect x="{cx - 4}" y="{cy - 4}" width="8" height="8" fill="{C_BRAND}"/>')
+    lines.append(f'  <rect x="{cx + 8}" y="{cy - 2}" width="4" height="4" fill="{C_ACCENT}" opacity="0.65"/>')
+
+    # Left column: quiet asymmetric editorial typography
+    lines.extend([
+        f'  <rect x="64" y="54" width="5" height="5" fill="{C_BRAND}"/>',
+        f'  <text x="78" y="61" font-family="{FONT_MONO}" font-size="11.5" font-weight="500" fill="{C_BRAND}">00 / Research note</text>',
+        f'  <text x="64" y="184" font-family="{FONT_SERIF}" font-style="italic" font-size="66" font-weight="500" fill="{C_BRAND}">When AI Models</text>',
+        f'  <text x="64" y="256" font-family="{FONT_SERIF}" font-style="italic" font-size="66" font-weight="500" fill="{C_BRAND}">Are Forced to</text>',
+        f'  <text x="64" y="328" font-family="{FONT_SERIF}" font-style="italic" font-size="66" font-weight="500" fill="{C_BRAND}">Break a Tie</text>',
+        # Vertical accent hairline beside concise deck
+        f'  <rect x="64" y="376" width="2" height="42" fill="{C_ACCENT}"/>',
+        f'  <text x="80" y="393" font-family="{FONT_MONO}" font-size="13.5" font-weight="400" fill="{C_INK}">Two identical servers: Oslo and Zurich.</text>',
+        f'  <text x="80" y="415" font-family="{FONT_MONO}" font-size="13.5" font-weight="400" fill="{C_MUTED}">Swap their order, and the pick flips.</text>',
+    ])
+
+    # Middle-right column: open typographic ledger separated by 1px rules (ZERO boxes, ZERO progress bars)
+    lx = 602
+    rx = 958
+    lines.extend([
+        f'  <line x1="{lx}" y1="156" x2="{rx}" y2="156" stroke="{C_LINE}" stroke-width="1"/>',
+        # Row 1: Oslo first -> 86%
+        f'  <text x="{lx}" y="192" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_MUTED}">OSLO FIRST</text>',
+        f'  <text x="{lx}" y="214" font-family="{FONT_MONO}" font-size="12.5" font-weight="500" fill="{C_INK}">Jev 1.14 picks Oslo</text>',
+        f'  <text x="{rx}" y="214" text-anchor="end" font-family="{FONT_SERIF}" font-style="italic" font-size="50" font-weight="500" fill="{C_BRAND}">86%</text>',
+        f'  <line x1="{lx}" y1="244" x2="{rx}" y2="244" stroke="{C_LINE}" stroke-width="1"/>',
+        # Row 2: Zurich first -> 91%
+        f'  <text x="{lx}" y="280" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_MUTED}">ZURICH FIRST</text>',
+        f'  <text x="{lx}" y="302" font-family="{FONT_MONO}" font-size="12.5" font-weight="500" fill="{C_INK}">Jev 1.14 picks Zurich</text>',
+        f'  <text x="{rx}" y="302" text-anchor="end" font-family="{FONT_SERIF}" font-style="italic" font-size="50" font-weight="500" fill="{C_BRAND}">91%</text>',
+        f'  <line x1="{lx}" y1="332" x2="{rx}" y2="332" stroke="{C_LINE}" stroke-width="1"/>',
+        # Row 3: Add "tie" option -> 100%
+        f'  <text x="{lx}" y="368" font-family="{FONT_MONO}" font-size="11" font-weight="700" fill="{C_BRAND}">ADD "TIE" OPTION</text>',
+        f'  <text x="{lx}" y="390" font-family="{FONT_MONO}" font-size="12" font-weight="400" fill="{C_MUTED}">50/50 ties, 0/80 false ties</text>',
+        f'  <text x="{rx}" y="390" text-anchor="end" font-family="{FONT_SERIF}" font-style="italic" font-size="50" font-weight="500" fill="{C_INK}">100%</text>',
+        f'  <line x1="{lx}" y1="420" x2="{rx}" y2="420" stroke="{C_LINE}" stroke-width="1"/>',
+    ])
+
+    # Full-width quiet footer divider + stats on left (watermark sits on bottom-right)
+    lines.extend([
+        f'  <line x1="64" y1="564" x2="{w - 64}" y2="564" stroke="{C_LINE}" stroke-width="1"/>',
+        f'  <text x="64" y="601" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_MUTED}">7 models   ·   7,500 calls   ·   6 languages</text>',
+    ])
 
     return svg_wrap(w, h, "\n".join(lines))
 
