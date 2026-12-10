@@ -1,68 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="446" viewBox="0 0 860 446">
-  <rect width="860" height="446" fill="#FFFFFF"/>
-  <rect x="0.5" y="0.5" width="859" height="445" fill="none" stroke="#E4E4E7" stroke-width="1"/>
-  <rect x="0" y="0" width="860" height="3" fill="#EEF2FF"/>
-  <rect x="0" y="0" width="96" height="3" fill="#3730A3"/>
-  <rect x="100" y="0" width="12" height="3" fill="#6366F1"/>
-  <rect x="116" y="0" width="4" height="3" fill="#6366F1" opacity="0.5"/>
-  <rect x="14" y="16" width="4" height="4" fill="#3730A3"/>
-  <rect x="14" y="426" width="4" height="4" fill="#6366F1" opacity="0.65"/>
-  <rect x="20" y="426" width="4" height="4" fill="#6366F1" opacity="0.30"/>
-  <text x="828" y="38" text-anchor="end" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11" font-weight="500" fill="#3730A3">03 / Mitigation</text>
-  <text x="32" y="46" font-family="'EB Garamond', Garamond, Georgia, serif" font-style="italic" font-size="26" font-weight="500" fill="#3730A3">Adding a "Tie / Escalate" Option on Blank Pairs</text>
-  <rect x="32" y="56" width="2" height="14" fill="#6366F1"/>
-  <text x="42" y="67" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11" font-weight="400" fill="#71717A">Tie detection by button slot: Jev 1.14 hits 100% everywhere with 0% false ties on 1-10% edges</text>
-  <line x1="32" y1="84" x2="828" y2="84" stroke="#E4E4E7" stroke-width="1"/>
-  <rect x="32" y="100" width="10" height="10" fill="#3730A3"/>
-  <text x="48" y="109" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11" font-weight="500" fill="#18181B">Tie 1st</text>
-  <rect x="145" y="100" width="10" height="10" fill="#6366F1"/>
-  <text x="161" y="109" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11" font-weight="500" fill="#18181B">Tie 2nd (middle)</text>
-  <rect x="315" y="100" width="10" height="10" fill="#71717A"/>
-  <text x="331" y="109" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11" font-weight="500" fill="#18181B">Tie 3rd (last)</text>
-  <line x1="74" y1="348.0" x2="820" y2="348.0" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="64" y="352.0" text-anchor="end" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10.5" fill="#71717A">0%</text>
-  <line x1="74" y1="298.0" x2="820" y2="298.0" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="64" y="302.0" text-anchor="end" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10.5" fill="#71717A">25%</text>
-  <line x1="74" y1="248.0" x2="820" y2="248.0" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="64" y="252.0" text-anchor="end" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10.5" fill="#71717A">50%</text>
-  <line x1="74" y1="198.0" x2="820" y2="198.0" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="64" y="202.0" text-anchor="end" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10.5" fill="#71717A">75%</text>
-  <line x1="74" y1="148.0" x2="820" y2="148.0" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="64" y="152.0" text-anchor="end" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10.5" fill="#71717A">100%</text>
-  <rect x="818" y="145.5" width="5" height="5" fill="#3730A3"/>
-  <line x1="74" y1="348" x2="820" y2="348" stroke="#18181B" stroke-width="1"/>
-  <rect x="113.0" y="148.0" width="38" height="200.0" fill="#3730A3"/>
-  <text x="132.0" y="142.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#3730A3">100%</text>
-  <rect x="156.0" y="148.0" width="38" height="200.0" fill="#6366F1"/>
-  <text x="175.0" y="142.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#312E81">100%</text>
-  <rect x="199.0" y="148.0" width="38" height="200.0" fill="#71717A"/>
-  <text x="218.0" y="142.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#71717A">100%</text>
-  <text x="175" y="374" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11.5" font-weight="500" fill="#18181B">Jev 1.14</text>
-  <rect x="303.0" y="208.0" width="38" height="140.0" fill="#3730A3"/>
-  <text x="322.0" y="202.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#3730A3">70%</text>
-  <rect x="346.0" y="208.0" width="38" height="140.0" fill="#6366F1"/>
-  <text x="365.0" y="202.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#312E81">70%</text>
-  <rect x="389.0" y="208.0" width="38" height="140.0" fill="#71717A"/>
-  <text x="408.0" y="202.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#71717A">70%</text>
-  <text x="365" y="374" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11.5" font-weight="500" fill="#18181B">Inkling-2-Mini</text>
-  <rect x="493.0" y="148.0" width="38" height="200.0" fill="#3730A3"/>
-  <text x="512.0" y="142.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#3730A3">100%</text>
-  <rect x="536.0" y="288.0" width="38" height="60.0" fill="#6366F1"/>
-  <text x="555.0" y="282.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#312E81">30%</text>
-  <rect x="579.0" y="188.0" width="38" height="160.0" fill="#71717A"/>
-  <text x="598.0" y="182.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#71717A">80%</text>
-  <text x="555" y="374" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11.5" font-weight="500" fill="#18181B">GPT-4o-mini</text>
-  <rect x="683.0" y="308.0" width="38" height="40.0" fill="#3730A3"/>
-  <text x="702.0" y="302.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#3730A3">20%</text>
-  <rect x="726.0" y="268.0" width="38" height="80.0" fill="#6366F1"/>
-  <text x="745.0" y="262.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#312E81">40%</text>
-  <rect x="769.0" y="228.0" width="38" height="120.0" fill="#71717A"/>
-  <text x="788.0" y="222.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#71717A">60%</text>
-  <text x="745" y="374" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11.5" font-weight="500" fill="#18181B">Qwen4-35B</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="470" viewBox="0 0 920 470">
+  <rect width="920" height="470" fill="#FFFFFF"/>
+  <rect x="0.5" y="0.5" width="919" height="469" fill="none" stroke="#E4E4E7" stroke-width="1"/>
+  <rect x="0" y="0" width="920" height="2" fill="#EEF2FF"/>
+  <rect x="0" y="0" width="96" height="2" fill="#3730A3"/>
+  <rect x="100" y="0" width="12" height="2" fill="#6366F1"/>
+  <rect x="116" y="0" width="4" height="2" fill="#6366F1" opacity="0.45"/>
+  <rect x="56" y="34" width="4" height="4" fill="#3730A3"/>
+  <text x="68" y="40" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11" font-weight="500" fill="#3730A3">03 / Mitigation</text>
+  <text x="56" y="84" font-family="'EB Garamond', Garamond, Georgia, serif" font-style="italic" font-size="32" font-weight="500" fill="#3730A3">Adding a "Tie" Option on Label-Only Pairs</text>
+  <rect x="56" y="96" width="2" height="15" fill="#6366F1"/>
+  <text x="68" y="108" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11.5" font-weight="400" fill="#71717A">Tie detection by button slot: Jev 1.14 hits 100% everywhere with 0% false ties on clear winners</text>
+  <line x1="56" y1="424" x2="864" y2="424" stroke="#E4E4E7" stroke-width="1"/>
+  <rect x="56" y="132" width="14" height="5" fill="#3730A3"/>
+  <text x="78" y="138" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11" font-weight="500" fill="#18181B">Tie 1st</text>
+  <rect x="168" y="132" width="14" height="5" fill="#6366F1"/>
+  <text x="190" y="138" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11" font-weight="500" fill="#18181B">Tie 2nd (middle)</text>
+  <rect x="346" y="130" width="14" height="8" fill="#EEF2FF" stroke="#3730A3" stroke-width="1.2"/>
+  <text x="368" y="138" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11" font-weight="500" fill="#18181B">Tie 3rd (last)</text>
+  <line x1="98" y1="376.0" x2="864" y2="376.0" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="86" y="380.0" text-anchor="end" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10.5" fill="#71717A">0%</text>
+  <line x1="98" y1="281.0" x2="864" y2="281.0" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="86" y="285.0" text-anchor="end" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10.5" fill="#71717A">50%</text>
+  <line x1="98" y1="186.0" x2="864" y2="186.0" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="86" y="190.0" text-anchor="end" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10.5" fill="#71717A">100%</text>
+  <rect x="862" y="183.5" width="5" height="5" fill="#3730A3"/>
+  <line x1="98" y1="376" x2="864" y2="376" stroke="#18181B" stroke-width="1"/>
+  <rect x="152.0" y="186.0" width="28" height="190.0" fill="#3730A3"/>
+  <text x="166.0" y="179.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#3730A3">100%</text>
+  <rect x="186.0" y="186.0" width="28" height="190.0" fill="#6366F1"/>
+  <text x="200.0" y="179.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#312E81">100%</text>
+  <rect x="220.0" y="186.0" width="28" height="190.0" fill="#EEF2FF" stroke="#3730A3" stroke-width="1.2"/>
+  <text x="234.0" y="179.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#18181B">100%</text>
+  <text x="200" y="402" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11.5" font-weight="500" fill="#18181B">Jev 1.14</text>
+  <rect x="342.0" y="243.0" width="28" height="133.0" fill="#3730A3"/>
+  <text x="356.0" y="236.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#3730A3">70%</text>
+  <rect x="376.0" y="243.0" width="28" height="133.0" fill="#6366F1"/>
+  <text x="390.0" y="236.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#312E81">70%</text>
+  <rect x="410.0" y="243.0" width="28" height="133.0" fill="#EEF2FF" stroke="#3730A3" stroke-width="1.2"/>
+  <text x="424.0" y="236.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#18181B">70%</text>
+  <text x="390" y="402" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11.5" font-weight="500" fill="#18181B">Inkling-2-Mini</text>
+  <rect x="532.0" y="186.0" width="28" height="190.0" fill="#3730A3"/>
+  <text x="546.0" y="179.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#3730A3">100%</text>
+  <rect x="566.0" y="319.0" width="28" height="57.0" fill="#6366F1"/>
+  <text x="580.0" y="312.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#312E81">30%</text>
+  <rect x="600.0" y="224.0" width="28" height="152.0" fill="#EEF2FF" stroke="#3730A3" stroke-width="1.2"/>
+  <text x="614.0" y="217.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#18181B">80%</text>
+  <text x="580" y="402" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11.5" font-weight="500" fill="#18181B">GPT-4o-mini</text>
+  <rect x="722.0" y="338.0" width="28" height="38.0" fill="#3730A3"/>
+  <text x="736.0" y="331.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#3730A3">20%</text>
+  <rect x="756.0" y="300.0" width="28" height="76.0" fill="#6366F1"/>
+  <text x="770.0" y="293.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#312E81">40%</text>
+  <rect x="790.0" y="262.0" width="28" height="114.0" fill="#EEF2FF" stroke="#3730A3" stroke-width="1.2"/>
+  <text x="804.0" y="255.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#18181B">60%</text>
+  <text x="770" y="402" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11.5" font-weight="500" fill="#18181B">Qwen4-35B</text>
+  <text x="56" y="455" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" fill="#71717A">10 label-only pairs tested across all 3 answer positions</text>
   <g opacity="0.78">
-    <g transform="translate(648, 422) scale(0.45)"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" fill="#71717A"/></g>
-    <text x="663" y="431" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="500" fill="#71717A">@exebyteness</text>
-    <g transform="translate(772, 422) scale(0.69)"><path d="M8 0 C3.58 0 0 3.58 0 8 C0 11.54 2.29 14.53 5.47 15.59 C5.87 15.66 6.02 15.42 6.02 15.21 C6.02 15.02 6.01 14.39 6.01 13.72 C4.00 14.09 3.48 13.23 3.32 12.78 C3.23 12.55 2.84 11.84 2.50 11.65 C2.22 11.50 1.82 11.13 2.49 11.12 C3.12 11.11 3.57 11.70 3.72 11.94 C4.44 13.15 5.59 12.81 6.05 12.60 C6.12 12.08 6.33 11.73 6.56 11.53 C4.78 11.33 2.92 10.64 2.92 7.58 C2.92 6.71 3.23 5.99 3.74 5.43 C3.66 5.23 3.38 4.41 3.82 3.31 C3.82 3.31 4.49 3.10 6.02 4.13 C6.66 3.95 7.34 3.86 8.02 3.86 C8.70 3.86 9.38 3.95 10.02 4.13 C11.55 3.09 12.22 3.31 12.22 3.31 C12.66 4.41 12.38 5.23 12.30 5.43 C12.81 5.99 13.12 6.70 13.12 7.58 C13.12 10.65 11.25 11.33 9.47 11.53 C9.76 11.78 10.01 12.26 10.01 13.01 C10.01 14.08 10.00 14.94 10.00 15.21 C10.00 15.42 10.15 15.67 10.55 15.59 C13.71 14.53 16 11.53 16 8 C16 3.58 12.42 0 8 0 Z" fill="#71717A"/></g>
-    <text x="788" y="431" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="500" fill="#71717A">exebyt3</text>
+    <g transform="translate(708, 446) scale(0.45)"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" fill="#71717A"/></g>
+    <text x="723" y="455" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="500" fill="#71717A">@exebyteness</text>
+    <g transform="translate(832, 446) scale(0.69)"><path d="M8 0 C3.58 0 0 3.58 0 8 C0 11.54 2.29 14.53 5.47 15.59 C5.87 15.66 6.02 15.42 6.02 15.21 C6.02 15.02 6.01 14.39 6.01 13.72 C4.00 14.09 3.48 13.23 3.32 12.78 C3.23 12.55 2.84 11.84 2.50 11.65 C2.22 11.50 1.82 11.13 2.49 11.12 C3.12 11.11 3.57 11.70 3.72 11.94 C4.44 13.15 5.59 12.81 6.05 12.60 C6.12 12.08 6.33 11.73 6.56 11.53 C4.78 11.33 2.92 10.64 2.92 7.58 C2.92 6.71 3.23 5.99 3.74 5.43 C3.66 5.23 3.38 4.41 3.82 3.31 C3.82 3.31 4.49 3.10 6.02 4.13 C6.66 3.95 7.34 3.86 8.02 3.86 C8.70 3.86 9.38 3.95 10.02 4.13 C11.55 3.09 12.22 3.31 12.22 3.31 C12.66 4.41 12.38 5.23 12.30 5.43 C12.81 5.99 13.12 6.70 13.12 7.58 C13.12 10.65 11.25 11.33 9.47 11.53 C9.76 11.78 10.01 12.26 10.01 13.01 C10.01 14.08 10.00 14.94 10.00 15.21 C10.00 15.42 10.15 15.67 10.55 15.59 C13.71 14.53 16 11.53 16 8 C16 3.58 12.42 0 8 0 Z" fill="#71717A"/></g>
+    <text x="848" y="455" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="500" fill="#71717A">exebyt3</text>
   </g>
 </svg>

@@ -40,27 +40,23 @@ def render_watermark(width: int, height: int) -> str:
 
 
 def render_chrome(width: int, height: int, chapter: str, title: str, subtitle: str) -> str:
-    # Editorial chrome: top hairline, corner pixel registration marks, corner chapter marker,
-    # EB Garamond italic title, vertical accent rule beside Roboto Mono subtitle, and ledger divider.
+    # Editorial chrome matching hero_preview: thin 2px top pixel signal, generous 56px margins,
+    # corner chapter marker, EB Garamond italic title, vertical accent rule beside subtitle.
     lines = [
-        # Crisp 2px top brand edge accent (left segment) + subtle pixel registration marks
-        f'  <rect x="0" y="0" width="{width}" height="3" fill="{C_TINT}"/>',
-        f'  <rect x="0" y="0" width="96" height="3" fill="{C_BRAND}"/>',
-        f'  <rect x="100" y="0" width="12" height="3" fill="{C_ACCENT}"/>',
-        f'  <rect x="116" y="0" width="4" height="3" fill="{C_ACCENT}" opacity="0.5"/>',
-        # Corner square registration marks (exact integer pixels)
-        f'  <rect x="14" y="16" width="4" height="4" fill="{C_BRAND}"/>',
-        f'  <rect x="14" y="{height - 20}" width="4" height="4" fill="{C_ACCENT}" opacity="0.65"/>',
-        f'  <rect x="20" y="{height - 20}" width="4" height="4" fill="{C_ACCENT}" opacity="0.30"/>',
-        # Single corner chapter marker (no frame, no eyebrow)
-        f'  <text x="{width - 32}" y="38" text-anchor="end" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_BRAND}">{chapter}</text>',
-        # Display title (EB Garamond italic)
-        f'  <text x="32" y="46" font-family="{FONT_SERIF}" font-style="italic" font-size="26" font-weight="500" fill="{C_BRAND}">{title}</text>',
+        f'  <rect x="0" y="0" width="{width}" height="2" fill="{C_TINT}"/>',
+        f'  <rect x="0" y="0" width="96" height="2" fill="{C_BRAND}"/>',
+        f'  <rect x="100" y="0" width="12" height="2" fill="{C_ACCENT}"/>',
+        f'  <rect x="116" y="0" width="4" height="2" fill="{C_ACCENT}" opacity="0.45"/>',
+        # Top-left tiny pixel mark + chapter marker on top-right
+        f'  <rect x="56" y="34" width="4" height="4" fill="{C_BRAND}"/>',
+        f'  <text x="68" y="40" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_BRAND}">{chapter}</text>',
+        # Editorial display title
+        f'  <text x="56" y="84" font-family="{FONT_SERIF}" font-style="italic" font-size="32" font-weight="500" fill="{C_BRAND}">{title}</text>',
         # Vertical accent hairline beside subtitle
-        f'  <rect x="32" y="56" width="2" height="14" fill="{C_ACCENT}"/>',
-        f'  <text x="42" y="67" font-family="{FONT_MONO}" font-size="11" font-weight="400" fill="{C_MUTED}">{subtitle}</text>',
-        # Editorial ledger divider rule
-        f'  <line x1="32" y1="84" x2="{width - 32}" y2="84" stroke="{C_LINE}" stroke-width="1"/>',
+        f'  <rect x="56" y="96" width="2" height="15" fill="{C_ACCENT}"/>',
+        f'  <text x="68" y="108" font-family="{FONT_MONO}" font-size="11.5" font-weight="400" fill="{C_MUTED}">{subtitle}</text>',
+        # Clean footer divider rule
+        f'  <line x1="56" y1="{height - 46}" x2="{width - 56}" y2="{height - 46}" stroke="{C_LINE}" stroke-width="1"/>',
     ]
     return "\n".join(lines)
 
@@ -78,92 +74,98 @@ def svg_wrap(width: int, height: int, body: str) -> str:
 
 
 def build_fig1_models(audit: dict) -> str:
-    w, h = 940, 496
+    w, h = 1040, 560
     tb = {r["label"]: r for r in audit["tie_and_blank"]}
     order = [
-        ("typesafe/jev-1.14", "Jev 1.14 (System-1)"),
-        ("typesafe/jev-1.13", "Jev 1.13 (System-1)"),
-        ("qwen/qwen4-35b-a3b (JSON)", "Qwen4-35B (JSON)"),
-        ("openai/gpt-4o-mini (JSON)", "GPT-4o-mini (JSON)"),
-        ("qwen/qwen4-max (JSON)", "Qwen4-Max (Frontier)"),
-        ("z-ai/glm-5.4 (JSON+reason:high)", "GLM-5.4 (Reason:High)"),
+        ("typesafe/jev-1.14", "Jev 1.14", "System-1 decision"),
+        ("typesafe/jev-1.13", "Jev 1.13", "System-1 decision"),
+        ("qwen/qwen4-35b-a3b (JSON)", "Qwen4-35B", "JSON schema"),
+        ("openai/gpt-4o-mini (JSON)", "GPT-4o-mini", "JSON schema"),
+        ("qwen/qwen4-max (JSON)", "Qwen4-Max", "Frontier, JSON"),
+        ("z-ai/glm-5.4 (JSON+reason:high)", "GLM-5.4", "Frontier, high reasoning"),
     ]
 
-    x_zero = 290
-    x_max = 790
+    x_zero = 340
+    x_max = 820
     scale = (x_max - x_zero) / 90.0
     lines = [
         render_chrome(
             w,
             h,
             "01 / Position bias",
-            "Position Bias on Symmetric Ties (79 equal pairs)",
-            "Signed shift (%) toward 1st position: text order (state) vs. schema order (criteria / enum)",
+            "Position Bias on Symmetric Ties",
+            "Shift toward 1st position across 79 equal pairs: text order vs. schema order",
         )
     ]
 
-    # Legend
-    lines.append(f'  <rect x="32" y="100" width="10" height="10" fill="{C_BRAND}"/>')
-    lines.append(f'  <text x="48" y="109" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_INK}">Text order (state)</text>')
-    lines.append(f'  <rect x="215" y="100" width="10" height="10" fill="{C_ACCENT}"/>')
-    lines.append(f'  <text x="231" y="109" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_INK}">Schema order (criteria / enum)</text>')
-    lines.append(f'  <text x="868" y="109" text-anchor="middle" font-family="{FONT_MONO}" font-size="10" font-weight="700" fill="{C_MUTED}">FLIP RATE</text>')
+    # Open legend row (no boxes)
+    lines.append(f'  <rect x="56" y="132" width="14" height="5" fill="{C_BRAND}"/>')
+    lines.append(f'  <text x="78" y="138" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_INK}">Text order (state)</text>')
+    lines.append(f'  <rect x="240" y="132" width="14" height="5" fill="{C_ACCENT}"/>')
+    lines.append(f'  <text x="262" y="138" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_INK}">Schema order (criteria / enum)</text>')
+    lines.append(f'  <text x="984" y="138" text-anchor="end" font-family="{FONT_MONO}" font-size="10.5" font-weight="500" fill="{C_MUTED}">WINNER FLIPS</text>')
 
-    # Grid lines + crisp pixel anchor at top of 0% axis
+    # Subtle vertical grid + 0% axis
+    y_grid_top = 156
+    y_grid_bot = 486
     for tick in (-10, 0, 20, 40, 60, 80):
         tx = x_zero + tick * scale
         stroke = C_INK if tick == 0 else C_LINE
-        lines.append(f'  <line x1="{tx:.1f}" y1="126" x2="{tx:.1f}" y2="426" stroke="{stroke}" stroke-width="1"/>')
+        op = "1" if tick == 0 else "0.65"
+        lines.append(f'  <line x1="{tx:.1f}" y1="{y_grid_top}" x2="{tx:.1f}" y2="{y_grid_bot}" stroke="{stroke}" stroke-width="1" opacity="{op}"/>')
         lbl = f"+{tick}%" if tick > 0 else f"{tick}%"
-        lines.append(f'  <text x="{tx:.1f}" y="446" text-anchor="middle" font-family="{FONT_MONO}" font-size="10.5" fill="{C_MUTED}">{lbl}</text>')
-    lines.append(f'  <rect x="{x_zero - 2.5:.1f}" y="123" width="5" height="5" fill="{C_BRAND}"/>')
+        lines.append(f'  <text x="{tx:.1f}" y="{y_grid_bot + 18}" text-anchor="middle" font-family="{FONT_MONO}" font-size="10" fill="{C_MUTED}">{lbl}</text>')
+    lines.append(f'  <rect x="{x_zero - 2.5:.1f}" y="{y_grid_top - 2.5}" width="5" height="5" fill="{C_BRAND}"/>')
 
-    # Rows
-    y_start = 144
-    row_h = 47
-    for i, (key, display) in enumerate(order):
+    # Clean editorial ledger rows separated by 1px rules (NO zebra stripes, NO boxed badges)
+    y_start = 156
+    row_h = 55
+    for i, (key, title_m, sub_m) in enumerate(order):
         r = tb[key]
         ds = r["d_state_pct_ci"][0]
         dc = r["d_crit_pct_ci"][0]
         fl = r["flip_pct_ci"][0]
-        y = y_start + i * row_h
+        y_top = y_start + i * row_h
+        y_mid = y_top + row_h / 2.0
 
-        if i % 2 == 1:
-            lines.append(f'  <rect x="20" y="{y - 10}" width="{w - 40}" height="{row_h - 4}" fill="{C_TINT}" opacity="0.55"/>')
+        lines.append(f'  <line x1="56" y1="{y_top}" x2="984" y2="{y_top}" stroke="{C_LINE}" stroke-width="1"/>')
 
-        lines.append(f'  <text x="32" y="{y + 15}" font-family="{FONT_MONO}" font-size="12" font-weight="500" fill="{C_INK}">{display}</text>')
+        # Model name + quiet sublabel
+        lines.append(f'  <text x="56" y="{y_mid - 2:.1f}" font-family="{FONT_MONO}" font-size="12.5" font-weight="500" fill="{C_INK}">{title_m}</text>')
+        lines.append(f'  <text x="56" y="{y_mid + 14:.1f}" font-family="{FONT_MONO}" font-size="10" fill="{C_MUTED}">{sub_m}</text>')
 
-        # State bar
+        # Sleek 6px state bar with crisp pixel cap
         sw = abs(ds) * scale
         sx = x_zero if ds >= 0 else x_zero - sw
-        lines.append(f'  <rect x="{sx:.1f}" y="{y - 2}" width="{sw:.1f}" height="12" fill="{C_BRAND}"/>')
-        st_lbl_x = (sx + sw + 6) if ds >= 0 else (sx - 6)
+        lines.append(f'  <rect x="{sx:.1f}" y="{y_mid - 11:.1f}" width="{sw:.1f}" height="6" fill="{C_BRAND}"/>')
+        st_lbl_x = (sx + sw + 8) if ds >= 0 else (sx - 8)
         st_anc = "start" if ds >= 0 else "end"
-        lines.append(f'  <text x="{st_lbl_x:.1f}" y="{y + 8}" text-anchor="{st_anc}" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" fill="{C_BRAND}">{ds:+.1f}%</text>')
+        lines.append(f'  <text x="{st_lbl_x:.1f}" y="{y_mid - 5:.1f}" text-anchor="{st_anc}" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" fill="{C_BRAND}">{ds:+.1f}%</text>')
 
-        # Criteria bar
+        # Sleek 5px schema bar
         cw = abs(dc) * scale
         cx = x_zero if dc >= 0 else x_zero - cw
-        lines.append(f'  <rect x="{cx:.1f}" y="{y + 14}" width="{cw:.1f}" height="12" fill="{C_ACCENT}"/>')
-        cr_lbl_x = (cx + cw + 6) if dc >= 0 else (cx - 6)
+        lines.append(f'  <rect x="{cx:.1f}" y="{y_mid + 4:.1f}" width="{cw:.1f}" height="5" fill="{C_ACCENT}"/>')
+        cr_lbl_x = (cx + cw + 8) if dc >= 0 else (cx - 8)
         cr_anc = "start" if dc >= 0 else "end"
-        lines.append(f'  <text x="{cr_lbl_x:.1f}" y="{y + 24}" text-anchor="{cr_anc}" font-family="{FONT_MONO}" font-size="10.5" font-weight="500" fill="{C_HOVER}">{dc:+.1f}%</text>')
+        lines.append(f'  <text x="{cr_lbl_x:.1f}" y="{y_mid + 10:.1f}" text-anchor="{cr_anc}" font-family="{FONT_MONO}" font-size="10.5" font-weight="500" fill="{C_HOVER}">{dc:+.1f}%</text>')
 
-        # Square ledger flip badge
-        lines.append(f'  <rect x="828" y="{y}" width="80" height="24" fill="{C_TINT}" stroke="{C_LINE}"/>')
-        lines.append(f'  <text x="868" y="{y + 16}" text-anchor="middle" font-family="{FONT_MONO}" font-size="11.5" font-weight="700" fill="{C_BRAND}">{fl:.1f}%</text>')
+        # Editorial EB Garamond italic Flip Rate (no box!)
+        lines.append(f'  <text x="984" y="{y_mid + 8:.1f}" text-anchor="end" font-family="{FONT_SERIF}" font-style="italic" font-size="28" font-weight="500" fill="{C_BRAND}">{fl:.1f}%</text>')
 
+    lines.append(f'  <line x1="56" y1="{y_grid_bot}" x2="984" y2="{y_grid_bot}" stroke="{C_LINE}" stroke-width="1"/>')
+    lines.append(f'  <text x="56" y="{h - 15}" font-family="{FONT_MONO}" font-size="10" fill="{C_MUTED}">79 equal pairs (40 workplace ties + 39 blank pairs)</text>')
     return svg_wrap(w, h, "\n".join(lines))
 
 
 def build_fig2_k4(exp4: dict) -> str:
-    w, h = 800, 436
+    w, h = 920, 470
     k4 = exp4["k4"]
     st = [x * 100.0 for x in k4["state_pos_mean_prob"]]
     cr = [x * 100.0 for x in k4["crit_pos_mean_prob"]]
 
-    y_base = 342
-    y_top = 138
+    y_base = 376
+    y_top = 176
     max_y = 60.0
     scale_y = (y_base - y_top) / max_y
 
@@ -172,49 +174,53 @@ def build_fig2_k4(exp4: dict) -> str:
             w,
             h,
             "02 / Four options",
-            "Choosing Among 4 Identical Options: Opposite Curves",
-            "Jev 1.14 mean probability by slot across 15 identical 4-option sets (even split = 25.0%)",
+            "Choosing Among Four Identical Options",
+            "Jev 1.14 mean probability by slot across 15 equal 4-option sets (even split = 25%)",
         )
     ]
 
-    lines.append(f'  <rect x="32" y="100" width="10" height="10" fill="{C_BRAND}"/>')
-    lines.append(f'  <text x="48" y="109" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_INK}">Text order (state)</text>')
-    lines.append(f'  <rect x="220" y="100" width="10" height="10" fill="{C_ACCENT}"/>')
-    lines.append(f'  <text x="236" y="109" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_INK}">Schema order (criteria)</text>')
-    lines.append(f'  <line x1="448" y1="105" x2="472" y2="105" stroke="{C_HOVER}" stroke-width="1.5" stroke-dasharray="5,3"/>')
-    lines.append(f'  <text x="480" y="109" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_HOVER}">Even split 25%</text>')
+    lines.append(f'  <rect x="56" y="132" width="14" height="5" fill="{C_BRAND}"/>')
+    lines.append(f'  <text x="78" y="138" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_INK}">Text order (state)</text>')
+    lines.append(f'  <rect x="246" y="132" width="14" height="5" fill="{C_ACCENT}"/>')
+    lines.append(f'  <text x="268" y="138" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_INK}">Schema order (criteria)</text>')
+    lines.append(f'  <line x1="472" y1="134.5" x2="496" y2="134.5" stroke="{C_HOVER}" stroke-width="1.5" stroke-dasharray="5,3"/>')
+    lines.append(f'  <text x="504" y="138" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_HOVER}">Even split 25%</text>')
 
-    for tick in (0, 15, 25, 40, 55):
+    for tick in (0, 25, 50):
         ty = y_base - tick * scale_y
         if tick == 25:
-            lines.append(f'  <line x1="74" y1="{ty:.1f}" x2="760" y2="{ty:.1f}" stroke="{C_HOVER}" stroke-width="1" stroke-dasharray="5,4"/>')
-            # Crisp pixel endpoint on the 25% reference line
-            lines.append(f'  <rect x="758" y="{ty - 2.5:.1f}" width="5" height="5" fill="{C_BRAND}"/>')
+            lines.append(f'  <line x1="98" y1="{ty:.1f}" x2="864" y2="{ty:.1f}" stroke="{C_HOVER}" stroke-width="1" stroke-dasharray="5,4"/>')
+            lines.append(f'  <rect x="862" y="{ty - 2.5:.1f}" width="5" height="5" fill="{C_BRAND}"/>')
         else:
-            lines.append(f'  <line x1="74" y1="{ty:.1f}" x2="760" y2="{ty:.1f}" stroke="{C_LINE}" stroke-width="1"/>')
-        lines.append(f'  <text x="64" y="{ty + 4:.1f}" text-anchor="end" font-family="{FONT_MONO}" font-size="10.5" fill="{C_MUTED}">{tick}%</text>')
+            lines.append(f'  <line x1="98" y1="{ty:.1f}" x2="864" y2="{ty:.1f}" stroke="{C_LINE}" stroke-width="1"/>')
+        lines.append(f'  <text x="86" y="{ty + 4:.1f}" text-anchor="end" font-family="{FONT_MONO}" font-size="10.5" fill="{C_MUTED}">{tick}%</text>')
 
-    lines.append(f'  <line x1="74" y1="{y_base}" x2="760" y2="{y_base}" stroke="{C_INK}" stroke-width="1"/>')
+    lines.append(f'  <line x1="98" y1="{y_base}" x2="864" y2="{y_base}" stroke="{C_INK}" stroke-width="1"/>')
 
-    centers = [165, 335, 505, 675]
-    bar_w = 48
+    centers = [200, 390, 580, 770]
+    bar_w = 34
     for idx, cx in enumerate(centers):
         sv, cv = st[idx], cr[idx]
         sh, ch = sv * scale_y, cv * scale_y
 
-        lines.append(f'  <rect x="{cx - bar_w - 4}" y="{y_base - sh:.1f}" width="{bar_w}" height="{sh:.1f}" fill="{C_BRAND}"/>')
-        lines.append(f'  <text x="{cx - bar_w / 2 - 4:.1f}" y="{y_base - sh - 7:.1f}" text-anchor="middle" font-family="{FONT_MONO}" font-size="11" font-weight="700" fill="{C_BRAND}">{sv:.1f}%</text>')
+        lines.append(f'  <rect x="{cx - bar_w - 5}" y="{y_base - sh:.1f}" width="{bar_w}" height="{sh:.1f}" fill="{C_BRAND}"/>')
+        # Hero serif callout for dominant 51.2%, crisp mono for the rest
+        if idx == 0:
+            lines.append(f'  <text x="{cx - bar_w / 2 - 5:.1f}" y="{y_base - sh - 10:.1f}" text-anchor="middle" font-family="{FONT_SERIF}" font-style="italic" font-size="24" font-weight="500" fill="{C_BRAND}">{sv:.1f}%</text>')
+        else:
+            lines.append(f'  <text x="{cx - bar_w / 2 - 5:.1f}" y="{y_base - sh - 8:.1f}" text-anchor="middle" font-family="{FONT_MONO}" font-size="11" font-weight="700" fill="{C_BRAND}">{sv:.1f}%</text>')
 
-        lines.append(f'  <rect x="{cx + 4}" y="{y_base - ch:.1f}" width="{bar_w}" height="{ch:.1f}" fill="{C_ACCENT}"/>')
-        lines.append(f'  <text x="{cx + bar_w / 2 + 4:.1f}" y="{y_base - ch - 7:.1f}" text-anchor="middle" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_HOVER}">{cv:.1f}%</text>')
+        lines.append(f'  <rect x="{cx + 5}" y="{y_base - ch:.1f}" width="{bar_w}" height="{ch:.1f}" fill="{C_ACCENT}"/>')
+        lines.append(f'  <text x="{cx + bar_w / 2 + 5:.1f}" y="{y_base - ch - 8:.1f}" text-anchor="middle" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_HOVER}">{cv:.1f}%</text>')
 
-        lines.append(f'  <text x="{cx}" y="{y_base + 24}" text-anchor="middle" font-family="{FONT_MONO}" font-size="11.5" font-weight="500" fill="{C_INK}">Position {idx + 1}</text>')
+        lines.append(f'  <text x="{cx}" y="{y_base + 26}" text-anchor="middle" font-family="{FONT_MONO}" font-size="11.5" font-weight="500" fill="{C_INK}">Slot {idx + 1}</text>')
 
+    lines.append(f'  <text x="56" y="{h - 15}" font-family="{FONT_MONO}" font-size="10" fill="{C_MUTED}">Cyclic rotations across 15 identical 4-option sets</text>')
     return svg_wrap(w, h, "\n".join(lines))
 
 
 def build_fig3_tie(exp2: dict, exp2c: dict, exp2d: list) -> str:
-    w, h = 860, 446
+    w, h = 920, 470
     j_bl = exp2["tie_button_summary"][2]
     fl = lambda m, g: [x for x in exp2c["summary"] if x["model"] == m and x["group"] == g][0]
     fm = lambda m, g: [x for x in exp2d if x["model"] == m and x["group"] == g][0]
@@ -226,8 +232,8 @@ def build_fig3_tie(exp2: dict, exp2c: dict, exp2d: list) -> str:
         ("Qwen4-35B", fl("qwen/qwen4-35b-a3b", "blank")["tie_first_pct"], fm("qwen/qwen4-35b-a3b", "blank")["tie_mid_pct"], fl("qwen/qwen4-35b-a3b", "blank")["tie_last_pct"]),
     ]
 
-    y_base = 348
-    y_top = 148
+    y_base = 376
+    y_top = 186
     scale_y = (y_base - y_top) / 100.0
 
     lines = [
@@ -235,39 +241,44 @@ def build_fig3_tie(exp2: dict, exp2c: dict, exp2d: list) -> str:
             w,
             h,
             "03 / Mitigation",
-            "Adding a \"Tie / Escalate\" Option on Blank Pairs",
-            "Tie detection by button slot: Jev 1.14 hits 100% everywhere with 0% false ties on 1-10% edges",
+            "Adding a \"Tie\" Option on Label-Only Pairs",
+            "Tie detection by button slot: Jev 1.14 hits 100% everywhere with 0% false ties on clear winners",
         )
     ]
 
-    for lx, col, txt in ((32, C_BRAND, "Tie 1st"), (145, C_ACCENT, "Tie 2nd (middle)"), (315, C_MUTED, "Tie 3rd (last)")):
-        lines.append(f'  <rect x="{lx}" y="100" width="10" height="10" fill="{col}"/>')
-        lines.append(f'  <text x="{lx + 16}" y="109" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_INK}">{txt}</text>')
+    # Pure indigo-family legend (no muddy solid grey bars!)
+    lines.append(f'  <rect x="56" y="132" width="14" height="5" fill="{C_BRAND}"/>')
+    lines.append(f'  <text x="78" y="138" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_INK}">Tie 1st</text>')
+    lines.append(f'  <rect x="168" y="132" width="14" height="5" fill="{C_ACCENT}"/>')
+    lines.append(f'  <text x="190" y="138" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_INK}">Tie 2nd (middle)</text>')
+    lines.append(f'  <rect x="346" y="130" width="14" height="8" fill="{C_TINT}" stroke="{C_BRAND}" stroke-width="1.2"/>')
+    lines.append(f'  <text x="368" y="138" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_INK}">Tie 3rd (last)</text>')
 
-    for tick in (0, 25, 50, 75, 100):
+    for tick in (0, 50, 100):
         ty = y_base - tick * scale_y
-        lines.append(f'  <line x1="74" y1="{ty:.1f}" x2="820" y2="{ty:.1f}" stroke="{C_LINE}" stroke-width="1"/>')
-        lines.append(f'  <text x="64" y="{ty + 4:.1f}" text-anchor="end" font-family="{FONT_MONO}" font-size="10.5" fill="{C_MUTED}">{tick}%</text>')
-    # Crisp pixel endpoint on 100% target line
-    lines.append(f'  <rect x="818" y="{y_top - 2.5:.1f}" width="5" height="5" fill="{C_BRAND}"/>')
-    lines.append(f'  <line x1="74" y1="{y_base}" x2="820" y2="{y_base}" stroke="{C_INK}" stroke-width="1"/>')
+        lines.append(f'  <line x1="98" y1="{ty:.1f}" x2="864" y2="{ty:.1f}" stroke="{C_LINE}" stroke-width="1"/>')
+        lines.append(f'  <text x="86" y="{ty + 4:.1f}" text-anchor="end" font-family="{FONT_MONO}" font-size="10.5" fill="{C_MUTED}">{tick}%</text>')
+    lines.append(f'  <rect x="862" y="{y_top - 2.5:.1f}" width="5" height="5" fill="{C_BRAND}"/>')
+    lines.append(f'  <line x1="98" y1="{y_base}" x2="864" y2="{y_base}" stroke="{C_INK}" stroke-width="1"/>')
 
-    centers = [175, 365, 555, 745]
-    bw = 38
+    centers = [200, 390, 580, 770]
+    bw = 28
     for idx, (name, v1, v2, v3) in enumerate(models):
         cx = centers[idx]
-        # WCAG-safe text colors: #3730A3, #312E81, #71717A (no #6366F1 on white for tiny text).
-        for offset, val, col, tcol in (
-            (-bw - 5, v1, C_BRAND, C_BRAND),
-            (0, v2, C_ACCENT, C_HOVER),
-            (bw + 5, v3, C_MUTED, C_MUTED),
-        ):
+        specs = (
+            (-bw - 6, v1, C_BRAND, "none", C_BRAND),
+            (0, v2, C_ACCENT, "none", C_HOVER),
+            (bw + 6, v3, C_TINT, C_BRAND, C_INK),
+        )
+        for offset, val, fill_col, stroke_col, tcol in specs:
             bh = val * scale_y
             bx = cx + offset - bw / 2
-            lines.append(f'  <rect x="{bx:.1f}" y="{y_base - bh:.1f}" width="{bw}" height="{bh:.1f}" fill="{col}"/>')
-            lines.append(f'  <text x="{bx + bw / 2:.1f}" y="{y_base - bh - 6:.1f}" text-anchor="middle" font-family="{FONT_MONO}" font-size="10" font-weight="700" fill="{tcol}">{val:.0f}%</text>')
+            st_attr = f' stroke="{stroke_col}" stroke-width="1.2"' if stroke_col != "none" else ""
+            lines.append(f'  <rect x="{bx:.1f}" y="{y_base - bh:.1f}" width="{bw}" height="{bh:.1f}" fill="{fill_col}"{st_attr}/>')
+            lines.append(f'  <text x="{bx + bw / 2:.1f}" y="{y_base - bh - 7:.1f}" text-anchor="middle" font-family="{FONT_MONO}" font-size="10" font-weight="700" fill="{tcol}">{val:.0f}%</text>')
         lines.append(f'  <text x="{cx}" y="{y_base + 26}" text-anchor="middle" font-family="{FONT_MONO}" font-size="11.5" font-weight="500" fill="{C_INK}">{name}</text>')
 
+    lines.append(f'  <text x="56" y="{h - 15}" font-family="{FONT_MONO}" font-size="10" fill="{C_MUTED}">10 label-only pairs tested across all 3 answer positions</text>')
     return svg_wrap(w, h, "\n".join(lines))
 
 
