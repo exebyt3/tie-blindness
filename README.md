@@ -26,7 +26,7 @@ This repository tests **7 models** across **~7,500 API calls** and **6 languages
 
 ---
 
-## Results on Exact Ties (n = 79)
+## Results on Exact Ties (79 Equal Pairs)
 
 All LLMs were tested with `response_format: json_schema` (`enum: [A, B]`, no `1) / 2)` numbering) and probabilities read from `logprobs` at the first token where the two option names diverge. Ranges in brackets are 95% bootstrap confidence intervals.
 
@@ -45,7 +45,7 @@ All LLMs were tested with `response_format: json_schema` (`enum: [A, B]`, no `1)
 
 ---
 
-## Four Options (`K = 4`): Text vs. Schema Pull in Opposite Directions
+## Four Identical Options: Text vs. Schema Pull in Opposite Directions
 
 When `Jev 1.14` chooses among 4 identical options (15 tuples, cyclic rotations):
 - **Text order** puts **51.2%** of all probability mass on the 1st option (wins **95%** of the time; uniform baseline is 25%).

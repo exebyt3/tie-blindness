@@ -47,7 +47,7 @@ def build_fig1_models(audit: dict) -> str:
     lines = []
 
     # Header (EB Garamond italic title + Roboto Mono subtitle)
-    lines.append(f'  <text x="32" y="42" font-family="{FONT_SERIF}" font-style="italic" font-size="25" font-weight="500" fill="{C_BRAND}">Position Bias on Symmetric Ties (n = 79)</text>')
+    lines.append(f'  <text x="32" y="42" font-family="{FONT_SERIF}" font-style="italic" font-size="25" font-weight="500" fill="{C_BRAND}">Position Bias on Symmetric Ties (79 equal pairs)</text>')
     lines.append(f'  <text x="32" y="64" font-family="{FONT_MONO}" font-size="11" font-weight="400" fill="{C_MUTED}">Signed shift (%) toward 1st position: text order (state) vs. schema order (criteria / enum)</text>')
 
     # Legend
@@ -115,7 +115,7 @@ def build_fig2_k4(exp4: dict) -> str:
     scale_y = (y_base - y_top) / max_y
 
     lines = []
-    lines.append(f'  <text x="32" y="42" font-family="{FONT_SERIF}" font-style="italic" font-size="25" font-weight="500" fill="{C_BRAND}">Four-Way Symmetric Choice (K = 4): Opposite Curves</text>')
+    lines.append(f'  <text x="32" y="42" font-family="{FONT_SERIF}" font-style="italic" font-size="25" font-weight="500" fill="{C_BRAND}">Choosing Among 4 Identical Options: Opposite Curves</text>')
     lines.append(f'  <text x="32" y="64" font-family="{FONT_MONO}" font-size="11" fill="{C_MUTED}">Jev 1.14 mean probability by slot across 15 identical 4-option tuples (uniform = 25.0%)</text>')
 
     lines.append(f'  <rect x="32" y="84" width="11" height="11" fill="{C_BRAND}"/>')
@@ -173,7 +173,7 @@ def build_fig3_tie(exp2: dict, exp2c: dict, exp2d: list) -> str:
     lines = []
 
     lines.append(f'  <text x="32" y="42" font-family="{FONT_SERIF}" font-style="italic" font-size="25" font-weight="500" fill="{C_BRAND}">Adding a "Tie / Escalate" Option on Blank Pairs</text>')
-    lines.append(f'  <text x="32" y="64" font-family="{FONT_MONO}" font-size="11" fill="{C_MUTED}">Tie detection rate by button slot — Jev 1.14 hits 100% everywhere with 0.0% false ties (delta &gt;= 1%)</text>')
+    lines.append(f'  <text x="32" y="64" font-family="{FONT_MONO}" font-size="11" fill="{C_MUTED}">Tie detection by button slot — Jev 1.14 hits 100% everywhere with 0% false ties on 1-10% edges</text>')
 
     for lx, col, txt in ((32, C_BRAND, "Tie 1st"), (145, C_ACCENT, "Tie 2nd (middle)"), (315, C_MUTED, "Tie 3rd (last)")):
         lines.append(f'  <rect x="{lx}" y="84" width="11" height="11" fill="{col}"/>')
