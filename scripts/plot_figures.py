@@ -21,20 +21,22 @@ X_HANDLE = "@exebyteness"
 GH_HANDLE = "exebyt3"
 
 
-def render_watermark(width: int, height: int) -> str:
-    # Subtle bottom-right watermark with X + GitHub vector logos in muted palette color.
-    y_text = height - 15
-    y_icon = height - 24
-    gh_x = width - 88
-    x_x = width - 212
+def render_watermark(width: int, height: int, margin_x: int = 56, y_text: int | None = None) -> str:
+    # Subtle bottom-right watermark aligned to the exact same margin_x and baseline as the left footer.
+    yt = y_text if y_text is not None else (height - 17)
+    y_icon = yt - 9
+    gh_text_x = width - margin_x
+    gh_icon_x = gh_text_x - 58
+    x_text_x = gh_icon_x - 24
+    x_icon_x = x_text_x - 88
     x_path = "M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
     gh_path = "M8 0 C3.58 0 0 3.58 0 8 C0 11.54 2.29 14.53 5.47 15.59 C5.87 15.66 6.02 15.42 6.02 15.21 C6.02 15.02 6.01 14.39 6.01 13.72 C4.00 14.09 3.48 13.23 3.32 12.78 C3.23 12.55 2.84 11.84 2.50 11.65 C2.22 11.50 1.82 11.13 2.49 11.12 C3.12 11.11 3.57 11.70 3.72 11.94 C4.44 13.15 5.59 12.81 6.05 12.60 C6.12 12.08 6.33 11.73 6.56 11.53 C4.78 11.33 2.92 10.64 2.92 7.58 C2.92 6.71 3.23 5.99 3.74 5.43 C3.66 5.23 3.38 4.41 3.82 3.31 C3.82 3.31 4.49 3.10 6.02 4.13 C6.66 3.95 7.34 3.86 8.02 3.86 C8.70 3.86 9.38 3.95 10.02 4.13 C11.55 3.09 12.22 3.31 12.22 3.31 C12.66 4.41 12.38 5.23 12.30 5.43 C12.81 5.99 13.12 6.70 13.12 7.58 C13.12 10.65 11.25 11.33 9.47 11.53 C9.76 11.78 10.01 12.26 10.01 13.01 C10.01 14.08 10.00 14.94 10.00 15.21 C10.00 15.42 10.15 15.67 10.55 15.59 C13.71 14.53 16 11.53 16 8 C16 3.58 12.42 0 8 0 Z"
     return (
         f'  <g opacity="0.78">\n'
-        f'    <g transform="translate({x_x}, {y_icon}) scale(0.45)"><path d="{x_path}" fill="{C_MUTED}"/></g>\n'
-        f'    <text x="{x_x + 15}" y="{y_text}" font-family="{FONT_MONO}" font-size="10" font-weight="500" fill="{C_MUTED}">{X_HANDLE}</text>\n'
-        f'    <g transform="translate({gh_x}, {y_icon}) scale(0.69)"><path d="{gh_path}" fill="{C_MUTED}"/></g>\n'
-        f'    <text x="{gh_x + 16}" y="{y_text}" font-family="{FONT_MONO}" font-size="10" font-weight="500" fill="{C_MUTED}">{GH_HANDLE}</text>\n'
+        f'    <g transform="translate({x_icon_x}, {y_icon}) scale(0.45)"><path d="{x_path}" fill="{C_MUTED}"/></g>\n'
+        f'    <text x="{x_text_x}" y="{yt}" text-anchor="end" font-family="{FONT_MONO}" font-size="10" font-weight="500" fill="{C_MUTED}">{X_HANDLE}</text>\n'
+        f'    <g transform="translate({gh_icon_x}, {y_icon}) scale(0.69)"><path d="{gh_path}" fill="{C_MUTED}"/></g>\n'
+        f'    <text x="{gh_text_x}" y="{yt}" text-anchor="end" font-family="{FONT_MONO}" font-size="10" font-weight="500" fill="{C_MUTED}">{GH_HANDLE}</text>\n'
         f'  </g>'
     )
 
@@ -61,14 +63,14 @@ def render_chrome(width: int, height: int, chapter: str, title: str, subtitle: s
     return "\n".join(lines)
 
 
-def svg_wrap(width: int, height: int, body: str) -> str:
+def svg_wrap(width: int, height: int, body: str, margin_x: int = 56, y_footer: int | None = None) -> str:
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
         f'viewBox="0 0 {width} {height}">\n'
         f'  <rect width="{width}" height="{height}" fill="{C_BG}"/>\n'
         f'  <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" fill="none" stroke="{C_LINE}" stroke-width="1"/>\n'
         f'{body}\n'
-        f'{render_watermark(width, height)}\n'
+        f'{render_watermark(width, height, margin_x=margin_x, y_text=y_footer)}\n'
         f'</svg>\n'
     )
 
@@ -154,8 +156,8 @@ def build_fig1_models(audit: dict) -> str:
         lines.append(f'  <text x="984" y="{y_mid + 8:.1f}" text-anchor="end" font-family="{FONT_SERIF}" font-style="italic" font-size="28" font-weight="500" fill="{C_BRAND}">{fl:.1f}%</text>')
 
     lines.append(f'  <line x1="56" y1="{y_grid_bot}" x2="984" y2="{y_grid_bot}" stroke="{C_LINE}" stroke-width="1"/>')
-    lines.append(f'  <text x="56" y="{h - 15}" font-family="{FONT_MONO}" font-size="10" fill="{C_MUTED}">79 equal pairs (40 workplace ties + 39 blank pairs)</text>')
-    return svg_wrap(w, h, "\n".join(lines))
+    lines.append(f'  <text x="56" y="{h - 17}" font-family="{FONT_MONO}" font-size="10" fill="{C_MUTED}">79 equal pairs (40 workplace ties + 39 blank pairs)</text>')
+    return svg_wrap(w, h, "\n".join(lines), margin_x=56, y_footer=h - 17)
 
 
 def build_fig2_k4(exp4: dict) -> str:
@@ -215,8 +217,8 @@ def build_fig2_k4(exp4: dict) -> str:
 
         lines.append(f'  <text x="{cx}" y="{y_base + 26}" text-anchor="middle" font-family="{FONT_MONO}" font-size="11.5" font-weight="500" fill="{C_INK}">Slot {idx + 1}</text>')
 
-    lines.append(f'  <text x="56" y="{h - 15}" font-family="{FONT_MONO}" font-size="10" fill="{C_MUTED}">Cyclic rotations across 15 identical 4-option sets</text>')
-    return svg_wrap(w, h, "\n".join(lines))
+    lines.append(f'  <text x="56" y="{h - 17}" font-family="{FONT_MONO}" font-size="10" fill="{C_MUTED}">Cyclic rotations across 15 identical 4-option sets</text>')
+    return svg_wrap(w, h, "\n".join(lines), margin_x=56, y_footer=h - 17)
 
 
 def build_fig3_tie(exp2: dict, exp2c: dict, exp2d: list) -> str:
@@ -278,8 +280,8 @@ def build_fig3_tie(exp2: dict, exp2c: dict, exp2d: list) -> str:
             lines.append(f'  <text x="{bx + bw / 2:.1f}" y="{y_base - bh - 7:.1f}" text-anchor="middle" font-family="{FONT_MONO}" font-size="10" font-weight="700" fill="{tcol}">{val:.0f}%</text>')
         lines.append(f'  <text x="{cx}" y="{y_base + 26}" text-anchor="middle" font-family="{FONT_MONO}" font-size="11.5" font-weight="500" fill="{C_INK}">{name}</text>')
 
-    lines.append(f'  <text x="56" y="{h - 15}" font-family="{FONT_MONO}" font-size="10" fill="{C_MUTED}">10 label-only pairs tested across all 3 answer positions</text>')
-    return svg_wrap(w, h, "\n".join(lines))
+    lines.append(f'  <text x="56" y="{h - 17}" font-family="{FONT_MONO}" font-size="10" fill="{C_MUTED}">10 label-only pairs tested across all 3 answer positions</text>')
+    return svg_wrap(w, h, "\n".join(lines), margin_x=56, y_footer=h - 17)
 
 
 def build_hero_preview() -> str:
@@ -348,13 +350,13 @@ def build_hero_preview() -> str:
         f'  <line x1="{lx}" y1="448" x2="{rx}" y2="448" stroke="{C_LINE}" stroke-width="1"/>',
     ])
 
-    # Full-width quiet footer divider + stats on left (watermark sits on bottom-right)
+    # Full-width quiet footer divider + stats on left (watermark aligned at same margin_x=64 and y=604)
     lines.extend([
         f'  <line x1="64" y1="572" x2="{w - 64}" y2="572" stroke="{C_LINE}" stroke-width="1"/>',
-        f'  <text x="64" y="608" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_MUTED}">7 models   ·   7,500 calls   ·   6 languages</text>',
+        f'  <text x="64" y="604" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_MUTED}">7 models   ·   7,500 calls   ·   6 languages</text>',
     ])
 
-    return svg_wrap(w, h, "\n".join(lines))
+    return svg_wrap(w, h, "\n".join(lines), margin_x=64, y_footer=604)
 
 
 def render_png(svg_path: Path, png_path: Path) -> None:
