@@ -5,52 +5,52 @@
   <rect x="0" y="0" width="112" height="2" fill="#3730A3"/>
   <rect x="116" y="0" width="14" height="2" fill="#6366F1"/>
   <rect x="134" y="0" width="4" height="2" fill="#6366F1" opacity="0.45"/>
-  <path d="M 1016.0 84.0 Q 1095.0 186.0 1138 288" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.14"/>
-  <path d="M 1014.1 105.5 Q 1094.1 196.7 1138 288" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.18"/>
-  <path d="M 1012.2 126.9 Q 1093.1 207.5 1138 288" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.22"/>
-  <path d="M 1010.3 148.4 Q 1092.2 218.2 1138 288" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.25"/>
-  <path d="M 1008.4 169.9 Q 1091.2 228.9 1138 288" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.29"/>
-  <path d="M 1006.5 191.4 Q 1090.3 239.7 1138 288" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.33"/>
-  <path d="M 1004.6 212.8 Q 1089.3 250.4 1138 288" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.37" stroke-dasharray="5,4"/>
-  <path d="M 1002.7 234.3 Q 1088.4 261.2 1138 288" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.41"/>
-  <path d="M 1000.8 255.8 Q 1087.4 271.9 1138 288" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.44"/>
-  <path d="M 998.9 277.3 Q 1086.5 282.6 1138 288" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.48"/>
-  <path d="M 998.9 298.7 Q 1086.5 293.4 1138 288" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.48"/>
-  <path d="M 1000.8 320.2 Q 1087.4 304.1 1138 288" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.44"/>
-  <path d="M 1002.7 341.7 Q 1088.4 314.8 1138 288" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.41"/>
-  <path d="M 1004.6 363.2 Q 1089.3 325.6 1138 288" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.37"/>
-  <path d="M 1006.5 384.6 Q 1090.3 336.3 1138 288" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.33"/>
-  <path d="M 1008.4 406.1 Q 1091.2 347.1 1138 288" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.29"/>
-  <path d="M 1010.3 427.6 Q 1092.2 357.8 1138 288" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.25"/>
-  <path d="M 1012.2 449.1 Q 1093.1 368.5 1138 288" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.22"/>
-  <path d="M 1014.1 470.5 Q 1094.1 379.3 1138 288" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.18"/>
-  <path d="M 1016.0 492.0 Q 1095.0 390.0 1138 288" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.14"/>
-  <rect x="1128" y="278" width="20" height="20" fill="#FFFFFF" opacity="0.9"/>
-  <rect x="1134" y="284" width="8" height="8" fill="#3730A3"/>
-  <rect x="1146" y="286" width="4" height="4" fill="#6366F1" opacity="0.65"/>
-  <rect x="64" y="54" width="5" height="5" fill="#3730A3"/>
-  <text x="78" y="61" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11.5" font-weight="500" fill="#3730A3">00 / Research note</text>
-  <text x="64" y="184" font-family="'EB Garamond', Garamond, Georgia, serif" font-style="italic" font-size="66" font-weight="500" fill="#3730A3">When AI Models</text>
-  <text x="64" y="256" font-family="'EB Garamond', Garamond, Georgia, serif" font-style="italic" font-size="66" font-weight="500" fill="#3730A3">Are Forced to</text>
-  <text x="64" y="328" font-family="'EB Garamond', Garamond, Georgia, serif" font-style="italic" font-size="66" font-weight="500" fill="#3730A3">Break a Tie</text>
-  <rect x="64" y="376" width="2" height="42" fill="#6366F1"/>
-  <text x="80" y="393" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="13.5" font-weight="400" fill="#18181B">Two identical servers: Oslo and Zurich.</text>
-  <text x="80" y="415" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="13.5" font-weight="400" fill="#71717A">Swap their order, and the pick flips.</text>
-  <line x1="602" y1="156" x2="958" y2="156" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="602" y="192" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11" font-weight="500" fill="#71717A">OSLO FIRST</text>
-  <text x="602" y="214" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="12.5" font-weight="500" fill="#18181B">Jev 1.14 picks Oslo</text>
-  <text x="958" y="214" text-anchor="end" font-family="'EB Garamond', Garamond, Georgia, serif" font-style="italic" font-size="50" font-weight="500" fill="#3730A3">86%</text>
-  <line x1="602" y1="244" x2="958" y2="244" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="602" y="280" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11" font-weight="500" fill="#71717A">ZURICH FIRST</text>
-  <text x="602" y="302" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="12.5" font-weight="500" fill="#18181B">Jev 1.14 picks Zurich</text>
-  <text x="958" y="302" text-anchor="end" font-family="'EB Garamond', Garamond, Georgia, serif" font-style="italic" font-size="50" font-weight="500" fill="#3730A3">91%</text>
-  <line x1="602" y1="332" x2="958" y2="332" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="602" y="368" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11" font-weight="700" fill="#3730A3">ADD "TIE" OPTION</text>
-  <text x="602" y="390" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="12" font-weight="400" fill="#71717A">50/50 ties, 0/80 false ties</text>
-  <text x="958" y="390" text-anchor="end" font-family="'EB Garamond', Garamond, Georgia, serif" font-style="italic" font-size="50" font-weight="500" fill="#18181B">100%</text>
-  <line x1="602" y1="420" x2="958" y2="420" stroke="#E4E4E7" stroke-width="1"/>
-  <line x1="64" y1="564" x2="1136" y2="564" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="64" y="601" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11" font-weight="500" fill="#71717A">7 models   ·   7,500 calls   ·   6 languages</text>
+  <path d="M 1016.0 112.0 Q 1095.0 214.0 1138 316" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.14"/>
+  <path d="M 1014.1 133.5 Q 1094.1 224.7 1138 316" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.18"/>
+  <path d="M 1012.2 154.9 Q 1093.1 235.5 1138 316" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.22"/>
+  <path d="M 1010.3 176.4 Q 1092.2 246.2 1138 316" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.25"/>
+  <path d="M 1008.4 197.9 Q 1091.2 256.9 1138 316" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.29"/>
+  <path d="M 1006.5 219.4 Q 1090.3 267.7 1138 316" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.33"/>
+  <path d="M 1004.6 240.8 Q 1089.3 278.4 1138 316" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.37" stroke-dasharray="5,4"/>
+  <path d="M 1002.7 262.3 Q 1088.4 289.2 1138 316" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.41"/>
+  <path d="M 1000.8 283.8 Q 1087.4 299.9 1138 316" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.44"/>
+  <path d="M 998.9 305.3 Q 1086.5 310.6 1138 316" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.48"/>
+  <path d="M 998.9 326.7 Q 1086.5 321.4 1138 316" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.48"/>
+  <path d="M 1000.8 348.2 Q 1087.4 332.1 1138 316" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.44"/>
+  <path d="M 1002.7 369.7 Q 1088.4 342.8 1138 316" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.41"/>
+  <path d="M 1004.6 391.2 Q 1089.3 353.6 1138 316" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.37"/>
+  <path d="M 1006.5 412.6 Q 1090.3 364.3 1138 316" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.33"/>
+  <path d="M 1008.4 434.1 Q 1091.2 375.1 1138 316" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.29"/>
+  <path d="M 1010.3 455.6 Q 1092.2 385.8 1138 316" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.25"/>
+  <path d="M 1012.2 477.1 Q 1093.1 396.5 1138 316" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.22"/>
+  <path d="M 1014.1 498.5 Q 1094.1 407.3 1138 316" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.18"/>
+  <path d="M 1016.0 520.0 Q 1095.0 418.0 1138 316" fill="none" stroke="#6366F1" stroke-width="1" opacity="0.14"/>
+  <rect x="1128" y="306" width="20" height="20" fill="#FFFFFF" opacity="0.9"/>
+  <rect x="1134" y="312" width="8" height="8" fill="#3730A3"/>
+  <rect x="1146" y="314" width="4" height="4" fill="#6366F1" opacity="0.65"/>
+  <rect x="64" y="46" width="5" height="5" fill="#3730A3"/>
+  <text x="78" y="53" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11.5" font-weight="500" fill="#3730A3">00 / Research note</text>
+  <text x="64" y="214" font-family="'EB Garamond', Garamond, Georgia, serif" font-style="italic" font-size="66" font-weight="500" fill="#3730A3">When AI Models</text>
+  <text x="64" y="286" font-family="'EB Garamond', Garamond, Georgia, serif" font-style="italic" font-size="66" font-weight="500" fill="#3730A3">Are Forced to</text>
+  <text x="64" y="358" font-family="'EB Garamond', Garamond, Georgia, serif" font-style="italic" font-size="66" font-weight="500" fill="#3730A3">Break a Tie</text>
+  <rect x="64" y="404" width="2" height="42" fill="#6366F1"/>
+  <text x="80" y="421" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="13.5" font-weight="400" fill="#18181B">Two identical servers: Oslo and Zurich.</text>
+  <text x="80" y="443" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="13.5" font-weight="400" fill="#71717A">Swap their order, and the pick flips.</text>
+  <line x1="602" y1="184" x2="958" y2="184" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="602" y="220" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11" font-weight="500" fill="#71717A">OSLO FIRST</text>
+  <text x="602" y="242" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="12.5" font-weight="500" fill="#18181B">Jev 1.14 picks Oslo</text>
+  <text x="958" y="242" text-anchor="end" font-family="'EB Garamond', Garamond, Georgia, serif" font-style="italic" font-size="50" font-weight="500" fill="#3730A3">86%</text>
+  <line x1="602" y1="272" x2="958" y2="272" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="602" y="308" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11" font-weight="500" fill="#71717A">ZURICH FIRST</text>
+  <text x="602" y="330" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="12.5" font-weight="500" fill="#18181B">Jev 1.14 picks Zurich</text>
+  <text x="958" y="330" text-anchor="end" font-family="'EB Garamond', Garamond, Georgia, serif" font-style="italic" font-size="50" font-weight="500" fill="#3730A3">91%</text>
+  <line x1="602" y1="360" x2="958" y2="360" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="602" y="396" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11" font-weight="700" fill="#3730A3">ADD "TIE" OPTION</text>
+  <text x="602" y="418" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="12" font-weight="400" fill="#71717A">50/50 ties, 0/80 false ties</text>
+  <text x="958" y="418" text-anchor="end" font-family="'EB Garamond', Garamond, Georgia, serif" font-style="italic" font-size="50" font-weight="500" fill="#18181B">100%</text>
+  <line x1="602" y1="448" x2="958" y2="448" stroke="#E4E4E7" stroke-width="1"/>
+  <line x1="64" y1="572" x2="1136" y2="572" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="64" y="608" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11" font-weight="500" fill="#71717A">7 models   ·   7,500 calls   ·   6 languages</text>
   <g opacity="0.78">
     <g transform="translate(988, 606) scale(0.45)"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" fill="#71717A"/></g>
     <text x="1003" y="615" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="500" fill="#71717A">@exebyteness</text>

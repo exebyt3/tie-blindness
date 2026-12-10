@@ -281,13 +281,13 @@ def build_hero_preview() -> str:
         f'  <rect x="134" y="0" width="4" height="2" fill="{C_ACCENT}" opacity="0.45"/>',
     ]
 
-    # Delicate converging field lines on the far right (uninterrupted, zero chopped stubs)
-    cx, cy = 1138, 288
+    # Delicate converging field lines on the far right (vertically centered at y=316 between header & footer)
+    cx, cy = 1138, 316
     num_strokes = 20
     for i in range(num_strokes):
         t = i / (num_strokes - 1)  # 0..1
         x1 = 998 + (abs(t - 0.5) * 2.0) * 18
-        y1 = 84 + t * 408
+        y1 = 112 + t * 408
         dist = abs(t - 0.5) * 2.0
         op = round(0.14 + (1.0 - dist) * 0.36, 2)
         dash = ' stroke-dasharray="5,4"' if i == 6 else ""
@@ -302,45 +302,45 @@ def build_hero_preview() -> str:
     lines.append(f'  <rect x="{cx - 4}" y="{cy - 4}" width="8" height="8" fill="{C_BRAND}"/>')
     lines.append(f'  <rect x="{cx + 8}" y="{cy - 2}" width="4" height="4" fill="{C_ACCENT}" opacity="0.65"/>')
 
-    # Left column: quiet asymmetric editorial typography
+    # Left column: quiet asymmetric editorial typography (vertically centered with right ledger)
     lines.extend([
-        f'  <rect x="64" y="54" width="5" height="5" fill="{C_BRAND}"/>',
-        f'  <text x="78" y="61" font-family="{FONT_MONO}" font-size="11.5" font-weight="500" fill="{C_BRAND}">00 / Research note</text>',
-        f'  <text x="64" y="184" font-family="{FONT_SERIF}" font-style="italic" font-size="66" font-weight="500" fill="{C_BRAND}">When AI Models</text>',
-        f'  <text x="64" y="256" font-family="{FONT_SERIF}" font-style="italic" font-size="66" font-weight="500" fill="{C_BRAND}">Are Forced to</text>',
-        f'  <text x="64" y="328" font-family="{FONT_SERIF}" font-style="italic" font-size="66" font-weight="500" fill="{C_BRAND}">Break a Tie</text>',
+        f'  <rect x="64" y="46" width="5" height="5" fill="{C_BRAND}"/>',
+        f'  <text x="78" y="53" font-family="{FONT_MONO}" font-size="11.5" font-weight="500" fill="{C_BRAND}">00 / Research note</text>',
+        f'  <text x="64" y="214" font-family="{FONT_SERIF}" font-style="italic" font-size="66" font-weight="500" fill="{C_BRAND}">When AI Models</text>',
+        f'  <text x="64" y="286" font-family="{FONT_SERIF}" font-style="italic" font-size="66" font-weight="500" fill="{C_BRAND}">Are Forced to</text>',
+        f'  <text x="64" y="358" font-family="{FONT_SERIF}" font-style="italic" font-size="66" font-weight="500" fill="{C_BRAND}">Break a Tie</text>',
         # Vertical accent hairline beside concise deck
-        f'  <rect x="64" y="376" width="2" height="42" fill="{C_ACCENT}"/>',
-        f'  <text x="80" y="393" font-family="{FONT_MONO}" font-size="13.5" font-weight="400" fill="{C_INK}">Two identical servers: Oslo and Zurich.</text>',
-        f'  <text x="80" y="415" font-family="{FONT_MONO}" font-size="13.5" font-weight="400" fill="{C_MUTED}">Swap their order, and the pick flips.</text>',
+        f'  <rect x="64" y="404" width="2" height="42" fill="{C_ACCENT}"/>',
+        f'  <text x="80" y="421" font-family="{FONT_MONO}" font-size="13.5" font-weight="400" fill="{C_INK}">Two identical servers: Oslo and Zurich.</text>',
+        f'  <text x="80" y="443" font-family="{FONT_MONO}" font-size="13.5" font-weight="400" fill="{C_MUTED}">Swap their order, and the pick flips.</text>',
     ])
 
-    # Middle-right column: open typographic ledger separated by 1px rules (ZERO boxes, ZERO progress bars)
+    # Middle-right column: open typographic ledger separated by 1px rules (centered at y=316)
     lx = 602
     rx = 958
     lines.extend([
-        f'  <line x1="{lx}" y1="156" x2="{rx}" y2="156" stroke="{C_LINE}" stroke-width="1"/>',
+        f'  <line x1="{lx}" y1="184" x2="{rx}" y2="184" stroke="{C_LINE}" stroke-width="1"/>',
         # Row 1: Oslo first -> 86%
-        f'  <text x="{lx}" y="192" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_MUTED}">OSLO FIRST</text>',
-        f'  <text x="{lx}" y="214" font-family="{FONT_MONO}" font-size="12.5" font-weight="500" fill="{C_INK}">Jev 1.14 picks Oslo</text>',
-        f'  <text x="{rx}" y="214" text-anchor="end" font-family="{FONT_SERIF}" font-style="italic" font-size="50" font-weight="500" fill="{C_BRAND}">86%</text>',
-        f'  <line x1="{lx}" y1="244" x2="{rx}" y2="244" stroke="{C_LINE}" stroke-width="1"/>',
+        f'  <text x="{lx}" y="220" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_MUTED}">OSLO FIRST</text>',
+        f'  <text x="{lx}" y="242" font-family="{FONT_MONO}" font-size="12.5" font-weight="500" fill="{C_INK}">Jev 1.14 picks Oslo</text>',
+        f'  <text x="{rx}" y="242" text-anchor="end" font-family="{FONT_SERIF}" font-style="italic" font-size="50" font-weight="500" fill="{C_BRAND}">86%</text>',
+        f'  <line x1="{lx}" y1="272" x2="{rx}" y2="272" stroke="{C_LINE}" stroke-width="1"/>',
         # Row 2: Zurich first -> 91%
-        f'  <text x="{lx}" y="280" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_MUTED}">ZURICH FIRST</text>',
-        f'  <text x="{lx}" y="302" font-family="{FONT_MONO}" font-size="12.5" font-weight="500" fill="{C_INK}">Jev 1.14 picks Zurich</text>',
-        f'  <text x="{rx}" y="302" text-anchor="end" font-family="{FONT_SERIF}" font-style="italic" font-size="50" font-weight="500" fill="{C_BRAND}">91%</text>',
-        f'  <line x1="{lx}" y1="332" x2="{rx}" y2="332" stroke="{C_LINE}" stroke-width="1"/>',
+        f'  <text x="{lx}" y="308" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_MUTED}">ZURICH FIRST</text>',
+        f'  <text x="{lx}" y="330" font-family="{FONT_MONO}" font-size="12.5" font-weight="500" fill="{C_INK}">Jev 1.14 picks Zurich</text>',
+        f'  <text x="{rx}" y="330" text-anchor="end" font-family="{FONT_SERIF}" font-style="italic" font-size="50" font-weight="500" fill="{C_BRAND}">91%</text>',
+        f'  <line x1="{lx}" y1="360" x2="{rx}" y2="360" stroke="{C_LINE}" stroke-width="1"/>',
         # Row 3: Add "tie" option -> 100%
-        f'  <text x="{lx}" y="368" font-family="{FONT_MONO}" font-size="11" font-weight="700" fill="{C_BRAND}">ADD "TIE" OPTION</text>',
-        f'  <text x="{lx}" y="390" font-family="{FONT_MONO}" font-size="12" font-weight="400" fill="{C_MUTED}">50/50 ties, 0/80 false ties</text>',
-        f'  <text x="{rx}" y="390" text-anchor="end" font-family="{FONT_SERIF}" font-style="italic" font-size="50" font-weight="500" fill="{C_INK}">100%</text>',
-        f'  <line x1="{lx}" y1="420" x2="{rx}" y2="420" stroke="{C_LINE}" stroke-width="1"/>',
+        f'  <text x="{lx}" y="396" font-family="{FONT_MONO}" font-size="11" font-weight="700" fill="{C_BRAND}">ADD "TIE" OPTION</text>',
+        f'  <text x="{lx}" y="418" font-family="{FONT_MONO}" font-size="12" font-weight="400" fill="{C_MUTED}">50/50 ties, 0/80 false ties</text>',
+        f'  <text x="{rx}" y="418" text-anchor="end" font-family="{FONT_SERIF}" font-style="italic" font-size="50" font-weight="500" fill="{C_INK}">100%</text>',
+        f'  <line x1="{lx}" y1="448" x2="{rx}" y2="448" stroke="{C_LINE}" stroke-width="1"/>',
     ])
 
     # Full-width quiet footer divider + stats on left (watermark sits on bottom-right)
     lines.extend([
-        f'  <line x1="64" y1="564" x2="{w - 64}" y2="564" stroke="{C_LINE}" stroke-width="1"/>',
-        f'  <text x="64" y="601" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_MUTED}">7 models   ·   7,500 calls   ·   6 languages</text>',
+        f'  <line x1="64" y1="572" x2="{w - 64}" y2="572" stroke="{C_LINE}" stroke-width="1"/>',
+        f'  <text x="64" y="608" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_MUTED}">7 models   ·   7,500 calls   ·   6 languages</text>',
     ])
 
     return svg_wrap(w, h, "\n".join(lines))
