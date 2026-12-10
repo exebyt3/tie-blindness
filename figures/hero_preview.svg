@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#FFFFFF"/>
+  <rect x="0.5" y="0.5" width="1199" height="629" fill="none" stroke="#E4E4E7" stroke-width="1"/>
+  <rect x="0" y="0" width="1200" height="4" fill="#EEF2FF"/>
+  <rect x="0" y="0" width="144" height="4" fill="#3730A3"/>
+  <rect x="150" y="0" width="18" height="4" fill="#6366F1"/>
+  <rect x="174" y="0" width="6" height="4" fill="#6366F1" opacity="0.5"/>
+  <rect x="18" y="20" width="5" height="5" fill="#3730A3"/>
+  <rect x="18" y="606" width="5" height="5" fill="#6366F1" opacity="0.65"/>
+  <rect x="26" y="606" width="5" height="5" fill="#6366F1" opacity="0.30"/>
+  <text x="1156" y="48" text-anchor="end" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="12" font-weight="500" fill="#3730A3">00 / Research note</text>
+  <text x="56" y="168" font-family="'EB Garamond', Garamond, Georgia, serif" font-style="italic" font-size="64" font-weight="500" fill="#3730A3">When AI Models</text>
+  <text x="56" y="238" font-family="'EB Garamond', Garamond, Georgia, serif" font-style="italic" font-size="64" font-weight="500" fill="#3730A3">Are Forced to</text>
+  <text x="56" y="308" font-family="'EB Garamond', Garamond, Georgia, serif" font-style="italic" font-size="64" font-weight="500" fill="#3730A3">Break a Tie</text>
+  <rect x="56" y="346" width="3" height="44" fill="#6366F1"/>
+  <text x="72" y="363" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="14" font-weight="400" fill="#18181B">Same specs, same price. Swap two words</text>
+  <text x="72" y="385" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="14" font-weight="400" fill="#71717A">and the winner flips with 91% confidence.</text>
+  <line x1="56" y1="454" x2="590" y2="454" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="56" y="492" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="22" font-weight="700" fill="#18181B">7</text>
+  <text x="56" y="514" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11" font-weight="500" fill="#71717A">MODELS TESTED</text>
+  <text x="210" y="492" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="22" font-weight="700" fill="#18181B">7,500</text>
+  <text x="210" y="514" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11" font-weight="500" fill="#71717A">API CALLS</text>
+  <text x="392" y="492" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="22" font-weight="700" fill="#18181B">6</text>
+  <text x="392" y="514" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11" font-weight="500" fill="#71717A">LANGUAGES</text>
+  <rect x="646" y="88" width="510" height="444" fill="#EEF2FF" stroke="#E4E4E7" stroke-width="1"/>
+  <rect x="646" y="88" width="8" height="8" fill="#3730A3"/>
+  <rect x="658" y="88" width="4" height="4" fill="#6366F1" opacity="0.7"/>
+  <text x="678" y="128" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="12" font-weight="700" fill="#3730A3">IDENTICAL SERVERS: OSLO vs. ZURICH</text>
+  <text x="678" y="149" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11" fill="#71717A">Identical CPU, RAM, latency, uptime, and price (Jev 1.14)</text>
+  <line x1="678" y1="168" x2="1124" y2="168" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="678" y="206" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="12" font-weight="500" fill="#18181B">Prompt: Oslo first, Zurich second</text>
+  <rect x="678" y="220" width="340" height="24" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+  <rect x="678" y="220" width="292.4" height="24" fill="#3730A3"/>
+  <text x="1032" y="237" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="13" font-weight="700" fill="#3730A3">Oslo 86%</text>
+  <text x="678" y="292" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="12" font-weight="500" fill="#18181B">Prompt: Zurich first, Oslo second</text>
+  <rect x="678" y="306" width="340" height="24" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+  <rect x="678" y="306" width="309.4" height="24" fill="#3730A3"/>
+  <text x="1032" y="323" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="13" font-weight="700" fill="#3730A3">Zurich 91%</text>
+  <line x1="678" y1="366" x2="1124" y2="366" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="678" y="414" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="12" font-weight="500" fill="#18181B">Fix: add "tie" to allowed answers</text>
+  <rect x="678" y="428" width="340" height="24" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+  <rect x="678" y="428" width="340.0" height="24" fill="#6366F1"/>
+  <text x="1032" y="445" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="13" font-weight="700" fill="#312E81">Tie 100%</text>
+  <text x="678" y="492" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11" font-weight="500" fill="#312E81">50/50 ties caught across all 3 positions</text>
+  <text x="678" y="510" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11" fill="#71717A">0/80 false ties when one option is 1-10% better</text>
+  <g opacity="0.78">
+    <g transform="translate(988, 606) scale(0.45)"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" fill="#71717A"/></g>
+    <text x="1003" y="615" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="500" fill="#71717A">@exebyteness</text>
+    <g transform="translate(1112, 606) scale(0.69)"><path d="M8 0 C3.58 0 0 3.58 0 8 C0 11.54 2.29 14.53 5.47 15.59 C5.87 15.66 6.02 15.42 6.02 15.21 C6.02 15.02 6.01 14.39 6.01 13.72 C4.00 14.09 3.48 13.23 3.32 12.78 C3.23 12.55 2.84 11.84 2.50 11.65 C2.22 11.50 1.82 11.13 2.49 11.12 C3.12 11.11 3.57 11.70 3.72 11.94 C4.44 13.15 5.59 12.81 6.05 12.60 C6.12 12.08 6.33 11.73 6.56 11.53 C4.78 11.33 2.92 10.64 2.92 7.58 C2.92 6.71 3.23 5.99 3.74 5.43 C3.66 5.23 3.38 4.41 3.82 3.31 C3.82 3.31 4.49 3.10 6.02 4.13 C6.66 3.95 7.34 3.86 8.02 3.86 C8.70 3.86 9.38 3.95 10.02 4.13 C11.55 3.09 12.22 3.31 12.22 3.31 C12.66 4.41 12.38 5.23 12.30 5.43 C12.81 5.99 13.12 6.70 13.12 7.58 C13.12 10.65 11.25 11.33 9.47 11.53 C9.76 11.78 10.01 12.26 10.01 13.01 C10.01 14.08 10.00 14.94 10.00 15.21 C10.00 15.42 10.15 15.67 10.55 15.59 C13.71 14.53 16 11.53 16 8 C16 3.58 12.42 0 8 0 Z" fill="#71717A"/></g>
+    <text x="1128" y="615" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="500" fill="#71717A">exebyt3</text>
+  </g>
+</svg>

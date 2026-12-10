@@ -1,5 +1,7 @@
 # When AI Models Are Forced to Break a Tie
 
+![When AI Models Are Forced to Break a Tie](figures/hero_preview.png)
+
 Jev is a fast “System-1” decision model that returns structured picks and their probabilities. A general-purpose large language model (LLM) generates text, which can be constrained to return a choice in JSON.
 
 Give Jev 1.14 two servers with identical specs and prices. Mention **Oslo** first and it picks Oslo with **86%** probability. Mention **Zurich** first and it picks Zurich with **91%** probability. The facts and the list of allowed answers stay the same.
