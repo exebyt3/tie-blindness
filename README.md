@@ -22,7 +22,7 @@ This repository tests **7 models** across **~7,500 API calls** and **6 languages
    - In JSON-schema LLMs (`enum: [A, B]`), **enum order** flips winners on **43–79%** of ties, and probabilities are much more overconfident than in `Jev`.
 5. **One `"tie"` option fixes `Jev` completely — with zero accuracy loss.** Adding a 3rd `"tie / escalate"` option makes `Jev 1.14` catch **100% of real ties (50/50)** regardless of button position (1st, 2nd, or 3rd) and across all 6 languages, with **0% false ties** when one option is genuinely better (even by 1%). On LLMs, the same button is fragile to position.
 
-![Position Bias on Symmetric Ties](figures/fig1_models_tie_bias.svg)
+![Position Bias on Symmetric Ties](figures/fig1_models_tie_bias.png)
 
 ---
 
@@ -51,7 +51,7 @@ When `Jev 1.14` chooses among 4 identical options (15 tuples, cyclic rotations):
 - **Text order** puts **51.2%** of all probability mass on the 1st option (wins **95%** of the time; uniform baseline is 25%).
 - **Schema key order** penalizes the 1st key (**23.1%**) and slightly boosts the last key (**26.8%**).
 
-![4-Way Position Curves](figures/fig2_k4_positions.svg)
+![4-Way Position Curves](figures/fig2_k4_positions.png)
 
 ---
 
@@ -64,7 +64,7 @@ When `Jev 1.14` chooses among 4 identical options (15 tuples, cyclic rotations):
 | `Jev 1.14` 2-call swap & average | Drops ≥75% false confidence from 90% → **5%** | — | Preserved | 2× calls |
 | `Qwen4-35B-A3B` + `"tie"` (3rd / 1st slot) | 97.5% / 57.5% | 8.8% (20% at 1% edge) | 91.2% | None (1 call) |
 
-![Tie Button Mitigation Across Positions](figures/fig3_tie_mitigation.svg)
+![Tie Button Mitigation Across Positions](figures/fig3_tie_mitigation.png)
 
 ---
 
@@ -82,7 +82,7 @@ When `Jev 1.14` chooses among 4 identical options (15 tuples, cyclic rotations):
 ```text
 ├── README.md        # This report
 ├── REPORT_RU.md     # Russian version
-├── figures/         # SVG charts
+├── figures/         # Publication charts (PNG + SVG)
 ├── data/            # 120-pair dataset (pairs.json) + all raw and summary JSONs
 └── scripts/         # Python 3.11+ scripts (standard library only, no pip installs)
 ```

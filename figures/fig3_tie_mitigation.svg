@@ -1,51 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="390" viewBox="0 0 820 390" shape-rendering="crispEdges">
-  <rect width="820" height="390" fill="#FFFFFF"/>
-  <rect x="0.5" y="0.5" width="819" height="389" fill="none" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="28" y="38" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#18181B">Adding a "Tie / Escalate" Option on Blank Pairs (by Button Position)</text>
-  <text x="28" y="60" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#71717A">Only Jev 1.14 achieves 100% tie detection across all 3 positions — with 0.0% false ties on real winners (δ ≥ 1%)</text>
-  <rect x="28" y="78" width="12" height="12" fill="#3730A3"/>
-  <text x="46" y="88" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#18181B">Tie 1st</text>
-  <rect x="130" y="78" width="12" height="12" fill="#6366F1"/>
-  <text x="148" y="88" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#18181B">Tie 2nd (middle)</text>
-  <rect x="275" y="78" width="12" height="12" fill="#71717A"/>
-  <text x="293" y="88" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#18181B">Tie 3rd (last)</text>
-  <line x1="68" y1="315.0" x2="780" y2="315.0" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="58" y="319.0" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#71717A">0%</text>
-  <line x1="68" y1="266.2" x2="780" y2="266.2" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="58" y="270.2" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#71717A">25%</text>
-  <line x1="68" y1="217.5" x2="780" y2="217.5" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="58" y="221.5" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#71717A">50%</text>
-  <line x1="68" y1="168.8" x2="780" y2="168.8" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="58" y="172.8" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#71717A">75%</text>
-  <line x1="68" y1="120.0" x2="780" y2="120.0" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="58" y="124.0" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#71717A">100%</text>
-  <line x1="68" y1="315" x2="780" y2="315" stroke="#18181B" stroke-width="1"/>
-  <rect x="110.0" y="120.0" width="34" height="195.0" fill="#3730A3"/>
-  <text x="127.0" y="115.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#3730A3">100%</text>
-  <rect x="148.0" y="120.0" width="34" height="195.0" fill="#6366F1"/>
-  <text x="165.0" y="115.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#6366F1">100%</text>
-  <rect x="186.0" y="120.0" width="34" height="195.0" fill="#71717A"/>
-  <text x="203.0" y="115.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#71717A">100%</text>
-  <text x="165" y="339" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#18181B">Jev 1.14</text>
-  <rect x="290.0" y="178.5" width="34" height="136.5" fill="#3730A3"/>
-  <text x="307.0" y="173.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#3730A3">70%</text>
-  <rect x="328.0" y="178.5" width="34" height="136.5" fill="#6366F1"/>
-  <text x="345.0" y="173.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#6366F1">70%</text>
-  <rect x="366.0" y="178.5" width="34" height="136.5" fill="#71717A"/>
-  <text x="383.0" y="173.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#71717A">70%</text>
-  <text x="345" y="339" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#18181B">Inkling-2-Mini</text>
-  <rect x="470.0" y="120.0" width="34" height="195.0" fill="#3730A3"/>
-  <text x="487.0" y="115.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#3730A3">100%</text>
-  <rect x="508.0" y="256.5" width="34" height="58.5" fill="#6366F1"/>
-  <text x="525.0" y="251.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#6366F1">30%</text>
-  <rect x="546.0" y="159.0" width="34" height="156.0" fill="#71717A"/>
-  <text x="563.0" y="154.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#71717A">80%</text>
-  <text x="525" y="339" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#18181B">GPT-4o-mini</text>
-  <rect x="650.0" y="276.0" width="34" height="39.0" fill="#3730A3"/>
-  <text x="667.0" y="271.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#3730A3">20%</text>
-  <rect x="688.0" y="237.0" width="34" height="78.0" fill="#6366F1"/>
-  <text x="705.0" y="232.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#6366F1">40%</text>
-  <rect x="726.0" y="198.0" width="34" height="117.0" fill="#71717A"/>
-  <text x="743.0" y="193.0" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600" fill="#71717A">60%</text>
-  <text x="705" y="339" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#18181B">Qwen4-35B-A3B</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="410" viewBox="0 0 860 410">
+  <rect width="860" height="410" fill="#FFFFFF"/>
+  <rect x="0.5" y="0.5" width="859" height="409" fill="none" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="32" y="42" font-family="'EB Garamond', Garamond, Georgia, serif" font-style="italic" font-size="25" font-weight="500" fill="#3730A3">Adding a "Tie / Escalate" Option on Blank Pairs</text>
+  <text x="32" y="64" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11" fill="#71717A">Tie detection rate by button slot — Jev 1.14 hits 100% everywhere with 0.0% false ties (delta &gt;= 1%)</text>
+  <rect x="32" y="84" width="11" height="11" fill="#3730A3"/>
+  <text x="50" y="94" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11" font-weight="500" fill="#18181B">Tie 1st</text>
+  <rect x="145" y="84" width="11" height="11" fill="#6366F1"/>
+  <text x="163" y="94" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11" font-weight="500" fill="#18181B">Tie 2nd (middle)</text>
+  <rect x="315" y="84" width="11" height="11" fill="#71717A"/>
+  <text x="333" y="94" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11" font-weight="500" fill="#18181B">Tie 3rd (last)</text>
+  <line x1="74" y1="332.0" x2="820" y2="332.0" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="64" y="336.0" text-anchor="end" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10.5" fill="#71717A">0%</text>
+  <line x1="74" y1="282.0" x2="820" y2="282.0" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="64" y="286.0" text-anchor="end" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10.5" fill="#71717A">25%</text>
+  <line x1="74" y1="232.0" x2="820" y2="232.0" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="64" y="236.0" text-anchor="end" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10.5" fill="#71717A">50%</text>
+  <line x1="74" y1="182.0" x2="820" y2="182.0" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="64" y="186.0" text-anchor="end" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10.5" fill="#71717A">75%</text>
+  <line x1="74" y1="132.0" x2="820" y2="132.0" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="64" y="136.0" text-anchor="end" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10.5" fill="#71717A">100%</text>
+  <line x1="74" y1="332" x2="820" y2="332" stroke="#18181B" stroke-width="1"/>
+  <rect x="113.0" y="132.0" width="38" height="200.0" fill="#3730A3"/>
+  <text x="132.0" y="126.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#3730A3">100%</text>
+  <rect x="156.0" y="132.0" width="38" height="200.0" fill="#6366F1"/>
+  <text x="175.0" y="126.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#6366F1">100%</text>
+  <rect x="199.0" y="132.0" width="38" height="200.0" fill="#71717A"/>
+  <text x="218.0" y="126.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#71717A">100%</text>
+  <text x="175" y="358" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11.5" font-weight="500" fill="#18181B">Jev 1.14</text>
+  <rect x="303.0" y="192.0" width="38" height="140.0" fill="#3730A3"/>
+  <text x="322.0" y="186.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#3730A3">70%</text>
+  <rect x="346.0" y="192.0" width="38" height="140.0" fill="#6366F1"/>
+  <text x="365.0" y="186.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#6366F1">70%</text>
+  <rect x="389.0" y="192.0" width="38" height="140.0" fill="#71717A"/>
+  <text x="408.0" y="186.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#71717A">70%</text>
+  <text x="365" y="358" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11.5" font-weight="500" fill="#18181B">Inkling-2-Mini</text>
+  <rect x="493.0" y="132.0" width="38" height="200.0" fill="#3730A3"/>
+  <text x="512.0" y="126.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#3730A3">100%</text>
+  <rect x="536.0" y="272.0" width="38" height="60.0" fill="#6366F1"/>
+  <text x="555.0" y="266.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#6366F1">30%</text>
+  <rect x="579.0" y="172.0" width="38" height="160.0" fill="#71717A"/>
+  <text x="598.0" y="166.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#71717A">80%</text>
+  <text x="555" y="358" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11.5" font-weight="500" fill="#18181B">GPT-4o-mini</text>
+  <rect x="683.0" y="292.0" width="38" height="40.0" fill="#3730A3"/>
+  <text x="702.0" y="286.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#3730A3">20%</text>
+  <rect x="726.0" y="252.0" width="38" height="80.0" fill="#6366F1"/>
+  <text x="745.0" y="246.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#6366F1">40%</text>
+  <rect x="769.0" y="212.0" width="38" height="120.0" fill="#71717A"/>
+  <text x="788.0" y="206.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#71717A">60%</text>
+  <text x="745" y="358" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11.5" font-weight="500" fill="#18181B">Qwen4-35B</text>
 </svg>
