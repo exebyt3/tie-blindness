@@ -32,11 +32,11 @@ A positive shift favors the first position. High reasoning still let order chang
 
 ![Position Bias on Symmetric Ties](figures/fig1_models_tie_bias.png)
 
-**How we measured probability.** Jev returns it directly. For the other models, the test required a JSON answer from a fixed list and estimated the odds from the API’s scores for the next piece of text (called `logprobs`), at the point where the two names first differ. An estimate can hit 0% or 100% when one option falls outside the five candidates the API reports. That happened on **31.0%** of GLM-5.4’s high-reasoning calls on ties. Across its remaining calls, the average probability assigned to the winner was **90.0%**. [Probability extraction code](scripts/exp7_llm_json_schema.py)
+**How we measured probability.** Jev returns it directly. For the other models, the test required a JSON answer from a fixed list and estimated the odds from the API’s scores for the next piece of text (called `logprobs`), at the point where the two names first differ. An estimate can hit 0% or 100% when one option falls outside the five candidates the API reports (31.0% of GLM-5.4 high-reasoning calls and 15.8% of Inkling-2-Mini calls on ties; 0% for Jev, Qwen4-35B, and Qwen4-Max). Across GLM-5.4’s remaining calls, the average probability assigned to the winner was **90.0%**; all **79/79** winner flips are confirmed directly from the parsed JSON choices, independent of `logprobs`. [Probability extraction code](scripts/exp7_llm_json_schema.py)
 
 ## What changes the result?
 
-- **A real advantage.** Jev always picked the better option in the tests with numerical advantages of 0.1%, 0.5%, 1%, or 2%. Its average probability for the worse option was **0.2%** across those tests. With **32** trade-offs like “cheaper or faster,” reordering changed the winner on **2 pairs (6.2%)**. [Numerical advantages](data/exp1_results.json), [trade-offs](data/exp10_tradeoffs_results.json)
+- **A real advantage.** Jev picked the better option in **100%** of runs with numerical advantages from **0.5% to 50%** (for example, `$100` vs. `$100.5`), giving the worse option at most **0.2%** average probability. With **32** trade-offs like “cheaper or faster,” reordering changed the winner on **2 pairs (6.2%)**. [Numerical advantages](data/exp1_results.json), [trade-offs](data/exp10_tradeoffs_results.json)
 - **More equal options.** Across **15 sets** of four equal options, Jev gave the first one mentioned **51.2%** probability on average and picked it in **95%** of runs. Each option would get **25%** in an even split. In the answer list, the first slot averaged **23.1%** and the last **26.8%**. [Results with three and four options](data/exp4_results.json)
 
 ![4-Way Position Curves](figures/fig2_k4_positions.png)
@@ -45,11 +45,11 @@ A positive shift favors the first position. High reasoning still let order chang
 
 | Approach | Result |
 |---|---|
-| Add “tie” to Jev’s allowed answers | **50/50** ties caught in each of the three positions. **0/80** false ties when one option was 1–10% better. |
-| Use Jev’s five-level comparison scale (`Score`) | **20/20** pairs landed at “equal” in both orders after rounding to the nearest level. **0/80** false ties in the same clear-winner tests. |
-| Ask Jev twice and average the probabilities | Reversing both orders on the second call cut picks with at least 75% probability from **90% to 5%** on the 40 workplace ties. |
+| Add “tie” to Jev’s allowed answers | **50/50** ties caught in each of the three positions. **0/80** false ties when one option was 1–10% better (with “tie” listed last). |
+| Use Jev’s five-level comparison scale (`Score`) | **20/20** pairs landed at “equal” in both orders after rounding to the nearest level (10/10 workplace ties + 10/10 everyday pairs). **0/80** false ties in the same clear-winner tests. |
+| Average Jev across two reversed orders | Averaging the two opposing order calls cut picks with at least 75% probability from **90% to 5%** on the 40 workplace ties (and to **0%** across all four combinations). |
 
-Answer position still mattered for Qwen4-35B-A3B. It caught **57.5%** of workplace ties with “tie” listed first and **97.5%** with it listed last. The chart below shows the separate test with **10 pairs** that give only labels. [Jev tie tests](data/exp2_results.json), [language-model tie tests](data/exp2c_llm_tie_results.json), [middle-position test](data/exp2d_tie_mid_summary.json), [comparison-scale results](data/exp5_results.json), [false-tie tests](data/exp8_false_ties_results.json)
+Answer position still mattered for Qwen4-35B-A3B. It caught **57.5%** of workplace ties with “tie” listed first, **60.0%** in the middle, and **97.5%** with it listed last. The chart below shows the separate test with **10 pairs** that give only labels. [Jev tie tests](data/exp2_results.json), [language-model tie tests](data/exp2c_llm_tie_results.json), [middle-position test](data/exp2d_tie_mid_results.json), [comparison-scale results](data/exp5_results.json), [false-tie tests](data/exp8_false_ties_results.json)
 
 ![Tie Button Mitigation Across Positions](figures/fig3_tie_mitigation.png)
 
@@ -63,7 +63,7 @@ Answer position still mattered for Qwen4-35B-A3B. It caught **57.5%** of workpla
 
 [Dataset](data/pairs.json) · [Raw results and summaries](data/) · [Python scripts](scripts/) · [Russian report](REPORT_RU.md) · [MIT license](LICENSE)
 
-With an OpenRouter API key in `OPENROUTER_API_KEY`, run the benchmark in a scratch directory. The scripts write their results to the current directory.
+With Python 3.10+ (standard library only; ImageMagick `convert` optional for PNG charts) and an OpenRouter API key in `OPENROUTER_API_KEY`, run scripts in a scratch directory. All **10,412** logged API calls across every experiment live in `data/`.
 
 ```bash
 repo="$PWD"

@@ -9,7 +9,7 @@
   <text x="68" y="40" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11" font-weight="500" fill="#3730A3">03 / Mitigation</text>
   <text x="56" y="84" font-family="'EB Garamond', Garamond, Georgia, serif" font-style="italic" font-size="32" font-weight="500" fill="#3730A3">Adding a "Tie" Option on Label-Only Pairs</text>
   <rect x="56" y="96" width="2" height="15" fill="#6366F1"/>
-  <text x="68" y="108" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11.5" font-weight="400" fill="#71717A">Tie detection by button slot: Jev 1.14 hits 100% everywhere with 0% false ties on clear winners</text>
+  <text x="68" y="108" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11.5" font-weight="400" fill="#71717A">Tie detection by button slot: Jev 1.14 hits 100% in all 3 slots (0/80 false ties with tie listed last)</text>
   <line x1="56" y1="424" x2="864" y2="424" stroke="#E4E4E7" stroke-width="1"/>
   <rect x="56" y="132" width="14" height="5" fill="#3730A3"/>
   <text x="78" y="138" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11" font-weight="500" fill="#18181B">Tie 1st</text>
@@ -34,22 +34,22 @@
   <text x="200" y="402" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11.5" font-weight="500" fill="#18181B">Jev 1.14</text>
   <rect x="342.0" y="243.0" width="28" height="133.0" fill="#3730A3"/>
   <text x="356.0" y="236.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#3730A3">70%</text>
-  <rect x="376.0" y="243.0" width="28" height="133.0" fill="#6366F1"/>
-  <text x="390.0" y="236.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#312E81">70%</text>
+  <rect x="376.0" y="319.0" width="28" height="57.0" fill="#6366F1"/>
+  <text x="390.0" y="312.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#312E81">30%</text>
   <rect x="410.0" y="243.0" width="28" height="133.0" fill="#EEF2FF" stroke="#3730A3" stroke-width="1.2"/>
   <text x="424.0" y="236.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#18181B">70%</text>
   <text x="390" y="402" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11.5" font-weight="500" fill="#18181B">Inkling-2-Mini</text>
   <rect x="532.0" y="186.0" width="28" height="190.0" fill="#3730A3"/>
   <text x="546.0" y="179.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#3730A3">100%</text>
-  <rect x="566.0" y="319.0" width="28" height="57.0" fill="#6366F1"/>
-  <text x="580.0" y="312.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#312E81">30%</text>
+  <rect x="566.0" y="300.0" width="28" height="76.0" fill="#6366F1"/>
+  <text x="580.0" y="293.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#312E81">40%</text>
   <rect x="600.0" y="224.0" width="28" height="152.0" fill="#EEF2FF" stroke="#3730A3" stroke-width="1.2"/>
   <text x="614.0" y="217.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#18181B">80%</text>
   <text x="580" y="402" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11.5" font-weight="500" fill="#18181B">GPT-4o-mini</text>
   <rect x="722.0" y="338.0" width="28" height="38.0" fill="#3730A3"/>
   <text x="736.0" y="331.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#3730A3">20%</text>
-  <rect x="756.0" y="300.0" width="28" height="76.0" fill="#6366F1"/>
-  <text x="770.0" y="293.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#312E81">40%</text>
+  <rect x="756.0" y="338.0" width="28" height="38.0" fill="#6366F1"/>
+  <text x="770.0" y="331.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#312E81">20%</text>
   <rect x="790.0" y="262.0" width="28" height="114.0" fill="#EEF2FF" stroke="#3730A3" stroke-width="1.2"/>
   <text x="804.0" y="255.0" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="10" font-weight="700" fill="#18181B">60%</text>
   <text x="770" y="402" text-anchor="middle" font-family="'Roboto Mono', ui-monospace, 'Courier New', monospace" font-size="11.5" font-weight="500" fill="#18181B">Qwen4-35B</text>

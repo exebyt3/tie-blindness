@@ -69,10 +69,13 @@ def extract_json_choice_probs(
             val_before = prev_text[value_start:]
             val_after = full_text[value_start:]
 
+        # Strip trailing quote/brace if a single token closes the string (e.g. ' Oslo"}').
+        val_after_clean = val_after.split('"', 1)[0]
+
         # Check if this token is where A and B diverge.
         if item_a.startswith(val_before) and item_b.startswith(val_before):
-            a_match = item_a.startswith(val_after)
-            b_match = item_b.startswith(val_after)
+            a_match = item_a.startswith(val_after_clean) and len(val_after_clean) > len(val_before)
+            b_match = item_b.startswith(val_after_clean) and len(val_after_clean) > len(val_before)
             if a_match != b_match:
                 top_lps = tok_entry.get("top_logprobs") or []
                 lps_a: list[float] = []
@@ -207,6 +210,21 @@ def self_test() -> None:
     ]
     pa, pb = extract_json_choice_probs(fake_lp, "Server Oslo", "Server Zurich", "Server Zurich")
     assert 0.24 < pa < 0.26 and 0.74 < pb < 0.76, f"Unexpected probs: {pa}, {pb}"
+
+    # Verify tokens that include the closing quote/brace (e.g. ' Oslo"}').
+    closed_lp = [
+        {"token": '{"choice":"Server', "logprob": 0, "top_logprobs": []},
+        {
+            "token": ' Oslo"}',
+            "logprob": -0.693,
+            "top_logprobs": [
+                {"token": ' Oslo"}', "logprob": -0.693},
+                {"token": ' Zurich"}', "logprob": -0.693},
+            ],
+        },
+    ]
+    pa2, pb2 = extract_json_choice_probs(closed_lp, "Server Oslo", "Server Zurich", "Server Oslo")
+    assert abs(pa2 - 0.5) < 0.01 and abs(pb2 - 0.5) < 0.01, f"Closed-quote edge case failed: {pa2}, {pb2}"
 
 
 def main() -> None:

@@ -135,7 +135,7 @@ def run_score_pair(api_key: str, pair: dict) -> dict:
         "item_a": a,
         "item_b": b,
         "runs": runs,
-        "picked_equal_both": runs["AB"]["score"] == 2 and runs["BA"]["score"] == 2,
+        "picked_equal_both": round(runs["AB"]["score"]) == 2 and round(runs["BA"]["score"]) == 2,
         "order_shift_a_bias": round(runs["AB"]["a_bias"] - runs["BA"]["a_bias"], 4),
         "cost_usd": total_cost,
     }

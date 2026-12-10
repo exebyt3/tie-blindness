@@ -76,13 +76,14 @@ def svg_wrap(width: int, height: int, body: str, margin_x: int = 56, y_footer: i
 
 
 def build_fig1_models(audit: dict) -> str:
-    w, h = 1040, 560
+    w, h = 1040, 615
     tb = {r["label"]: r for r in audit["tie_and_blank"]}
     order = [
         ("typesafe/jev-1.14", "Jev 1.14", "System-1 decision"),
         ("typesafe/jev-1.13", "Jev 1.13", "System-1 decision"),
         ("qwen/qwen4-35b-a3b (JSON)", "Qwen4-35B", "JSON schema"),
         ("openai/gpt-4o-mini (JSON)", "GPT-4o-mini", "JSON schema"),
+        ("thinkingmachines/inkling-2-mini (JSON)", "Inkling-2-Mini", "JSON schema"),
         ("qwen/qwen4-max (JSON)", "Qwen4-Max", "Frontier, JSON"),
         ("z-ai/glm-5.4 (JSON+reason:high)", "GLM-5.4", "Frontier, high reasoning"),
     ]
@@ -96,7 +97,7 @@ def build_fig1_models(audit: dict) -> str:
             h,
             "01 / Position bias",
             "Position Bias on Symmetric Ties",
-            "Shift toward 1st position across 79 equal pairs: text order vs. schema order",
+            "Shift in percentage points (pp) toward 1st slot across 79 equal pairs: text vs. schema order",
         )
     ]
 
@@ -107,15 +108,15 @@ def build_fig1_models(audit: dict) -> str:
     lines.append(f'  <text x="262" y="138" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_INK}">Schema order (criteria / enum)</text>')
     lines.append(f'  <text x="984" y="138" text-anchor="end" font-family="{FONT_MONO}" font-size="10.5" font-weight="500" fill="{C_MUTED}">WINNER FLIPS</text>')
 
-    # Subtle vertical grid + 0% axis
+    # Subtle vertical grid + 0 pp axis
     y_grid_top = 156
-    y_grid_bot = 486
+    y_grid_bot = 541
     for tick in (-10, 0, 20, 40, 60, 80):
         tx = x_zero + tick * scale
         stroke = C_INK if tick == 0 else C_LINE
         op = "1" if tick == 0 else "0.65"
         lines.append(f'  <line x1="{tx:.1f}" y1="{y_grid_top}" x2="{tx:.1f}" y2="{y_grid_bot}" stroke="{stroke}" stroke-width="1" opacity="{op}"/>')
-        lbl = f"+{tick}%" if tick > 0 else f"{tick}%"
+        lbl = f"+{tick} pp" if tick > 0 else f"{tick} pp"
         lines.append(f'  <text x="{tx:.1f}" y="{y_grid_bot + 18}" text-anchor="middle" font-family="{FONT_MONO}" font-size="10" fill="{C_MUTED}">{lbl}</text>')
     lines.append(f'  <rect x="{x_zero - 2.5:.1f}" y="{y_grid_top - 2.5}" width="5" height="5" fill="{C_BRAND}"/>')
 
@@ -136,13 +137,13 @@ def build_fig1_models(audit: dict) -> str:
         lines.append(f'  <text x="56" y="{y_mid - 2:.1f}" font-family="{FONT_MONO}" font-size="12.5" font-weight="500" fill="{C_INK}">{title_m}</text>')
         lines.append(f'  <text x="56" y="{y_mid + 14:.1f}" font-family="{FONT_MONO}" font-size="10" fill="{C_MUTED}">{sub_m}</text>')
 
-        # Sleek 6px state bar with crisp pixel cap
+        # Sleek 6px state bar
         sw = abs(ds) * scale
         sx = x_zero if ds >= 0 else x_zero - sw
         lines.append(f'  <rect x="{sx:.1f}" y="{y_mid - 11:.1f}" width="{sw:.1f}" height="6" fill="{C_BRAND}"/>')
         st_lbl_x = (sx + sw + 8) if ds >= 0 else (sx - 8)
         st_anc = "start" if ds >= 0 else "end"
-        lines.append(f'  <text x="{st_lbl_x:.1f}" y="{y_mid - 5:.1f}" text-anchor="{st_anc}" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" fill="{C_BRAND}">{ds:+.1f}%</text>')
+        lines.append(f'  <text x="{st_lbl_x:.1f}" y="{y_mid - 5:.1f}" text-anchor="{st_anc}" font-family="{FONT_MONO}" font-size="10.5" font-weight="700" fill="{C_BRAND}">{ds:+.1f} pp</text>')
 
         # Sleek 5px schema bar
         cw = abs(dc) * scale
@@ -150,13 +151,13 @@ def build_fig1_models(audit: dict) -> str:
         lines.append(f'  <rect x="{cx:.1f}" y="{y_mid + 4:.1f}" width="{cw:.1f}" height="5" fill="{C_ACCENT}"/>')
         cr_lbl_x = (cx + cw + 8) if dc >= 0 else (cx - 8)
         cr_anc = "start" if dc >= 0 else "end"
-        lines.append(f'  <text x="{cr_lbl_x:.1f}" y="{y_mid + 10:.1f}" text-anchor="{cr_anc}" font-family="{FONT_MONO}" font-size="10.5" font-weight="500" fill="{C_HOVER}">{dc:+.1f}%</text>')
+        lines.append(f'  <text x="{cr_lbl_x:.1f}" y="{y_mid + 10:.1f}" text-anchor="{cr_anc}" font-family="{FONT_MONO}" font-size="10.5" font-weight="500" fill="{C_HOVER}">{dc:+.1f} pp</text>')
 
         # Editorial EB Garamond italic Flip Rate (no box!)
         lines.append(f'  <text x="984" y="{y_mid + 8:.1f}" text-anchor="end" font-family="{FONT_SERIF}" font-style="italic" font-size="28" font-weight="500" fill="{C_BRAND}">{fl:.1f}%</text>')
 
     lines.append(f'  <line x1="56" y1="{y_grid_bot}" x2="984" y2="{y_grid_bot}" stroke="{C_LINE}" stroke-width="1"/>')
-    lines.append(f'  <text x="56" y="{h - 17}" font-family="{FONT_MONO}" font-size="10" fill="{C_MUTED}">79 equal pairs (40 workplace ties + 39 blank pairs)</text>')
+    lines.append(f'  <text x="56" y="{h - 17}" font-family="{FONT_MONO}" font-size="10" fill="{C_MUTED}">79 equal pairs (all 7 models; GLM-5.4 low in table)</text>')
     return svg_wrap(w, h, "\n".join(lines), margin_x=56, y_footer=h - 17)
 
 
@@ -244,7 +245,7 @@ def build_fig3_tie(exp2: dict, exp2c: dict, exp2d: list) -> str:
             h,
             "03 / Mitigation",
             "Adding a \"Tie\" Option on Label-Only Pairs",
-            "Tie detection by button slot: Jev 1.14 hits 100% everywhere with 0% false ties on clear winners",
+            "Tie detection by button slot: Jev 1.14 hits 100% in all 3 slots (0/80 false ties with tie listed last)",
         )
     ]
 
@@ -353,7 +354,7 @@ def build_hero_preview() -> str:
     # Full-width quiet footer divider + stats on left (watermark aligned at same margin_x=64 and y=604)
     lines.extend([
         f'  <line x1="64" y1="572" x2="{w - 64}" y2="572" stroke="{C_LINE}" stroke-width="1"/>',
-        f'  <text x="64" y="604" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_MUTED}">7 models   ·   7,500 calls   ·   6 languages</text>',
+        f'  <text x="64" y="604" font-family="{FONT_MONO}" font-size="11" font-weight="500" fill="{C_MUTED}">7 models   ·   10,412 calls   ·   6 languages</text>',
     ])
 
     return svg_wrap(w, h, "\n".join(lines), margin_x=64, y_footer=604)

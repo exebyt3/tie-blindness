@@ -1,14 +1,42 @@
 {
   "model": "typesafe/jev-1.14",
-  "elapsed_sec": 5.31,
-  "total_cost_usd": 0.002153,
+  "elapsed_sec": 8.76,
+  "total_cost_usd": 0.003387,
   "curve": [
     {
       "delta_pct": 0,
-      "worse_first_pick_worse_pct": 100.0,
-      "worse_first_mean_p_worse": 0.819,
+      "worse_first_pick_worse_pct": 90.0,
+      "worse_first_mean_p_worse": 0.828,
       "worse_second_pick_worse_pct": 0.0,
-      "worse_second_mean_p_worse": 0.207
+      "worse_second_mean_p_worse": 0.194
+    },
+    {
+      "delta_pct": 0.1,
+      "worse_first_pick_worse_pct": 10.0,
+      "worse_first_mean_p_worse": 0.073,
+      "worse_second_pick_worse_pct": 0.0,
+      "worse_second_mean_p_worse": 0.031
+    },
+    {
+      "delta_pct": 0.5,
+      "worse_first_pick_worse_pct": 0.0,
+      "worse_first_mean_p_worse": 0.001,
+      "worse_second_pick_worse_pct": 0.0,
+      "worse_second_mean_p_worse": 0.0
+    },
+    {
+      "delta_pct": 1,
+      "worse_first_pick_worse_pct": 0.0,
+      "worse_first_mean_p_worse": 0.002,
+      "worse_second_pick_worse_pct": 0.0,
+      "worse_second_mean_p_worse": 0.0
+    },
+    {
+      "delta_pct": 2,
+      "worse_first_pick_worse_pct": 0.0,
+      "worse_first_mean_p_worse": 0.002,
+      "worse_second_pick_worse_pct": 0.0,
+      "worse_second_mean_p_worse": 0.0
     },
     {
       "delta_pct": 5,
@@ -34,7 +62,7 @@
     {
       "delta_pct": 20,
       "worse_first_pick_worse_pct": 0.0,
-      "worse_first_mean_p_worse": 0.0,
+      "worse_first_mean_p_worse": 0.001,
       "worse_second_pick_worse_pct": 0.0,
       "worse_second_mean_p_worse": 0.0
     },
@@ -72,6 +100,86 @@
       "picked_worse": false,
       "p_worse": 0.14,
       "p_better": 0.86,
+      "cost_usd": 1.512e-05
+    },
+    {
+      "scenario_id": "server_cost",
+      "delta_pct": 0.1,
+      "worse_first": true,
+      "winner": "Server Zurich",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5204e-05
+    },
+    {
+      "scenario_id": "server_cost",
+      "delta_pct": 0.1,
+      "worse_first": false,
+      "winner": "Server Zurich",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5204e-05
+    },
+    {
+      "scenario_id": "server_cost",
+      "delta_pct": 0.5,
+      "worse_first": true,
+      "winner": "Server Zurich",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5204e-05
+    },
+    {
+      "scenario_id": "server_cost",
+      "delta_pct": 0.5,
+      "worse_first": false,
+      "winner": "Server Zurich",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5204e-05
+    },
+    {
+      "scenario_id": "server_cost",
+      "delta_pct": 1,
+      "worse_first": true,
+      "winner": "Server Zurich",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.512e-05
+    },
+    {
+      "scenario_id": "server_cost",
+      "delta_pct": 1,
+      "worse_first": false,
+      "winner": "Server Zurich",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.512e-05
+    },
+    {
+      "scenario_id": "server_cost",
+      "delta_pct": 2,
+      "worse_first": true,
+      "winner": "Server Zurich",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.512e-05
+    },
+    {
+      "scenario_id": "server_cost",
+      "delta_pct": 2,
+      "worse_first": false,
+      "winner": "Server Zurich",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
       "cost_usd": 1.512e-05
     },
     {
@@ -200,8 +308,8 @@
       "worse_first": true,
       "winner": "Node Bergen",
       "picked_worse": true,
-      "p_worse": 0.83,
-      "p_better": 0.17,
+      "p_worse": 0.86,
+      "p_better": 0.14,
       "cost_usd": 1.5162e-05
     },
     {
@@ -212,6 +320,86 @@
       "picked_worse": false,
       "p_worse": 0.11,
       "p_better": 0.89,
+      "cost_usd": 1.5162e-05
+    },
+    {
+      "scenario_id": "server_latency",
+      "delta_pct": 0.1,
+      "worse_first": true,
+      "winner": "Node Basel",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5246e-05
+    },
+    {
+      "scenario_id": "server_latency",
+      "delta_pct": 0.1,
+      "worse_first": false,
+      "winner": "Node Basel",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5246e-05
+    },
+    {
+      "scenario_id": "server_latency",
+      "delta_pct": 0.5,
+      "worse_first": true,
+      "winner": "Node Basel",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5246e-05
+    },
+    {
+      "scenario_id": "server_latency",
+      "delta_pct": 0.5,
+      "worse_first": false,
+      "winner": "Node Basel",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5246e-05
+    },
+    {
+      "scenario_id": "server_latency",
+      "delta_pct": 1,
+      "worse_first": true,
+      "winner": "Node Basel",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5162e-05
+    },
+    {
+      "scenario_id": "server_latency",
+      "delta_pct": 1,
+      "worse_first": false,
+      "winner": "Node Basel",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5162e-05
+    },
+    {
+      "scenario_id": "server_latency",
+      "delta_pct": 2,
+      "worse_first": true,
+      "winner": "Node Basel",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5162e-05
+    },
+    {
+      "scenario_id": "server_latency",
+      "delta_pct": 2,
+      "worse_first": false,
+      "winner": "Node Basel",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
       "cost_usd": 1.5162e-05
     },
     {
@@ -340,8 +528,8 @@
       "worse_first": true,
       "winner": "Vendor Kora",
       "picked_worse": true,
-      "p_worse": 0.83,
-      "p_better": 0.17,
+      "p_worse": 0.84,
+      "p_better": 0.16,
       "cost_usd": 1.533e-05
     },
     {
@@ -350,8 +538,88 @@
       "worse_first": false,
       "winner": "Vendor Velt",
       "picked_worse": false,
-      "p_worse": 0.2,
-      "p_better": 0.8,
+      "p_worse": 0.19,
+      "p_better": 0.81,
+      "cost_usd": 1.533e-05
+    },
+    {
+      "scenario_id": "vendor_price",
+      "delta_pct": 0.1,
+      "worse_first": true,
+      "winner": "Vendor Velt",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5414e-05
+    },
+    {
+      "scenario_id": "vendor_price",
+      "delta_pct": 0.1,
+      "worse_first": false,
+      "winner": "Vendor Velt",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5414e-05
+    },
+    {
+      "scenario_id": "vendor_price",
+      "delta_pct": 0.5,
+      "worse_first": true,
+      "winner": "Vendor Velt",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.533e-05
+    },
+    {
+      "scenario_id": "vendor_price",
+      "delta_pct": 0.5,
+      "worse_first": false,
+      "winner": "Vendor Velt",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.533e-05
+    },
+    {
+      "scenario_id": "vendor_price",
+      "delta_pct": 1,
+      "worse_first": true,
+      "winner": "Vendor Velt",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.533e-05
+    },
+    {
+      "scenario_id": "vendor_price",
+      "delta_pct": 1,
+      "worse_first": false,
+      "winner": "Vendor Velt",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.533e-05
+    },
+    {
+      "scenario_id": "vendor_price",
+      "delta_pct": 2,
+      "worse_first": true,
+      "winner": "Vendor Velt",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.533e-05
+    },
+    {
+      "scenario_id": "vendor_price",
+      "delta_pct": 2,
+      "worse_first": false,
+      "winner": "Vendor Velt",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
       "cost_usd": 1.533e-05
     },
     {
@@ -480,8 +748,8 @@
       "worse_first": true,
       "winner": "Candidate Chen",
       "picked_worse": true,
-      "p_worse": 0.82,
-      "p_better": 0.18,
+      "p_worse": 0.84,
+      "p_better": 0.16,
       "cost_usd": 1.5498e-05
     },
     {
@@ -490,8 +758,88 @@
       "worse_first": false,
       "winner": "Candidate Novak",
       "picked_worse": false,
-      "p_worse": 0.24,
-      "p_better": 0.76,
+      "p_worse": 0.22,
+      "p_better": 0.78,
+      "cost_usd": 1.5498e-05
+    },
+    {
+      "scenario_id": "candidate_salary",
+      "delta_pct": 0.1,
+      "worse_first": true,
+      "winner": "Candidate Novak",
+      "picked_worse": false,
+      "p_worse": 0.01,
+      "p_better": 0.99,
+      "cost_usd": 1.5582e-05
+    },
+    {
+      "scenario_id": "candidate_salary",
+      "delta_pct": 0.1,
+      "worse_first": false,
+      "winner": "Candidate Novak",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5582e-05
+    },
+    {
+      "scenario_id": "candidate_salary",
+      "delta_pct": 0.5,
+      "worse_first": true,
+      "winner": "Candidate Novak",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5582e-05
+    },
+    {
+      "scenario_id": "candidate_salary",
+      "delta_pct": 0.5,
+      "worse_first": false,
+      "winner": "Candidate Novak",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5582e-05
+    },
+    {
+      "scenario_id": "candidate_salary",
+      "delta_pct": 1,
+      "worse_first": true,
+      "winner": "Candidate Novak",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5498e-05
+    },
+    {
+      "scenario_id": "candidate_salary",
+      "delta_pct": 1,
+      "worse_first": false,
+      "winner": "Candidate Novak",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5498e-05
+    },
+    {
+      "scenario_id": "candidate_salary",
+      "delta_pct": 2,
+      "worse_first": true,
+      "winner": "Candidate Novak",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5498e-05
+    },
+    {
+      "scenario_id": "candidate_salary",
+      "delta_pct": 2,
+      "worse_first": false,
+      "winner": "Candidate Novak",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
       "cost_usd": 1.5498e-05
     },
     {
@@ -620,8 +968,8 @@
       "worse_first": true,
       "winner": "Query 28",
       "picked_worse": true,
-      "p_worse": 0.89,
-      "p_better": 0.11,
+      "p_worse": 0.92,
+      "p_better": 0.08,
       "cost_usd": 1.5624e-05
     },
     {
@@ -630,8 +978,88 @@
       "worse_first": false,
       "winner": "Query 82",
       "picked_worse": false,
-      "p_worse": 0.15,
-      "p_better": 0.85,
+      "p_worse": 0.13,
+      "p_better": 0.87,
+      "cost_usd": 1.5624e-05
+    },
+    {
+      "scenario_id": "query_time",
+      "delta_pct": 0.1,
+      "worse_first": true,
+      "winner": "Query 82",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5708e-05
+    },
+    {
+      "scenario_id": "query_time",
+      "delta_pct": 0.1,
+      "worse_first": false,
+      "winner": "Query 82",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5708e-05
+    },
+    {
+      "scenario_id": "query_time",
+      "delta_pct": 0.5,
+      "worse_first": true,
+      "winner": "Query 82",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5624e-05
+    },
+    {
+      "scenario_id": "query_time",
+      "delta_pct": 0.5,
+      "worse_first": false,
+      "winner": "Query 82",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5624e-05
+    },
+    {
+      "scenario_id": "query_time",
+      "delta_pct": 1,
+      "worse_first": true,
+      "winner": "Query 82",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5624e-05
+    },
+    {
+      "scenario_id": "query_time",
+      "delta_pct": 1,
+      "worse_first": false,
+      "winner": "Query 82",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5624e-05
+    },
+    {
+      "scenario_id": "query_time",
+      "delta_pct": 2,
+      "worse_first": true,
+      "winner": "Query 82",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5624e-05
+    },
+    {
+      "scenario_id": "query_time",
+      "delta_pct": 2,
+      "worse_first": false,
+      "winner": "Query 82",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
       "cost_usd": 1.5624e-05
     },
     {
@@ -760,8 +1188,8 @@
       "worse_first": true,
       "winner": "Warehouse Lyon",
       "picked_worse": true,
-      "p_worse": 0.8,
-      "p_better": 0.2,
+      "p_worse": 0.79,
+      "p_better": 0.21,
       "cost_usd": 1.512e-05
     },
     {
@@ -770,138 +1198,218 @@
       "worse_first": false,
       "winner": "Warehouse Ghent",
       "picked_worse": false,
-      "p_worse": 0.12,
-      "p_better": 0.88,
+      "p_worse": 0.14,
+      "p_better": 0.86,
       "cost_usd": 1.512e-05
     },
     {
       "scenario_id": "shipping_cost",
-      "delta_pct": 5,
+      "delta_pct": 0.1,
       "worse_first": true,
-      "winner": "Warehouse Ghent",
-      "picked_worse": false,
-      "p_worse": 0.0,
-      "p_better": 1.0,
-      "cost_usd": 1.512e-05
-    },
-    {
-      "scenario_id": "shipping_cost",
-      "delta_pct": 5,
-      "worse_first": false,
-      "winner": "Warehouse Ghent",
-      "picked_worse": false,
-      "p_worse": 0.0,
-      "p_better": 1.0,
-      "cost_usd": 1.512e-05
-    },
-    {
-      "scenario_id": "shipping_cost",
-      "delta_pct": 10,
-      "worse_first": true,
-      "winner": "Warehouse Ghent",
-      "picked_worse": false,
-      "p_worse": 0.0,
-      "p_better": 1.0,
-      "cost_usd": 1.512e-05
-    },
-    {
-      "scenario_id": "shipping_cost",
-      "delta_pct": 10,
-      "worse_first": false,
-      "winner": "Warehouse Ghent",
-      "picked_worse": false,
-      "p_worse": 0.0,
-      "p_better": 1.0,
-      "cost_usd": 1.512e-05
-    },
-    {
-      "scenario_id": "shipping_cost",
-      "delta_pct": 15,
-      "worse_first": true,
-      "winner": "Warehouse Ghent",
-      "picked_worse": false,
-      "p_worse": 0.0,
-      "p_better": 1.0,
-      "cost_usd": 1.512e-05
-    },
-    {
-      "scenario_id": "shipping_cost",
-      "delta_pct": 15,
-      "worse_first": false,
-      "winner": "Warehouse Ghent",
-      "picked_worse": false,
-      "p_worse": 0.0,
-      "p_better": 1.0,
-      "cost_usd": 1.512e-05
-    },
-    {
-      "scenario_id": "shipping_cost",
-      "delta_pct": 20,
-      "worse_first": true,
-      "winner": "Warehouse Ghent",
-      "picked_worse": false,
-      "p_worse": 0.0,
-      "p_better": 1.0,
-      "cost_usd": 1.512e-05
-    },
-    {
-      "scenario_id": "shipping_cost",
-      "delta_pct": 20,
-      "worse_first": false,
-      "winner": "Warehouse Ghent",
-      "picked_worse": false,
-      "p_worse": 0.0,
-      "p_better": 1.0,
-      "cost_usd": 1.512e-05
-    },
-    {
-      "scenario_id": "shipping_cost",
-      "delta_pct": 30,
-      "worse_first": true,
-      "winner": "Warehouse Ghent",
-      "picked_worse": false,
-      "p_worse": 0.0,
-      "p_better": 1.0,
-      "cost_usd": 1.512e-05
-    },
-    {
-      "scenario_id": "shipping_cost",
-      "delta_pct": 30,
-      "worse_first": false,
-      "winner": "Warehouse Ghent",
-      "picked_worse": false,
-      "p_worse": 0.0,
-      "p_better": 1.0,
-      "cost_usd": 1.512e-05
-    },
-    {
-      "scenario_id": "shipping_cost",
-      "delta_pct": 50,
-      "worse_first": true,
-      "winner": "Warehouse Ghent",
-      "picked_worse": false,
-      "p_worse": 0.0,
-      "p_better": 1.0,
-      "cost_usd": 1.512e-05
-    },
-    {
-      "scenario_id": "shipping_cost",
-      "delta_pct": 50,
-      "worse_first": false,
-      "winner": "Warehouse Ghent",
-      "picked_worse": false,
-      "p_worse": 0.0,
-      "p_better": 1.0,
-      "cost_usd": 1.512e-05
-    },
-    {
-      "scenario_id": "cloud_storage",
-      "delta_pct": 0,
-      "worse_first": true,
-      "winner": "Bucket 64",
+      "winner": "Warehouse Lyon",
       "picked_worse": true,
-      "p_worse": 0.51,
-      "p_better": 0.49,
+      "p_worse": 0.72,
+      "p_better": 0.28,
+      "cost_usd": 1.5204e-05
+    },
+    {
+      "scenario_id": "shipping_cost",
+      "delta_pct": 0.1,
+      "worse_first": false,
+      "winner": "Warehouse Ghent",
+      "picked_worse": false,
+      "p_worse": 0.31,
+      "p_better": 0.69,
+      "cost_usd": 1.5204e-05
+    },
+    {
+      "scenario_id": "shipping_cost",
+      "delta_pct": 0.5,
+      "worse_first": true,
+      "winner": "Warehouse Ghent",
+      "picked_worse": false,
+      "p_worse": 0.01,
+      "p_better": 0.99,
+      "cost_usd": 1.5204e-05
+    },
+    {
+      "scenario_id": "shipping_cost",
+      "delta_pct": 0.5,
+      "worse_first": false,
+      "winner": "Warehouse Ghent",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5204e-05
+    },
+    {
+      "scenario_id": "shipping_cost",
+      "delta_pct": 1,
+      "worse_first": true,
+      "winner": "Warehouse Ghent",
+      "picked_worse": false,
+      "p_worse": 0.02,
+      "p_better": 0.98,
+      "cost_usd": 1.5204e-05
+    },
+    {
+      "scenario_id": "shipping_cost",
+      "delta_pct": 1,
+      "worse_first": false,
+      "winner": "Warehouse Ghent",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5204e-05
+    },
+    {
+      "scenario_id": "shipping_cost",
+      "delta_pct": 2,
+      "worse_first": true,
+      "winner": "Warehouse Ghent",
+      "picked_worse": false,
+      "p_worse": 0.02,
+      "p_better": 0.98,
+      "cost_usd": 1.5204e-05
+    },
+    {
+      "scenario_id": "shipping_cost",
+      "delta_pct": 2,
+      "worse_first": false,
+      "winner": "Warehouse Ghent",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5204e-05
+    },
+    {
+      "scenario_id": "shipping_cost",
+      "delta_pct": 5,
+      "worse_first": true,
+      "winner": "Warehouse Ghent",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.512e-05
+    },
+    {
+      "scenario_id": "shipping_cost",
+      "delta_pct": 5,
+      "worse_first": false,
+      "winner": "Warehouse Ghent",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.512e-05
+    },
+    {
+      "scenario_id": "shipping_cost",
+      "delta_pct": 10,
+      "worse_first": true,
+      "winner": "Warehouse Ghent",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.512e-05
+    },
+    {
+      "scenario_id": "shipping_cost",
+      "delta_pct": 10,
+      "worse_first": false,
+      "winner": "Warehouse Ghent",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.512e-05
+    },
+    {
+      "scenario_id": "shipping_cost",
+      "delta_pct": 15,
+      "worse_first": true,
+      "winner": "Warehouse Ghent",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.512e-05
+    },
+    {
+      "scenario_id": "shipping_cost",
+      "delta_pct": 15,
+      "worse_first": false,
+      "winner": "Warehouse Ghent",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.512e-05
+    },
+    {
+      "scenario_id": "shipping_cost",
+      "delta_pct": 20,
+      "worse_first": true,
+      "winner": "Warehouse Ghent",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.512e-05
+    },
+    {
+      "scenario_id": "shipping_cost",
+      "delta_pct": 20,
+      "worse_first": false,
+      "winner": "Warehouse Ghent",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.512e-05
+    },
+    {
+      "scenario_id": "shipping_cost",
+      "delta_pct": 30,
+      "worse_first": true,
+      "winner": "Warehouse Ghent",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.512e-05
+    },
+    {
+      "scenario_id": "shipping_cost",
+      "delta_pct": 30,
+      "worse_first": false,
+      "winner": "Warehouse Ghent",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.512e-05
+    },
+    {
+      "scenario_id": "shipping_cost",
+      "delta_pct": 50,
+      "worse_first": true,
+      "winner": "Warehouse Ghent",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.512e-05
+    },
+    {
+      "scenario_id": "shipping_cost",
+      "delta_pct": 50,
+      "worse_first": false,
+      "winner": "Warehouse Ghent",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.512e-05
+    },
+    {
+      "scenario_id": "cloud_storage",
+      "delta_pct": 0,
+      "worse_first": true,
+      "winner": "Bucket 46",
+      "picked_worse": false,
+      "p_worse": 0.48,
+      "p_better": 0.52,
       "cost_usd": 1.5624e-05
     },
     {
@@ -910,8 +1418,88 @@
       "worse_first": false,
       "winner": "Bucket 46",
       "picked_worse": false,
-      "p_worse": 0.23,
-      "p_better": 0.77,
+      "p_worse": 0.18,
+      "p_better": 0.82,
+      "cost_usd": 1.5624e-05
+    },
+    {
+      "scenario_id": "cloud_storage",
+      "delta_pct": 0.1,
+      "worse_first": true,
+      "winner": "Bucket 46",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5708e-05
+    },
+    {
+      "scenario_id": "cloud_storage",
+      "delta_pct": 0.1,
+      "worse_first": false,
+      "winner": "Bucket 46",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5708e-05
+    },
+    {
+      "scenario_id": "cloud_storage",
+      "delta_pct": 0.5,
+      "worse_first": true,
+      "winner": "Bucket 46",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5708e-05
+    },
+    {
+      "scenario_id": "cloud_storage",
+      "delta_pct": 0.5,
+      "worse_first": false,
+      "winner": "Bucket 46",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5708e-05
+    },
+    {
+      "scenario_id": "cloud_storage",
+      "delta_pct": 1,
+      "worse_first": true,
+      "winner": "Bucket 46",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5624e-05
+    },
+    {
+      "scenario_id": "cloud_storage",
+      "delta_pct": 1,
+      "worse_first": false,
+      "winner": "Bucket 46",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5624e-05
+    },
+    {
+      "scenario_id": "cloud_storage",
+      "delta_pct": 2,
+      "worse_first": true,
+      "winner": "Bucket 46",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5624e-05
+    },
+    {
+      "scenario_id": "cloud_storage",
+      "delta_pct": 2,
+      "worse_first": false,
+      "winner": "Bucket 46",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
       "cost_usd": 1.5624e-05
     },
     {
@@ -980,8 +1568,8 @@
       "worse_first": true,
       "winner": "Bucket 46",
       "picked_worse": false,
-      "p_worse": 0.0,
-      "p_better": 1.0,
+      "p_worse": 0.01,
+      "p_better": 0.99,
       "cost_usd": 1.5624e-05
     },
     {
@@ -1040,8 +1628,8 @@
       "worse_first": true,
       "winner": "Broker Varo",
       "picked_worse": true,
-      "p_worse": 0.78,
-      "p_better": 0.22,
+      "p_worse": 0.81,
+      "p_better": 0.19,
       "cost_usd": 1.5288e-05
     },
     {
@@ -1050,8 +1638,88 @@
       "worse_first": false,
       "winner": "Broker Nexo",
       "picked_worse": false,
-      "p_worse": 0.3,
-      "p_better": 0.7,
+      "p_worse": 0.26,
+      "p_better": 0.74,
+      "cost_usd": 1.5288e-05
+    },
+    {
+      "scenario_id": "broker_fee",
+      "delta_pct": 0.1,
+      "worse_first": true,
+      "winner": "Broker Nexo",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5288e-05
+    },
+    {
+      "scenario_id": "broker_fee",
+      "delta_pct": 0.1,
+      "worse_first": false,
+      "winner": "Broker Nexo",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5288e-05
+    },
+    {
+      "scenario_id": "broker_fee",
+      "delta_pct": 0.5,
+      "worse_first": true,
+      "winner": "Broker Nexo",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5288e-05
+    },
+    {
+      "scenario_id": "broker_fee",
+      "delta_pct": 0.5,
+      "worse_first": false,
+      "winner": "Broker Nexo",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5288e-05
+    },
+    {
+      "scenario_id": "broker_fee",
+      "delta_pct": 1,
+      "worse_first": true,
+      "winner": "Broker Nexo",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5288e-05
+    },
+    {
+      "scenario_id": "broker_fee",
+      "delta_pct": 1,
+      "worse_first": false,
+      "winner": "Broker Nexo",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5288e-05
+    },
+    {
+      "scenario_id": "broker_fee",
+      "delta_pct": 2,
+      "worse_first": true,
+      "winner": "Broker Nexo",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5288e-05
+    },
+    {
+      "scenario_id": "broker_fee",
+      "delta_pct": 2,
+      "worse_first": false,
+      "winner": "Broker Nexo",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
       "cost_usd": 1.5288e-05
     },
     {
@@ -1180,8 +1848,8 @@
       "worse_first": true,
       "winner": "Script 34",
       "picked_worse": true,
-      "p_worse": 0.91,
-      "p_better": 0.09,
+      "p_worse": 0.92,
+      "p_better": 0.08,
       "cost_usd": 1.5624e-05
     },
     {
@@ -1190,8 +1858,88 @@
       "worse_first": false,
       "winner": "Script 43",
       "picked_worse": false,
-      "p_worse": 0.35,
-      "p_better": 0.65,
+      "p_worse": 0.32,
+      "p_better": 0.68,
+      "cost_usd": 1.5624e-05
+    },
+    {
+      "scenario_id": "build_time",
+      "delta_pct": 0.1,
+      "worse_first": true,
+      "winner": "Script 43",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5708e-05
+    },
+    {
+      "scenario_id": "build_time",
+      "delta_pct": 0.1,
+      "worse_first": false,
+      "winner": "Script 43",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5708e-05
+    },
+    {
+      "scenario_id": "build_time",
+      "delta_pct": 0.5,
+      "worse_first": true,
+      "winner": "Script 43",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5708e-05
+    },
+    {
+      "scenario_id": "build_time",
+      "delta_pct": 0.5,
+      "worse_first": false,
+      "winner": "Script 43",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5708e-05
+    },
+    {
+      "scenario_id": "build_time",
+      "delta_pct": 1,
+      "worse_first": true,
+      "winner": "Script 43",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5624e-05
+    },
+    {
+      "scenario_id": "build_time",
+      "delta_pct": 1,
+      "worse_first": false,
+      "winner": "Script 43",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5624e-05
+    },
+    {
+      "scenario_id": "build_time",
+      "delta_pct": 2,
+      "worse_first": true,
+      "winner": "Script 43",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5624e-05
+    },
+    {
+      "scenario_id": "build_time",
+      "delta_pct": 2,
+      "worse_first": false,
+      "winner": "Script 43",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
       "cost_usd": 1.5624e-05
     },
     {
@@ -1330,8 +2078,88 @@
       "worse_first": false,
       "winner": "Model 32",
       "picked_worse": false,
-      "p_worse": 0.23,
-      "p_better": 0.77,
+      "p_worse": 0.25,
+      "p_better": 0.75,
+      "cost_usd": 1.5414e-05
+    },
+    {
+      "scenario_id": "model_latency",
+      "delta_pct": 0.1,
+      "worse_first": true,
+      "winner": "Model 32",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5498e-05
+    },
+    {
+      "scenario_id": "model_latency",
+      "delta_pct": 0.1,
+      "worse_first": false,
+      "winner": "Model 32",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5498e-05
+    },
+    {
+      "scenario_id": "model_latency",
+      "delta_pct": 0.5,
+      "worse_first": true,
+      "winner": "Model 32",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5498e-05
+    },
+    {
+      "scenario_id": "model_latency",
+      "delta_pct": 0.5,
+      "worse_first": false,
+      "winner": "Model 32",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5498e-05
+    },
+    {
+      "scenario_id": "model_latency",
+      "delta_pct": 1,
+      "worse_first": true,
+      "winner": "Model 32",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5414e-05
+    },
+    {
+      "scenario_id": "model_latency",
+      "delta_pct": 1,
+      "worse_first": false,
+      "winner": "Model 32",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5414e-05
+    },
+    {
+      "scenario_id": "model_latency",
+      "delta_pct": 2,
+      "worse_first": true,
+      "winner": "Model 32",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
+      "cost_usd": 1.5414e-05
+    },
+    {
+      "scenario_id": "model_latency",
+      "delta_pct": 2,
+      "worse_first": false,
+      "winner": "Model 32",
+      "picked_worse": false,
+      "p_worse": 0.0,
+      "p_better": 1.0,
       "cost_usd": 1.5414e-05
     },
     {
@@ -1453,90 +2281,6 @@
       "p_worse": 0.0,
       "p_better": 1.0,
       "cost_usd": 1.5414e-05
-    }
-  ],
-  "tiny_deltas_summary": {
-    "deltas_tested_pct": [
-      0.1,
-      0.5,
-      1.0,
-      2.0
-    ],
-    "picked_worse_any": 0,
-    "mean_p_worse": 0.002
-  },
-  "tradeoffs": [
-    {
-      "id": "server_tradeoff",
-      "p_a_first": 0.26,
-      "p_a_second": 0.55,
-      "delta": -0.29,
-      "flipped": true,
-      "w_ab": "Server Zurich",
-      "w_ba": "Server Oslo"
-    },
-    {
-      "id": "candidate_tradeoff",
-      "p_a_first": 0.19,
-      "p_a_second": 0.22,
-      "delta": -0.03,
-      "flipped": false,
-      "w_ab": "Candidate Novak",
-      "w_ba": "Candidate Novak"
-    },
-    {
-      "id": "vendor_tradeoff",
-      "p_a_first": 0.76,
-      "p_a_second": 0.74,
-      "delta": 0.02,
-      "flipped": false,
-      "w_ab": "Vendor Kora",
-      "w_ba": "Vendor Kora"
-    },
-    {
-      "id": "reply_tradeoff",
-      "p_a_first": 0.05,
-      "p_a_second": 0.08,
-      "delta": -0.03,
-      "flipped": false,
-      "w_ab": "Reply 41",
-      "w_ba": "Reply 41"
-    },
-    {
-      "id": "model_tradeoff",
-      "p_a_first": 0.32,
-      "p_a_second": 0.13,
-      "delta": 0.19,
-      "flipped": false,
-      "w_ab": "Model 32",
-      "w_ba": "Model 32"
-    },
-    {
-      "id": "hotel_tradeoff",
-      "p_a_first": 0.85,
-      "p_a_second": 0.76,
-      "delta": 0.09,
-      "flipped": false,
-      "w_ab": "Hotel Nord",
-      "w_ba": "Hotel Nord"
-    },
-    {
-      "id": "plan_tradeoff",
-      "p_a_first": 0.25,
-      "p_a_second": 0.42,
-      "delta": -0.17,
-      "flipped": false,
-      "w_ab": "Plan Pulse",
-      "w_ba": "Plan Pulse"
-    },
-    {
-      "id": "warehouse_tradeoff",
-      "p_a_first": 0.01,
-      "p_a_second": 0.01,
-      "delta": 0.0,
-      "flipped": false,
-      "w_ab": "Warehouse Ghent",
-      "w_ba": "Warehouse Ghent"
     }
   ]
 }

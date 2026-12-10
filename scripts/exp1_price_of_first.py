@@ -9,7 +9,7 @@ from jev_client import call_decision_api, load_api_key
 
 MODEL_ID = "typesafe/jev-1.14"
 MAX_WORKERS = 6
-DELTAS_PCT = [0, 5, 10, 15, 20, 30, 50]
+DELTAS_PCT = [0, 0.1, 0.5, 1, 2, 5, 10, 15, 20, 30, 50]
 RESULTS_FILE = Path("exp1_results.json")
 
 

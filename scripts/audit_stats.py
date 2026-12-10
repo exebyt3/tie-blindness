@@ -75,6 +75,12 @@ def main() -> None:
         ("openai/gpt-4o-mini (1/2)", exp3["llm_pairs"]),
         ("thinkingmachines/inkling-2-mini (1/2)", exp3["thinkingmachines_inkling_2_mini_pairs"]),
     ]
+    if "qwen/qwen4-max" in exp7:
+        models.append(("qwen/qwen4-max (JSON)", exp7["qwen/qwen4-max"]))
+    if "z-ai/glm-5.4" in exp7:
+        models.append(("z-ai/glm-5.4 (JSON+reason:low)", exp7["z-ai/glm-5.4"]))
+    if "z-ai/glm-5.4__reason_high" in exp7:
+        models.append(("z-ai/glm-5.4 (JSON+reason:high)", exp7["z-ai/glm-5.4__reason_high"]))
 
     slices_spec = [
         ("tie_and_blank", lambda r: r["group"] in ("work_tie", "blank")),

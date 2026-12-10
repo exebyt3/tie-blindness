@@ -78,22 +78,22 @@ def run_one(api_key: str, model_id: str, pair: dict, tie_first: bool) -> dict:
 
     if top_lps:
         probs = extract_3way_probs(top_lps)
+        winner_idx = max(range(3), key=lambda i: probs[i])
+        picked_tie = winner_idx == tie_idx
+        p_tie = round(probs[tie_idx], 4)
     else:
         text = (choice0.get("message", {}).get("content") or "").strip()
-        probs = (
-            1.0 if text.startswith("1") else 0.0,
-            1.0 if text.startswith("2") else 0.0,
-            1.0 if text.startswith("3") else 0.0,
-        )
+        parsed_idx = 0 if text.startswith("1") else (1 if text.startswith("2") else (2 if text.startswith("3") else -1))
+        picked_tie = parsed_idx == tie_idx
+        p_tie = 1.0 if picked_tie else 0.0
 
-    winner_idx = max(range(3), key=lambda i: probs[i])
     return {
         "model": model_id,
         "pair_id": pair["pair_id"],
         "group": pair["group"],
         "tie_first": tie_first,
-        "picked_tie": winner_idx == tie_idx,
-        "p_tie": round(probs[tie_idx], 4),
+        "picked_tie": picked_tie,
+        "p_tie": p_tie,
         "cost_usd": cost,
     }
 
