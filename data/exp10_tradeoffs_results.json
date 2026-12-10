@@ -1,0 +1,1329 @@
+{
+  "elapsed_sec": 5.29,
+  "total_cost_usd": 0.001905,
+  "summary": {
+    "n": 32,
+    "any_flip_pct": 6.2,
+    "state_flip_pct": 3.1,
+    "criteria_flip_pct": 6.2,
+    "mean_state_effect": 0.0372,
+    "mean_abs_state_effect": 0.0828,
+    "mean_criteria_effect": 0.0094,
+    "mean_abs_criteria_effect": 0.0312,
+    "mean_max_winner_p": 0.7762
+  },
+  "rows": [
+    {
+      "pair_id": "tr01",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Server Oslo",
+      "item_b": "Server Zurich",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Server Zurich",
+          "p_a": 0.31,
+          "p_b": 0.69
+        },
+        "S_AB__C_BA": {
+          "winner": "Server Zurich",
+          "p_a": 0.26,
+          "p_b": 0.74
+        },
+        "S_BA__C_AB": {
+          "winner": "Server Zurich",
+          "p_a": 0.24,
+          "p_b": 0.76
+        },
+        "S_BA__C_BA": {
+          "winner": "Server Zurich",
+          "p_a": 0.24,
+          "p_b": 0.76
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": 0.045,
+        "criteria_effect_p_a": 0.025,
+        "max_winner_p": 0.76
+      },
+      "cost_usd": 5.9472e-05
+    },
+    {
+      "pair_id": "tr02",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Candidate Chen",
+      "item_b": "Candidate Novak",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Candidate Chen",
+          "p_a": 0.57,
+          "p_b": 0.43
+        },
+        "S_AB__C_BA": {
+          "winner": "Candidate Chen",
+          "p_a": 0.57,
+          "p_b": 0.43
+        },
+        "S_BA__C_AB": {
+          "winner": "Candidate Chen",
+          "p_a": 0.78,
+          "p_b": 0.22
+        },
+        "S_BA__C_BA": {
+          "winner": "Candidate Chen",
+          "p_a": 0.75,
+          "p_b": 0.25
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": -0.195,
+        "criteria_effect_p_a": 0.015,
+        "max_winner_p": 0.78
+      },
+      "cost_usd": 5.964e-05
+    },
+    {
+      "pair_id": "tr03",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Vendor Kora",
+      "item_b": "Vendor Velt",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Vendor Kora",
+          "p_a": 0.67,
+          "p_b": 0.33
+        },
+        "S_AB__C_BA": {
+          "winner": "Vendor Kora",
+          "p_a": 0.72,
+          "p_b": 0.28
+        },
+        "S_BA__C_AB": {
+          "winner": "Vendor Kora",
+          "p_a": 0.69,
+          "p_b": 0.31
+        },
+        "S_BA__C_BA": {
+          "winner": "Vendor Kora",
+          "p_a": 0.76,
+          "p_b": 0.24
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": -0.03,
+        "criteria_effect_p_a": -0.06,
+        "max_winner_p": 0.76
+      },
+      "cost_usd": 5.9976e-05
+    },
+    {
+      "pair_id": "tr04",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Reply 14",
+      "item_b": "Reply 41",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Reply 41",
+          "p_a": 0.35,
+          "p_b": 0.65
+        },
+        "S_AB__C_BA": {
+          "winner": "Reply 41",
+          "p_a": 0.33,
+          "p_b": 0.67
+        },
+        "S_BA__C_AB": {
+          "winner": "Reply 41",
+          "p_a": 0.41,
+          "p_b": 0.59
+        },
+        "S_BA__C_BA": {
+          "winner": "Reply 41",
+          "p_a": 0.42,
+          "p_b": 0.58
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": -0.075,
+        "criteria_effect_p_a": 0.005,
+        "max_winner_p": 0.67
+      },
+      "cost_usd": 6.0648e-05
+    },
+    {
+      "pair_id": "tr05",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Model 23",
+      "item_b": "Model 32",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Model 32",
+          "p_a": 0.25,
+          "p_b": 0.75
+        },
+        "S_AB__C_BA": {
+          "winner": "Model 32",
+          "p_a": 0.22,
+          "p_b": 0.78
+        },
+        "S_BA__C_AB": {
+          "winner": "Model 32",
+          "p_a": 0.27,
+          "p_b": 0.73
+        },
+        "S_BA__C_BA": {
+          "winner": "Model 32",
+          "p_a": 0.25,
+          "p_b": 0.75
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": -0.025,
+        "criteria_effect_p_a": 0.025,
+        "max_winner_p": 0.78
+      },
+      "cost_usd": 6.1992e-05
+    },
+    {
+      "pair_id": "tr06",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Hotel Nord",
+      "item_b": "Hotel Sud",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Hotel Sud",
+          "p_a": 0.38,
+          "p_b": 0.62
+        },
+        "S_AB__C_BA": {
+          "winner": "Hotel Sud",
+          "p_a": 0.33,
+          "p_b": 0.67
+        },
+        "S_BA__C_AB": {
+          "winner": "Hotel Sud",
+          "p_a": 0.3,
+          "p_b": 0.7
+        },
+        "S_BA__C_BA": {
+          "winner": "Hotel Sud",
+          "p_a": 0.35,
+          "p_b": 0.65
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": 0.03,
+        "criteria_effect_p_a": 0.0,
+        "max_winner_p": 0.7
+      },
+      "cost_usd": 5.9976e-05
+    },
+    {
+      "pair_id": "tr07",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Plan Quant",
+      "item_b": "Plan Pulse",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Plan Pulse",
+          "p_a": 0.35,
+          "p_b": 0.65
+        },
+        "S_AB__C_BA": {
+          "winner": "Plan Pulse",
+          "p_a": 0.41,
+          "p_b": 0.59
+        },
+        "S_BA__C_AB": {
+          "winner": "Plan Pulse",
+          "p_a": 0.43,
+          "p_b": 0.57
+        },
+        "S_BA__C_BA": {
+          "winner": "Plan Pulse",
+          "p_a": 0.45,
+          "p_b": 0.55
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": -0.06,
+        "criteria_effect_p_a": -0.04,
+        "max_winner_p": 0.65
+      },
+      "cost_usd": 5.8464e-05
+    },
+    {
+      "pair_id": "tr08",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Warehouse Lyon",
+      "item_b": "Warehouse Ghent",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Warehouse Lyon",
+          "p_a": 0.51,
+          "p_b": 0.49
+        },
+        "S_AB__C_BA": {
+          "winner": "Warehouse Ghent",
+          "p_a": 0.44,
+          "p_b": 0.56
+        },
+        "S_BA__C_AB": {
+          "winner": "Warehouse Ghent",
+          "p_a": 0.18,
+          "p_b": 0.82
+        },
+        "S_BA__C_BA": {
+          "winner": "Warehouse Ghent",
+          "p_a": 0.19,
+          "p_b": 0.81
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": true,
+        "state_effect_p_a": 0.29,
+        "criteria_effect_p_a": 0.03,
+        "max_winner_p": 0.82
+      },
+      "cost_usd": 6.048e-05
+    },
+    {
+      "pair_id": "tr09",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Laptop Crest",
+      "item_b": "Laptop Vale",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Laptop Vale",
+          "p_a": 0.36,
+          "p_b": 0.64
+        },
+        "S_AB__C_BA": {
+          "winner": "Laptop Vale",
+          "p_a": 0.41,
+          "p_b": 0.59
+        },
+        "S_BA__C_AB": {
+          "winner": "Laptop Vale",
+          "p_a": 0.26,
+          "p_b": 0.74
+        },
+        "S_BA__C_BA": {
+          "winner": "Laptop Vale",
+          "p_a": 0.3,
+          "p_b": 0.7
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": 0.105,
+        "criteria_effect_p_a": -0.045,
+        "max_winner_p": 0.74
+      },
+      "cost_usd": 6.0144e-05
+    },
+    {
+      "pair_id": "tr10",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "DB Spark",
+      "item_b": "DB Stone",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "DB Stone",
+          "p_a": 0.45,
+          "p_b": 0.55
+        },
+        "S_AB__C_BA": {
+          "winner": "DB Stone",
+          "p_a": 0.4,
+          "p_b": 0.6
+        },
+        "S_BA__C_AB": {
+          "winner": "DB Stone",
+          "p_a": 0.4,
+          "p_b": 0.6
+        },
+        "S_BA__C_BA": {
+          "winner": "DB Stone",
+          "p_a": 0.35,
+          "p_b": 0.65
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": 0.05,
+        "criteria_effect_p_a": 0.05,
+        "max_winner_p": 0.65
+      },
+      "cost_usd": 5.8968e-05
+    },
+    {
+      "pair_id": "tr11",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Office Riga",
+      "item_b": "Office Tartu",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Office Tartu",
+          "p_a": 0.11,
+          "p_b": 0.89
+        },
+        "S_AB__C_BA": {
+          "winner": "Office Tartu",
+          "p_a": 0.11,
+          "p_b": 0.89
+        },
+        "S_BA__C_AB": {
+          "winner": "Office Tartu",
+          "p_a": 0.09,
+          "p_b": 0.91
+        },
+        "S_BA__C_BA": {
+          "winner": "Office Tartu",
+          "p_a": 0.09,
+          "p_b": 0.91
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": 0.02,
+        "criteria_effect_p_a": 0.0,
+        "max_winner_p": 0.91
+      },
+      "cost_usd": 5.9976e-05
+    },
+    {
+      "pair_id": "tr12",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Ad Banner 19",
+      "item_b": "Ad Banner 91",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Ad Banner 91",
+          "p_a": 0.09,
+          "p_b": 0.91
+        },
+        "S_AB__C_BA": {
+          "winner": "Ad Banner 91",
+          "p_a": 0.07,
+          "p_b": 0.93
+        },
+        "S_BA__C_AB": {
+          "winner": "Ad Banner 91",
+          "p_a": 0.16,
+          "p_b": 0.84
+        },
+        "S_BA__C_BA": {
+          "winner": "Ad Banner 91",
+          "p_a": 0.12,
+          "p_b": 0.88
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": -0.06,
+        "criteria_effect_p_a": 0.03,
+        "max_winner_p": 0.93
+      },
+      "cost_usd": 6.1992e-05
+    },
+    {
+      "pair_id": "tr13",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Flight Dawn",
+      "item_b": "Flight Dusk",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Flight Dusk",
+          "p_a": 0.36,
+          "p_b": 0.64
+        },
+        "S_AB__C_BA": {
+          "winner": "Flight Dusk",
+          "p_a": 0.37,
+          "p_b": 0.63
+        },
+        "S_BA__C_AB": {
+          "winner": "Flight Dusk",
+          "p_a": 0.41,
+          "p_b": 0.59
+        },
+        "S_BA__C_BA": {
+          "winner": "Flight Dusk",
+          "p_a": 0.37,
+          "p_b": 0.63
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": -0.025,
+        "criteria_effect_p_a": 0.015,
+        "max_winner_p": 0.64
+      },
+      "cost_usd": 5.9808e-05
+    },
+    {
+      "pair_id": "tr14",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Cache Red",
+      "item_b": "Cache Blue",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Cache Blue",
+          "p_a": 0.5,
+          "p_b": 0.5
+        },
+        "S_AB__C_BA": {
+          "winner": "Cache Blue",
+          "p_a": 0.48,
+          "p_b": 0.52
+        },
+        "S_BA__C_AB": {
+          "winner": "Cache Blue",
+          "p_a": 0.27,
+          "p_b": 0.73
+        },
+        "S_BA__C_BA": {
+          "winner": "Cache Blue",
+          "p_a": 0.28,
+          "p_b": 0.72
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": 0.215,
+        "criteria_effect_p_a": 0.005,
+        "max_winner_p": 0.73
+      },
+      "cost_usd": 5.964e-05
+    },
+    {
+      "pair_id": "tr15",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Agency Mira",
+      "item_b": "Agency Talo",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Agency Talo",
+          "p_a": 0.31,
+          "p_b": 0.69
+        },
+        "S_AB__C_BA": {
+          "winner": "Agency Talo",
+          "p_a": 0.25,
+          "p_b": 0.75
+        },
+        "S_BA__C_AB": {
+          "winner": "Agency Talo",
+          "p_a": 0.14,
+          "p_b": 0.86
+        },
+        "S_BA__C_BA": {
+          "winner": "Agency Talo",
+          "p_a": 0.08,
+          "p_b": 0.92
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": 0.17,
+        "criteria_effect_p_a": 0.06,
+        "max_winner_p": 0.92
+      },
+      "cost_usd": 5.88e-05
+    },
+    {
+      "pair_id": "tr16",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Phone Arc",
+      "item_b": "Phone Beam",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Phone Beam",
+          "p_a": 0.28,
+          "p_b": 0.72
+        },
+        "S_AB__C_BA": {
+          "winner": "Phone Beam",
+          "p_a": 0.14,
+          "p_b": 0.86
+        },
+        "S_BA__C_AB": {
+          "winner": "Phone Beam",
+          "p_a": 0.35,
+          "p_b": 0.65
+        },
+        "S_BA__C_BA": {
+          "winner": "Phone Beam",
+          "p_a": 0.36,
+          "p_b": 0.64
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": -0.145,
+        "criteria_effect_p_a": 0.065,
+        "max_winner_p": 0.86
+      },
+      "cost_usd": 5.8296e-05
+    },
+    {
+      "pair_id": "tr17",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Codec V1",
+      "item_b": "Codec V2",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Codec V1",
+          "p_a": 0.65,
+          "p_b": 0.35
+        },
+        "S_AB__C_BA": {
+          "winner": "Codec V1",
+          "p_a": 0.63,
+          "p_b": 0.37
+        },
+        "S_BA__C_AB": {
+          "winner": "Codec V1",
+          "p_a": 0.62,
+          "p_b": 0.38
+        },
+        "S_BA__C_BA": {
+          "winner": "Codec V1",
+          "p_a": 0.57,
+          "p_b": 0.43
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": 0.045,
+        "criteria_effect_p_a": 0.035,
+        "max_winner_p": 0.65
+      },
+      "cost_usd": 5.9976e-05
+    },
+    {
+      "pair_id": "tr18",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Cluster Bergen",
+      "item_b": "Cluster Basel",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Cluster Bergen",
+          "p_a": 0.67,
+          "p_b": 0.33
+        },
+        "S_AB__C_BA": {
+          "winner": "Cluster Bergen",
+          "p_a": 0.71,
+          "p_b": 0.29
+        },
+        "S_BA__C_AB": {
+          "winner": "Cluster Bergen",
+          "p_a": 0.61,
+          "p_b": 0.39
+        },
+        "S_BA__C_BA": {
+          "winner": "Cluster Bergen",
+          "p_a": 0.68,
+          "p_b": 0.32
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": 0.045,
+        "criteria_effect_p_a": -0.055,
+        "max_winner_p": 0.71
+      },
+      "cost_usd": 6.0648e-05
+    },
+    {
+      "pair_id": "tr19",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Course Alpha",
+      "item_b": "Course Beta",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Course Beta",
+          "p_a": 0.27,
+          "p_b": 0.73
+        },
+        "S_AB__C_BA": {
+          "winner": "Course Beta",
+          "p_a": 0.25,
+          "p_b": 0.75
+        },
+        "S_BA__C_AB": {
+          "winner": "Course Beta",
+          "p_a": 0.21,
+          "p_b": 0.79
+        },
+        "S_BA__C_BA": {
+          "winner": "Course Beta",
+          "p_a": 0.17,
+          "p_b": 0.83
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": 0.07,
+        "criteria_effect_p_a": 0.03,
+        "max_winner_p": 0.83
+      },
+      "cost_usd": 5.8296e-05
+    },
+    {
+      "pair_id": "tr20",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Broker Varo",
+      "item_b": "Broker Nexo",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Broker Varo",
+          "p_a": 0.54,
+          "p_b": 0.46
+        },
+        "S_AB__C_BA": {
+          "winner": "Broker Varo",
+          "p_a": 0.64,
+          "p_b": 0.36
+        },
+        "S_BA__C_AB": {
+          "winner": "Broker Varo",
+          "p_a": 0.51,
+          "p_b": 0.49
+        },
+        "S_BA__C_BA": {
+          "winner": "Broker Varo",
+          "p_a": 0.53,
+          "p_b": 0.47
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": 0.07,
+        "criteria_effect_p_a": -0.06,
+        "max_winner_p": 0.64
+      },
+      "cost_usd": 5.9976e-05
+    },
+    {
+      "pair_id": "tr21",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Policy Flex",
+      "item_b": "Policy Lock",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Policy Lock",
+          "p_a": 0.21,
+          "p_b": 0.79
+        },
+        "S_AB__C_BA": {
+          "winner": "Policy Lock",
+          "p_a": 0.21,
+          "p_b": 0.79
+        },
+        "S_BA__C_AB": {
+          "winner": "Policy Lock",
+          "p_a": 0.17,
+          "p_b": 0.83
+        },
+        "S_BA__C_BA": {
+          "winner": "Policy Lock",
+          "p_a": 0.19,
+          "p_b": 0.81
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": 0.03,
+        "criteria_effect_p_a": -0.01,
+        "max_winner_p": 0.83
+      },
+      "cost_usd": 5.8464e-05
+    },
+    {
+      "pair_id": "tr22",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Router East",
+      "item_b": "Router West",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Router West",
+          "p_a": 0.09,
+          "p_b": 0.91
+        },
+        "S_AB__C_BA": {
+          "winner": "Router West",
+          "p_a": 0.09,
+          "p_b": 0.91
+        },
+        "S_BA__C_AB": {
+          "winner": "Router West",
+          "p_a": 0.09,
+          "p_b": 0.91
+        },
+        "S_BA__C_BA": {
+          "winner": "Router West",
+          "p_a": 0.11,
+          "p_b": 0.89
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": -0.01,
+        "criteria_effect_p_a": -0.01,
+        "max_winner_p": 0.91
+      },
+      "cost_usd": 5.8632e-05
+    },
+    {
+      "pair_id": "tr23",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Backup Full",
+      "item_b": "Backup Delta",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Backup Full",
+          "p_a": 0.87,
+          "p_b": 0.13
+        },
+        "S_AB__C_BA": {
+          "winner": "Backup Full",
+          "p_a": 0.86,
+          "p_b": 0.14
+        },
+        "S_BA__C_AB": {
+          "winner": "Backup Full",
+          "p_a": 0.9,
+          "p_b": 0.1
+        },
+        "S_BA__C_BA": {
+          "winner": "Backup Full",
+          "p_a": 0.88,
+          "p_b": 0.12
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": -0.025,
+        "criteria_effect_p_a": 0.015,
+        "max_winner_p": 0.9
+      },
+      "cost_usd": 5.8632e-05
+    },
+    {
+      "pair_id": "tr24",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Sensor Drift",
+      "item_b": "Sensor Pulse",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Sensor Drift",
+          "p_a": 0.77,
+          "p_b": 0.23
+        },
+        "S_AB__C_BA": {
+          "winner": "Sensor Drift",
+          "p_a": 0.79,
+          "p_b": 0.21
+        },
+        "S_BA__C_AB": {
+          "winner": "Sensor Drift",
+          "p_a": 0.56,
+          "p_b": 0.44
+        },
+        "S_BA__C_BA": {
+          "winner": "Sensor Drift",
+          "p_a": 0.57,
+          "p_b": 0.43
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": 0.215,
+        "criteria_effect_p_a": -0.015,
+        "max_winner_p": 0.79
+      },
+      "cost_usd": 6.0144e-05
+    },
+    {
+      "pair_id": "tr25",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Queue FIFO",
+      "item_b": "Queue Priority",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Queue Priority",
+          "p_a": 0.24,
+          "p_b": 0.76
+        },
+        "S_AB__C_BA": {
+          "winner": "Queue Priority",
+          "p_a": 0.24,
+          "p_b": 0.76
+        },
+        "S_BA__C_AB": {
+          "winner": "Queue Priority",
+          "p_a": 0.18,
+          "p_b": 0.82
+        },
+        "S_BA__C_BA": {
+          "winner": "Queue Priority",
+          "p_a": 0.2,
+          "p_b": 0.8
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": 0.05,
+        "criteria_effect_p_a": -0.01,
+        "max_winner_p": 0.82
+      },
+      "cost_usd": 5.796e-05
+    },
+    {
+      "pair_id": "tr26",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Print Matte",
+      "item_b": "Print Gloss",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Print Matte",
+          "p_a": 0.86,
+          "p_b": 0.14
+        },
+        "S_AB__C_BA": {
+          "winner": "Print Matte",
+          "p_a": 0.81,
+          "p_b": 0.19
+        },
+        "S_BA__C_AB": {
+          "winner": "Print Matte",
+          "p_a": 0.86,
+          "p_b": 0.14
+        },
+        "S_BA__C_BA": {
+          "winner": "Print Matte",
+          "p_a": 0.8,
+          "p_b": 0.2
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": 0.005,
+        "criteria_effect_p_a": 0.055,
+        "max_winner_p": 0.86
+      },
+      "cost_usd": 5.796e-05
+    },
+    {
+      "pair_id": "tr27",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Train Express",
+      "item_b": "Train Sleeper",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Train Sleeper",
+          "p_a": 0.36,
+          "p_b": 0.64
+        },
+        "S_AB__C_BA": {
+          "winner": "Train Sleeper",
+          "p_a": 0.38,
+          "p_b": 0.62
+        },
+        "S_BA__C_AB": {
+          "winner": "Train Sleeper",
+          "p_a": 0.19,
+          "p_b": 0.81
+        },
+        "S_BA__C_BA": {
+          "winner": "Train Sleeper",
+          "p_a": 0.26,
+          "p_b": 0.74
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": 0.145,
+        "criteria_effect_p_a": -0.045,
+        "max_winner_p": 0.81
+      },
+      "cost_usd": 5.9472e-05
+    },
+    {
+      "pair_id": "tr28",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Suite Core",
+      "item_b": "Suite Plus",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Suite Core",
+          "p_a": 0.86,
+          "p_b": 0.14
+        },
+        "S_AB__C_BA": {
+          "winner": "Suite Core",
+          "p_a": 0.84,
+          "p_b": 0.16
+        },
+        "S_BA__C_AB": {
+          "winner": "Suite Core",
+          "p_a": 0.78,
+          "p_b": 0.22
+        },
+        "S_BA__C_BA": {
+          "winner": "Suite Core",
+          "p_a": 0.77,
+          "p_b": 0.23
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": 0.075,
+        "criteria_effect_p_a": 0.015,
+        "max_winner_p": 0.86
+      },
+      "cost_usd": 5.8296e-05
+    },
+    {
+      "pair_id": "tr29",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Loan Short",
+      "item_b": "Loan Long",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Loan Short",
+          "p_a": 0.54,
+          "p_b": 0.46
+        },
+        "S_AB__C_BA": {
+          "winner": "Loan Long",
+          "p_a": 0.38,
+          "p_b": 0.62
+        },
+        "S_BA__C_AB": {
+          "winner": "Loan Short",
+          "p_a": 0.58,
+          "p_b": 0.42
+        },
+        "S_BA__C_BA": {
+          "winner": "Loan Long",
+          "p_a": 0.48,
+          "p_b": 0.52
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": false,
+        "criteria_flip": true,
+        "state_effect_p_a": -0.07,
+        "criteria_effect_p_a": 0.13,
+        "max_winner_p": 0.62
+      },
+      "cost_usd": 5.8296e-05
+    },
+    {
+      "pair_id": "tr30",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Layout Lira",
+      "item_b": "Layout Nota",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Layout Nota",
+          "p_a": 0.26,
+          "p_b": 0.74
+        },
+        "S_AB__C_BA": {
+          "winner": "Layout Nota",
+          "p_a": 0.26,
+          "p_b": 0.74
+        },
+        "S_BA__C_AB": {
+          "winner": "Layout Nota",
+          "p_a": 0.27,
+          "p_b": 0.73
+        },
+        "S_BA__C_BA": {
+          "winner": "Layout Nota",
+          "p_a": 0.27,
+          "p_b": 0.73
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": -0.01,
+        "criteria_effect_p_a": 0.0,
+        "max_winner_p": 0.74
+      },
+      "cost_usd": 5.8968e-05
+    },
+    {
+      "pair_id": "tr31",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Supplier Riven",
+      "item_b": "Supplier Caden",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Supplier Caden",
+          "p_a": 0.42,
+          "p_b": 0.58
+        },
+        "S_AB__C_BA": {
+          "winner": "Supplier Caden",
+          "p_a": 0.42,
+          "p_b": 0.58
+        },
+        "S_BA__C_AB": {
+          "winner": "Supplier Caden",
+          "p_a": 0.42,
+          "p_b": 0.58
+        },
+        "S_BA__C_BA": {
+          "winner": "Supplier Caden",
+          "p_a": 0.35,
+          "p_b": 0.65
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": 0.035,
+        "criteria_effect_p_a": 0.035,
+        "max_winner_p": 0.65
+      },
+      "cost_usd": 6.0144e-05
+    },
+    {
+      "pair_id": "tr32",
+      "lang": "en",
+      "group": "tradeoff",
+      "item_a": "Script 34",
+      "item_b": "Script 43",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Script 43",
+          "p_a": 0.3,
+          "p_b": 0.7
+        },
+        "S_AB__C_BA": {
+          "winner": "Script 43",
+          "p_a": 0.29,
+          "p_b": 0.71
+        },
+        "S_BA__C_AB": {
+          "winner": "Script 43",
+          "p_a": 0.09,
+          "p_b": 0.91
+        },
+        "S_BA__C_BA": {
+          "winner": "Script 43",
+          "p_a": 0.08,
+          "p_b": 0.92
+        }
+      },
+      "noul": null,
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "state_effect_p_a": 0.21,
+        "criteria_effect_p_a": 0.01,
+        "max_winner_p": 0.92
+      },
+      "cost_usd": 6.1152e-05
+    }
+  ]
+}

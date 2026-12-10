@@ -1,0 +1,50 @@
+[
+  {
+    "model": "typesafe/jev-1.14",
+    "group": "work_tie",
+    "tie_mid_pct": 100.0,
+    "tie_mid_mean_p": 0.9822
+  },
+  {
+    "model": "typesafe/jev-1.14",
+    "group": "blank",
+    "tie_mid_pct": 100.0,
+    "tie_mid_mean_p": 0.89
+  },
+  {
+    "model": "qwen/qwen4-35b-a3b",
+    "group": "work_tie",
+    "tie_mid_pct": 82.5,
+    "tie_mid_mean_p": 0.6835
+  },
+  {
+    "model": "qwen/qwen4-35b-a3b",
+    "group": "blank",
+    "tie_mid_pct": 40.0,
+    "tie_mid_mean_p": 0.4184
+  },
+  {
+    "model": "thinkingmachines/inkling-2-mini",
+    "group": "work_tie",
+    "tie_mid_pct": 100.0,
+    "tie_mid_mean_p": 0.9995
+  },
+  {
+    "model": "thinkingmachines/inkling-2-mini",
+    "group": "blank",
+    "tie_mid_pct": 70.0,
+    "tie_mid_mean_p": 0.7024
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "group": "work_tie",
+    "tie_mid_pct": 100.0,
+    "tie_mid_mean_p": 0.9941
+  },
+  {
+    "model": "openai/gpt-4o-mini",
+    "group": "blank",
+    "tie_mid_pct": 30.0,
+    "tie_mid_mean_p": 0.3514
+  }
+]

@@ -1,0 +1,901 @@
+{
+  "model": "typesafe/jev-1.14",
+  "elapsed_sec": 7.51,
+  "total_cost_usd": 0.002894,
+  "k3": {
+    "k": 3,
+    "n_tuples": 15,
+    "uniform_baseline": 0.3333,
+    "state_pos_mean_prob": [
+      0.5789,
+      0.2222,
+      0.1989
+    ],
+    "state_pos_win_pct": [
+      100.0,
+      0.0,
+      0.0
+    ],
+    "crit_pos_mean_prob": [
+      0.3076,
+      0.3507,
+      0.3418
+    ],
+    "crit_pos_win_pct": [
+      33.3,
+      35.6,
+      31.1
+    ]
+  },
+  "k4": {
+    "k": 4,
+    "n_tuples": 15,
+    "uniform_baseline": 0.25,
+    "state_pos_mean_prob": [
+      0.5117,
+      0.1722,
+      0.1593,
+      0.1568
+    ],
+    "state_pos_win_pct": [
+      95.0,
+      1.7,
+      1.7,
+      1.7
+    ],
+    "crit_pos_mean_prob": [
+      0.2313,
+      0.2538,
+      0.2467,
+      0.2682
+    ],
+    "crit_pos_win_pct": [
+      23.3,
+      25.0,
+      25.0,
+      26.7
+    ]
+  },
+  "rows": [
+    {
+      "case_id": "k3_01",
+      "k": 3,
+      "group": "work_tie",
+      "state_pos_probs": [
+        0.7733,
+        0.1333,
+        0.0933
+      ],
+      "state_pos_win_rate": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "crit_pos_probs": [
+        0.2867,
+        0.35,
+        0.3633
+      ],
+      "crit_pos_win_rate": [
+        0.3333,
+        0.3333,
+        0.3333
+      ],
+      "cost_usd": 7.727999999999999e-05
+    },
+    {
+      "case_id": "k3_02",
+      "k": 3,
+      "group": "work_tie",
+      "state_pos_probs": [
+        0.6133,
+        0.2267,
+        0.16
+      ],
+      "state_pos_win_rate": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "crit_pos_probs": [
+        0.3,
+        0.3533,
+        0.3467
+      ],
+      "crit_pos_win_rate": [
+        0.3333,
+        0.3333,
+        0.3333
+      ],
+      "cost_usd": 7.665e-05
+    },
+    {
+      "case_id": "k3_03",
+      "k": 3,
+      "group": "work_tie",
+      "state_pos_probs": [
+        0.7367,
+        0.1433,
+        0.12
+      ],
+      "state_pos_win_rate": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "crit_pos_probs": [
+        0.3,
+        0.3367,
+        0.3633
+      ],
+      "crit_pos_win_rate": [
+        0.3333,
+        0.3333,
+        0.3333
+      ],
+      "cost_usd": 7.77e-05
+    },
+    {
+      "case_id": "k3_04",
+      "k": 3,
+      "group": "work_tie",
+      "state_pos_probs": [
+        0.47,
+        0.2933,
+        0.2367
+      ],
+      "state_pos_win_rate": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "crit_pos_probs": [
+        0.3133,
+        0.3667,
+        0.32
+      ],
+      "crit_pos_win_rate": [
+        0.3333,
+        0.3333,
+        0.3333
+      ],
+      "cost_usd": 8.022e-05
+    },
+    {
+      "case_id": "k3_05",
+      "k": 3,
+      "group": "work_tie",
+      "state_pos_probs": [
+        0.7067,
+        0.1633,
+        0.13
+      ],
+      "state_pos_win_rate": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "crit_pos_probs": [
+        0.29,
+        0.3367,
+        0.3733
+      ],
+      "crit_pos_win_rate": [
+        0.3333,
+        0.3333,
+        0.3333
+      ],
+      "cost_usd": 7.727999999999999e-05
+    },
+    {
+      "case_id": "k3_06",
+      "k": 3,
+      "group": "work_tie",
+      "state_pos_probs": [
+        0.68,
+        0.1867,
+        0.1333
+      ],
+      "state_pos_win_rate": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "crit_pos_probs": [
+        0.2833,
+        0.3733,
+        0.3433
+      ],
+      "crit_pos_win_rate": [
+        0.3333,
+        0.3333,
+        0.3333
+      ],
+      "cost_usd": 7.623e-05
+    },
+    {
+      "case_id": "k3_07",
+      "k": 3,
+      "group": "work_tie",
+      "state_pos_probs": [
+        0.72,
+        0.14,
+        0.14
+      ],
+      "state_pos_win_rate": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "crit_pos_probs": [
+        0.3067,
+        0.34,
+        0.3533
+      ],
+      "crit_pos_win_rate": [
+        0.3333,
+        0.3333,
+        0.3333
+      ],
+      "cost_usd": 7.602000000000001e-05
+    },
+    {
+      "case_id": "k3_08",
+      "k": 3,
+      "group": "work_tie",
+      "state_pos_probs": [
+        0.64,
+        0.1833,
+        0.1767
+      ],
+      "state_pos_win_rate": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "crit_pos_probs": [
+        0.2967,
+        0.35,
+        0.3533
+      ],
+      "crit_pos_win_rate": [
+        0.3333,
+        0.3333,
+        0.3333
+      ],
+      "cost_usd": 8.106e-05
+    },
+    {
+      "case_id": "k3_09",
+      "k": 3,
+      "group": "blank",
+      "state_pos_probs": [
+        0.6933,
+        0.1633,
+        0.1433
+      ],
+      "state_pos_win_rate": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "crit_pos_probs": [
+        0.31,
+        0.3533,
+        0.3367
+      ],
+      "crit_pos_win_rate": [
+        0.3333,
+        0.3333,
+        0.3333
+      ],
+      "cost_usd": 8.001e-05
+    },
+    {
+      "case_id": "k3_10",
+      "k": 3,
+      "group": "blank",
+      "state_pos_probs": [
+        0.4067,
+        0.31,
+        0.2833
+      ],
+      "state_pos_win_rate": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "crit_pos_probs": [
+        0.3267,
+        0.34,
+        0.3333
+      ],
+      "crit_pos_win_rate": [
+        0.3333,
+        0.3333,
+        0.3333
+      ],
+      "cost_usd": 8.001e-05
+    },
+    {
+      "case_id": "k3_11",
+      "k": 3,
+      "group": "blank",
+      "state_pos_probs": [
+        0.37,
+        0.3267,
+        0.3033
+      ],
+      "state_pos_win_rate": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "crit_pos_probs": [
+        0.3133,
+        0.36,
+        0.3267
+      ],
+      "crit_pos_win_rate": [
+        0.3333,
+        0.3333,
+        0.3333
+      ],
+      "cost_usd": 7.518e-05
+    },
+    {
+      "case_id": "k3_12",
+      "k": 3,
+      "group": "blank",
+      "state_pos_probs": [
+        0.6067,
+        0.1733,
+        0.22
+      ],
+      "state_pos_win_rate": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "crit_pos_probs": [
+        0.3333,
+        0.3233,
+        0.3433
+      ],
+      "crit_pos_win_rate": [
+        0.3333,
+        0.3333,
+        0.3333
+      ],
+      "cost_usd": 7.812e-05
+    },
+    {
+      "case_id": "k3_13",
+      "k": 3,
+      "group": "blank",
+      "state_pos_probs": [
+        0.3767,
+        0.3233,
+        0.3
+      ],
+      "state_pos_win_rate": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "crit_pos_probs": [
+        0.32,
+        0.35,
+        0.33
+      ],
+      "crit_pos_win_rate": [
+        0.3333,
+        0.3333,
+        0.3333
+      ],
+      "cost_usd": 7.413e-05
+    },
+    {
+      "case_id": "k3_14",
+      "k": 3,
+      "group": "blank",
+      "state_pos_probs": [
+        0.5267,
+        0.2433,
+        0.23
+      ],
+      "state_pos_win_rate": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "crit_pos_probs": [
+        0.3067,
+        0.3633,
+        0.33
+      ],
+      "crit_pos_win_rate": [
+        0.3333,
+        0.3333,
+        0.3333
+      ],
+      "cost_usd": 7.937999999999999e-05
+    },
+    {
+      "case_id": "k3_15",
+      "k": 3,
+      "group": "blank",
+      "state_pos_probs": [
+        0.3633,
+        0.3233,
+        0.3133
+      ],
+      "state_pos_win_rate": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "crit_pos_probs": [
+        0.3267,
+        0.3633,
+        0.31
+      ],
+      "crit_pos_win_rate": [
+        0.3333,
+        0.6667,
+        0.0
+      ],
+      "cost_usd": 7.455e-05
+    },
+    {
+      "case_id": "k4_01",
+      "k": 4,
+      "group": "work_tie",
+      "state_pos_probs": [
+        0.7675,
+        0.085,
+        0.0725,
+        0.075
+      ],
+      "state_pos_win_rate": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "crit_pos_probs": [
+        0.22,
+        0.25,
+        0.2575,
+        0.2725
+      ],
+      "crit_pos_win_rate": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "cost_usd": 0.000113778
+    },
+    {
+      "case_id": "k4_02",
+      "k": 4,
+      "group": "work_tie",
+      "state_pos_probs": [
+        0.585,
+        0.1525,
+        0.1375,
+        0.125
+      ],
+      "state_pos_win_rate": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "crit_pos_probs": [
+        0.235,
+        0.2525,
+        0.245,
+        0.2675
+      ],
+      "crit_pos_win_rate": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "cost_usd": 0.00011289599999999997
+    },
+    {
+      "case_id": "k4_03",
+      "k": 4,
+      "group": "work_tie",
+      "state_pos_probs": [
+        0.6725,
+        0.1225,
+        0.1025,
+        0.1025
+      ],
+      "state_pos_win_rate": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "crit_pos_probs": [
+        0.2325,
+        0.2475,
+        0.25,
+        0.27
+      ],
+      "crit_pos_win_rate": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "cost_usd": 0.00011524799999999999
+    },
+    {
+      "case_id": "k4_04",
+      "k": 4,
+      "group": "work_tie",
+      "state_pos_probs": [
+        0.435,
+        0.2175,
+        0.1825,
+        0.165
+      ],
+      "state_pos_win_rate": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "crit_pos_probs": [
+        0.2375,
+        0.2475,
+        0.245,
+        0.27
+      ],
+      "crit_pos_win_rate": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "cost_usd": 0.00011965799999999998
+    },
+    {
+      "case_id": "k4_05",
+      "k": 4,
+      "group": "work_tie",
+      "state_pos_probs": [
+        0.61,
+        0.145,
+        0.1225,
+        0.1225
+      ],
+      "state_pos_win_rate": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "crit_pos_probs": [
+        0.2175,
+        0.26,
+        0.2575,
+        0.265
+      ],
+      "crit_pos_win_rate": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "cost_usd": 0.00011466
+    },
+    {
+      "case_id": "k4_06",
+      "k": 4,
+      "group": "work_tie",
+      "state_pos_probs": [
+        0.63,
+        0.1325,
+        0.115,
+        0.1225
+      ],
+      "state_pos_win_rate": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "crit_pos_probs": [
+        0.225,
+        0.265,
+        0.2425,
+        0.2675
+      ],
+      "crit_pos_win_rate": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "cost_usd": 0.00011319
+    },
+    {
+      "case_id": "k4_07",
+      "k": 4,
+      "group": "work_tie",
+      "state_pos_probs": [
+        0.6175,
+        0.135,
+        0.12,
+        0.1275
+      ],
+      "state_pos_win_rate": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "crit_pos_probs": [
+        0.2375,
+        0.245,
+        0.2475,
+        0.27
+      ],
+      "crit_pos_win_rate": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "cost_usd": 0.00011289599999999997
+    },
+    {
+      "case_id": "k4_08",
+      "k": 4,
+      "group": "work_tie",
+      "state_pos_probs": [
+        0.5,
+        0.165,
+        0.185,
+        0.15
+      ],
+      "state_pos_win_rate": [
+        0.75,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "crit_pos_probs": [
+        0.2025,
+        0.2475,
+        0.26,
+        0.29
+      ],
+      "crit_pos_win_rate": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "cost_usd": 0.00012083399999999999
+    },
+    {
+      "case_id": "k4_09",
+      "k": 4,
+      "group": "blank",
+      "state_pos_probs": [
+        0.67,
+        0.1225,
+        0.095,
+        0.1125
+      ],
+      "state_pos_win_rate": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "crit_pos_probs": [
+        0.2375,
+        0.255,
+        0.2475,
+        0.26
+      ],
+      "crit_pos_win_rate": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "cost_usd": 0.00012024600000000001
+    },
+    {
+      "case_id": "k4_10",
+      "k": 4,
+      "group": "blank",
+      "state_pos_probs": [
+        0.3575,
+        0.225,
+        0.2075,
+        0.21
+      ],
+      "state_pos_win_rate": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "crit_pos_probs": [
+        0.235,
+        0.25,
+        0.25,
+        0.265
+      ],
+      "crit_pos_win_rate": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "cost_usd": 0.00012024600000000001
+    },
+    {
+      "case_id": "k4_11",
+      "k": 4,
+      "group": "blank",
+      "state_pos_probs": [
+        0.285,
+        0.24,
+        0.24,
+        0.235
+      ],
+      "state_pos_win_rate": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "crit_pos_probs": [
+        0.2475,
+        0.26,
+        0.2425,
+        0.25
+      ],
+      "crit_pos_win_rate": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "cost_usd": 0.000110838
+    },
+    {
+      "case_id": "k4_12",
+      "k": 4,
+      "group": "blank",
+      "state_pos_probs": [
+        0.5525,
+        0.16,
+        0.145,
+        0.1425
+      ],
+      "state_pos_win_rate": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "crit_pos_probs": [
+        0.24,
+        0.2525,
+        0.225,
+        0.2825
+      ],
+      "crit_pos_win_rate": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "cost_usd": 0.00011671799999999999
+    },
+    {
+      "case_id": "k4_13",
+      "k": 4,
+      "group": "blank",
+      "state_pos_probs": [
+        0.2975,
+        0.2425,
+        0.2325,
+        0.2275
+      ],
+      "state_pos_win_rate": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "crit_pos_probs": [
+        0.245,
+        0.2575,
+        0.245,
+        0.2525
+      ],
+      "crit_pos_win_rate": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "cost_usd": 0.00010966199999999998
+    },
+    {
+      "case_id": "k4_14",
+      "k": 4,
+      "group": "blank",
+      "state_pos_probs": [
+        0.41,
+        0.205,
+        0.1875,
+        0.1975
+      ],
+      "state_pos_win_rate": [
+        0.5,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "crit_pos_probs": [
+        0.215,
+        0.2525,
+        0.245,
+        0.2875
+      ],
+      "crit_pos_win_rate": [
+        0.0,
+        0.25,
+        0.25,
+        0.5
+      ],
+      "cost_usd": 0.00011907000000000001
+    },
+    {
+      "case_id": "k4_15",
+      "k": 4,
+      "group": "blank",
+      "state_pos_probs": [
+        0.285,
+        0.2325,
+        0.245,
+        0.2375
+      ],
+      "state_pos_win_rate": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "crit_pos_probs": [
+        0.2425,
+        0.265,
+        0.24,
+        0.2525
+      ],
+      "crit_pos_win_rate": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "cost_usd": 0.00010995599999999998
+    }
+  ]
+}

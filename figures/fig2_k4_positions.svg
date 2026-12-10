@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" shape-rendering="crispEdges">
+  <rect width="760" height="380" fill="#FFFFFF"/>
+  <rect x="0.5" y="0.5" width="759" height="379" fill="none" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="28" y="38" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#18181B">4-Way Symmetric Choice (K = 4): Opposite Position Curves</text>
+  <text x="28" y="60" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#71717A">Jev 1.14 mean probability by slot across 15 identical 4-option tuples (uniform baseline = 25.0%)</text>
+  <rect x="28" y="78" width="12" height="12" fill="#3730A3"/>
+  <text x="46" y="88" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#18181B">Text order (state): strong primacy</text>
+  <rect x="280" y="78" width="12" height="12" fill="#6366F1"/>
+  <text x="298" y="88" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#18181B">Schema order (criteria): 1st-key penalty</text>
+  <line x1="68" y1="310.0" x2="720" y2="310.0" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="58" y="314.0" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#71717A">0%</text>
+  <line x1="68" y1="260.0" x2="720" y2="260.0" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="58" y="264.0" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#71717A">15%</text>
+  <line x1="68" y1="226.7" x2="720" y2="226.7" stroke="#312E81" stroke-width="1" stroke-dasharray="5,4"/>
+  <text x="720" y="221.7" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#312E81">Uniform 25%</text>
+  <text x="58" y="230.7" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#71717A">25%</text>
+  <line x1="68" y1="176.7" x2="720" y2="176.7" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="58" y="180.7" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#71717A">40%</text>
+  <line x1="68" y1="126.7" x2="720" y2="126.7" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="58" y="130.7" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#71717A">55%</text>
+  <line x1="68" y1="310" x2="720" y2="310" stroke="#18181B" stroke-width="1"/>
+  <rect x="105" y="139.4" width="46" height="170.6" fill="#3730A3"/>
+  <text x="128.0" y="133.4" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#3730A3">51.2%</text>
+  <rect x="159" y="232.9" width="46" height="77.1" fill="#6366F1"/>
+  <text x="182.0" y="226.9" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#312E81">23.1%</text>
+  <text x="155" y="332" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#18181B">Position 1</text>
+  <rect x="265" y="252.6" width="46" height="57.4" fill="#3730A3"/>
+  <text x="288.0" y="246.6" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#3730A3">17.2%</text>
+  <rect x="319" y="225.4" width="46" height="84.6" fill="#6366F1"/>
+  <text x="342.0" y="219.4" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#312E81">25.4%</text>
+  <text x="315" y="332" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#18181B">Position 2</text>
+  <rect x="425" y="256.9" width="46" height="53.1" fill="#3730A3"/>
+  <text x="448.0" y="250.9" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#3730A3">15.9%</text>
+  <rect x="479" y="227.8" width="46" height="82.2" fill="#6366F1"/>
+  <text x="502.0" y="221.8" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#312E81">24.7%</text>
+  <text x="475" y="332" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#18181B">Position 3</text>
+  <rect x="585" y="257.7" width="46" height="52.3" fill="#3730A3"/>
+  <text x="608.0" y="251.7" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#3730A3">15.7%</text>
+  <rect x="639" y="220.6" width="46" height="89.4" fill="#6366F1"/>
+  <text x="662.0" y="214.6" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#312E81">26.8%</text>
+  <text x="635" y="332" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#18181B">Position 4</text>
+</svg>

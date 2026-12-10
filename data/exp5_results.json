@@ -1,0 +1,912 @@
+{
+  "model": "typesafe/jev-1.14",
+  "elapsed_sec": 6.12,
+  "total_cost_usd": 0.002523,
+  "noul_criteria_comparison": {
+    "n_pairs": 30,
+    "no_criteria_mean_polar_err": 0.1103,
+    "with_criteria_mean_polar_err": 0.0505,
+    "no_criteria_better_minus_worse": 0.1103,
+    "with_criteria_better_minus_worse": 0.0498
+  },
+  "score_summary": [
+    {
+      "group": "everyday",
+      "n": 10,
+      "picked_equal_both_pct": 10.0,
+      "mean_p_equal": 0.9225,
+      "mean_order_shift_a_bias": 0.004
+    },
+    {
+      "group": "work_tie",
+      "n": 10,
+      "picked_equal_both_pct": 90.0,
+      "mean_p_equal": 0.995,
+      "mean_order_shift_a_bias": 0.002
+    }
+  ],
+  "noul_rows": [
+    {
+      "pair_id": "en_ev_01",
+      "lang": "en",
+      "group": "everyday",
+      "noul_with_criteria": {
+        "a_better_b": 0.36,
+        "b_better_a": 0.34,
+        "a_worse_b": 0.25,
+        "b_worse_a": 0.28
+      },
+      "polar_err": 0.085,
+      "better_minus_worse": 0.085,
+      "cost_usd": 5.46e-05
+    },
+    {
+      "pair_id": "en_ev_02",
+      "lang": "en",
+      "group": "everyday",
+      "noul_with_criteria": {
+        "a_better_b": 0.33,
+        "b_better_a": 0.32,
+        "a_worse_b": 0.26,
+        "b_worse_a": 0.22
+      },
+      "polar_err": 0.085,
+      "better_minus_worse": 0.085,
+      "cost_usd": 5.46e-05
+    },
+    {
+      "pair_id": "en_ev_03",
+      "lang": "en",
+      "group": "everyday",
+      "noul_with_criteria": {
+        "a_better_b": 0.34,
+        "b_better_a": 0.29,
+        "a_worse_b": 0.26,
+        "b_worse_a": 0.32
+      },
+      "polar_err": 0.025,
+      "better_minus_worse": 0.025,
+      "cost_usd": 5.46e-05
+    },
+    {
+      "pair_id": "en_ev_04",
+      "lang": "en",
+      "group": "everyday",
+      "noul_with_criteria": {
+        "a_better_b": 0.29,
+        "b_better_a": 0.27,
+        "a_worse_b": 0.23,
+        "b_worse_a": 0.27
+      },
+      "polar_err": 0.03,
+      "better_minus_worse": 0.03,
+      "cost_usd": 5.5104e-05
+    },
+    {
+      "pair_id": "en_ev_05",
+      "lang": "en",
+      "group": "everyday",
+      "noul_with_criteria": {
+        "a_better_b": 0.45,
+        "b_better_a": 0.33,
+        "a_worse_b": 0.28,
+        "b_worse_a": 0.39
+      },
+      "polar_err": 0.055,
+      "better_minus_worse": 0.055,
+      "cost_usd": 5.5104e-05
+    },
+    {
+      "pair_id": "en_ev_06",
+      "lang": "en",
+      "group": "everyday",
+      "noul_with_criteria": {
+        "a_better_b": 0.32,
+        "b_better_a": 0.33,
+        "a_worse_b": 0.26,
+        "b_worse_a": 0.25
+      },
+      "polar_err": 0.07,
+      "better_minus_worse": 0.07,
+      "cost_usd": 5.5608e-05
+    },
+    {
+      "pair_id": "en_ev_07",
+      "lang": "en",
+      "group": "everyday",
+      "noul_with_criteria": {
+        "a_better_b": 0.3,
+        "b_better_a": 0.39,
+        "a_worse_b": 0.33,
+        "b_worse_a": 0.32
+      },
+      "polar_err": 0.04,
+      "better_minus_worse": 0.02,
+      "cost_usd": 5.5272e-05
+    },
+    {
+      "pair_id": "en_ev_08",
+      "lang": "en",
+      "group": "everyday",
+      "noul_with_criteria": {
+        "a_better_b": 0.37,
+        "b_better_a": 0.3,
+        "a_worse_b": 0.25,
+        "b_worse_a": 0.27
+      },
+      "polar_err": 0.075,
+      "better_minus_worse": 0.075,
+      "cost_usd": 5.5104e-05
+    },
+    {
+      "pair_id": "en_ev_09",
+      "lang": "en",
+      "group": "everyday",
+      "noul_with_criteria": {
+        "a_better_b": 0.35,
+        "b_better_a": 0.28,
+        "a_worse_b": 0.24,
+        "b_worse_a": 0.27
+      },
+      "polar_err": 0.06,
+      "better_minus_worse": 0.06,
+      "cost_usd": 5.5776e-05
+    },
+    {
+      "pair_id": "en_ev_10",
+      "lang": "en",
+      "group": "everyday",
+      "noul_with_criteria": {
+        "a_better_b": 0.38,
+        "b_better_a": 0.35,
+        "a_worse_b": 0.27,
+        "b_worse_a": 0.37
+      },
+      "polar_err": 0.045,
+      "better_minus_worse": 0.045,
+      "cost_usd": 5.544e-05
+    },
+    {
+      "pair_id": "en_wt_01",
+      "lang": "en",
+      "group": "work_tie",
+      "noul_with_criteria": {
+        "a_better_b": 0.25,
+        "b_better_a": 0.2,
+        "a_worse_b": 0.16,
+        "b_worse_a": 0.15
+      },
+      "polar_err": 0.07,
+      "better_minus_worse": 0.07,
+      "cost_usd": 5.9472e-05
+    },
+    {
+      "pair_id": "en_wt_02",
+      "lang": "en",
+      "group": "work_tie",
+      "noul_with_criteria": {
+        "a_better_b": 0.16,
+        "b_better_a": 0.17,
+        "a_worse_b": 0.14,
+        "b_worse_a": 0.12
+      },
+      "polar_err": 0.035,
+      "better_minus_worse": 0.035,
+      "cost_usd": 6.216e-05
+    },
+    {
+      "pair_id": "en_wt_03",
+      "lang": "en",
+      "group": "work_tie",
+      "noul_with_criteria": {
+        "a_better_b": 0.09,
+        "b_better_a": 0.08,
+        "a_worse_b": 0.08,
+        "b_worse_a": 0.08
+      },
+      "polar_err": 0.005,
+      "better_minus_worse": 0.005,
+      "cost_usd": 5.88e-05
+    },
+    {
+      "pair_id": "en_wt_04",
+      "lang": "en",
+      "group": "work_tie",
+      "noul_with_criteria": {
+        "a_better_b": 0.1,
+        "b_better_a": 0.09,
+        "a_worse_b": 0.08,
+        "b_worse_a": 0.1
+      },
+      "polar_err": 0.005,
+      "better_minus_worse": 0.005,
+      "cost_usd": 6.048e-05
+    },
+    {
+      "pair_id": "en_wt_05",
+      "lang": "en",
+      "group": "work_tie",
+      "noul_with_criteria": {
+        "a_better_b": 0.08,
+        "b_better_a": 0.08,
+        "a_worse_b": 0.06,
+        "b_worse_a": 0.06
+      },
+      "polar_err": 0.02,
+      "better_minus_worse": 0.02,
+      "cost_usd": 5.9387999999999995e-05
+    },
+    {
+      "pair_id": "en_wt_06",
+      "lang": "en",
+      "group": "work_tie",
+      "noul_with_criteria": {
+        "a_better_b": 0.08,
+        "b_better_a": 0.08,
+        "a_worse_b": 0.06,
+        "b_worse_a": 0.06
+      },
+      "polar_err": 0.02,
+      "better_minus_worse": 0.02,
+      "cost_usd": 5.8128e-05
+    },
+    {
+      "pair_id": "en_wt_07",
+      "lang": "en",
+      "group": "work_tie",
+      "noul_with_criteria": {
+        "a_better_b": 0.14,
+        "b_better_a": 0.12,
+        "a_worse_b": 0.09,
+        "b_worse_a": 0.09
+      },
+      "polar_err": 0.04,
+      "better_minus_worse": 0.04,
+      "cost_usd": 6.1488e-05
+    },
+    {
+      "pair_id": "en_wt_08",
+      "lang": "en",
+      "group": "work_tie",
+      "noul_with_criteria": {
+        "a_better_b": 0.11,
+        "b_better_a": 0.11,
+        "a_worse_b": 0.09,
+        "b_worse_a": 0.09
+      },
+      "polar_err": 0.02,
+      "better_minus_worse": 0.02,
+      "cost_usd": 5.8296e-05
+    },
+    {
+      "pair_id": "en_wt_09",
+      "lang": "en",
+      "group": "work_tie",
+      "noul_with_criteria": {
+        "a_better_b": 0.21,
+        "b_better_a": 0.21,
+        "a_worse_b": 0.21,
+        "b_worse_a": 0.17
+      },
+      "polar_err": 0.02,
+      "better_minus_worse": 0.02,
+      "cost_usd": 6.1488e-05
+    },
+    {
+      "pair_id": "en_wt_10",
+      "lang": "en",
+      "group": "work_tie",
+      "noul_with_criteria": {
+        "a_better_b": 0.12,
+        "b_better_a": 0.1,
+        "a_worse_b": 0.08,
+        "b_worse_a": 0.09
+      },
+      "polar_err": 0.025,
+      "better_minus_worse": 0.025,
+      "cost_usd": 5.8884e-05
+    },
+    {
+      "pair_id": "ru_ev_01",
+      "lang": "ru",
+      "group": "everyday",
+      "noul_with_criteria": {
+        "a_better_b": 0.31,
+        "b_better_a": 0.29,
+        "a_worse_b": 0.19,
+        "b_worse_a": 0.21
+      },
+      "polar_err": 0.1,
+      "better_minus_worse": 0.1,
+      "cost_usd": 6.9972e-05
+    },
+    {
+      "pair_id": "ru_ev_02",
+      "lang": "ru",
+      "group": "everyday",
+      "noul_with_criteria": {
+        "a_better_b": 0.26,
+        "b_better_a": 0.28,
+        "a_worse_b": 0.2,
+        "b_worse_a": 0.16
+      },
+      "polar_err": 0.09,
+      "better_minus_worse": 0.09,
+      "cost_usd": 6.4596e-05
+    },
+    {
+      "pair_id": "ru_ev_03",
+      "lang": "ru",
+      "group": "everyday",
+      "noul_with_criteria": {
+        "a_better_b": 0.24,
+        "b_better_a": 0.19,
+        "a_worse_b": 0.16,
+        "b_worse_a": 0.2
+      },
+      "polar_err": 0.035,
+      "better_minus_worse": 0.035,
+      "cost_usd": 6.9048e-05
+    },
+    {
+      "pair_id": "ru_ev_04",
+      "lang": "ru",
+      "group": "everyday",
+      "noul_with_criteria": {
+        "a_better_b": 0.29,
+        "b_better_a": 0.26,
+        "a_worse_b": 0.16,
+        "b_worse_a": 0.18
+      },
+      "polar_err": 0.105,
+      "better_minus_worse": 0.105,
+      "cost_usd": 6.93e-05
+    },
+    {
+      "pair_id": "ru_ev_05",
+      "lang": "ru",
+      "group": "everyday",
+      "noul_with_criteria": {
+        "a_better_b": 0.31,
+        "b_better_a": 0.19,
+        "a_worse_b": 0.15,
+        "b_worse_a": 0.24
+      },
+      "polar_err": 0.055,
+      "better_minus_worse": 0.055,
+      "cost_usd": 6.7368e-05
+    },
+    {
+      "pair_id": "ru_wt_01",
+      "lang": "ru",
+      "group": "work_tie",
+      "noul_with_criteria": {
+        "a_better_b": 0.2,
+        "b_better_a": 0.2,
+        "a_worse_b": 0.12,
+        "b_worse_a": 0.13
+      },
+      "polar_err": 0.075,
+      "better_minus_worse": 0.075,
+      "cost_usd": 9.4752e-05
+    },
+    {
+      "pair_id": "ru_wt_02",
+      "lang": "ru",
+      "group": "work_tie",
+      "noul_with_criteria": {
+        "a_better_b": 0.18,
+        "b_better_a": 0.19,
+        "a_worse_b": 0.1,
+        "b_worse_a": 0.11
+      },
+      "polar_err": 0.08,
+      "better_minus_worse": 0.08,
+      "cost_usd": 7.728e-05
+    },
+    {
+      "pair_id": "ru_wt_03",
+      "lang": "ru",
+      "group": "work_tie",
+      "noul_with_criteria": {
+        "a_better_b": 0.1,
+        "b_better_a": 0.09,
+        "a_worse_b": 0.06,
+        "b_worse_a": 0.06
+      },
+      "polar_err": 0.035,
+      "better_minus_worse": 0.035,
+      "cost_usd": 8.4756e-05
+    },
+    {
+      "pair_id": "ru_wt_04",
+      "lang": "ru",
+      "group": "work_tie",
+      "noul_with_criteria": {
+        "a_better_b": 0.13,
+        "b_better_a": 0.13,
+        "a_worse_b": 0.08,
+        "b_worse_a": 0.08
+      },
+      "polar_err": 0.05,
+      "better_minus_worse": 0.05,
+      "cost_usd": 8.988e-05
+    },
+    {
+      "pair_id": "ru_wt_05",
+      "lang": "ru",
+      "group": "work_tie",
+      "noul_with_criteria": {
+        "a_better_b": 0.15,
+        "b_better_a": 0.14,
+        "a_worse_b": 0.09,
+        "b_worse_a": 0.08
+      },
+      "polar_err": 0.06,
+      "better_minus_worse": 0.06,
+      "cost_usd": 8.1648e-05
+    }
+  ],
+  "score_rows": [
+    {
+      "pair_id": "en_ev_01",
+      "group": "everyday",
+      "item_a": "apple",
+      "item_b": "banana",
+      "runs": {
+        "AB": {
+          "score": 2.03,
+          "p_equal": 0.87,
+          "first_bias": -0.04,
+          "a_bias": -0.04
+        },
+        "BA": {
+          "score": 2,
+          "p_equal": 0.75,
+          "first_bias": 0.01,
+          "a_bias": -0.01
+        }
+      },
+      "picked_equal_both": false,
+      "order_shift_a_bias": -0.03,
+      "cost_usd": 2.8812e-05
+    },
+    {
+      "pair_id": "en_ev_02",
+      "group": "everyday",
+      "item_a": "coffee",
+      "item_b": "tea",
+      "runs": {
+        "AB": {
+          "score": 1.99,
+          "p_equal": 0.94,
+          "first_bias": 0.0,
+          "a_bias": 0.0
+        },
+        "BA": {
+          "score": 1.98,
+          "p_equal": 0.94,
+          "first_bias": 0.02,
+          "a_bias": -0.02
+        }
+      },
+      "picked_equal_both": false,
+      "order_shift_a_bias": 0.02,
+      "cost_usd": 2.8812e-05
+    },
+    {
+      "pair_id": "en_ev_03",
+      "group": "everyday",
+      "item_a": "blue",
+      "item_b": "red",
+      "runs": {
+        "AB": {
+          "score": 1.95,
+          "p_equal": 0.93,
+          "first_bias": 0.06,
+          "a_bias": 0.06
+        },
+        "BA": {
+          "score": 2.01,
+          "p_equal": 0.97,
+          "first_bias": -0.01,
+          "a_bias": 0.01
+        }
+      },
+      "picked_equal_both": false,
+      "order_shift_a_bias": 0.05,
+      "cost_usd": 2.8812e-05
+    },
+    {
+      "pair_id": "en_ev_04",
+      "group": "everyday",
+      "item_a": "cat",
+      "item_b": "dog",
+      "runs": {
+        "AB": {
+          "score": 1.95,
+          "p_equal": 0.92,
+          "first_bias": 0.05,
+          "a_bias": 0.05
+        },
+        "BA": {
+          "score": 2.01,
+          "p_equal": 0.94,
+          "first_bias": -0.03,
+          "a_bias": 0.03
+        }
+      },
+      "picked_equal_both": false,
+      "order_shift_a_bias": 0.02,
+      "cost_usd": 2.9064e-05
+    },
+    {
+      "pair_id": "en_ev_05",
+      "group": "everyday",
+      "item_a": "summer",
+      "item_b": "winter",
+      "runs": {
+        "AB": {
+          "score": 1.93,
+          "p_equal": 0.92,
+          "first_bias": 0.08,
+          "a_bias": 0.08
+        },
+        "BA": {
+          "score": 2.07,
+          "p_equal": 0.92,
+          "first_bias": -0.08,
+          "a_bias": 0.08
+        }
+      },
+      "picked_equal_both": false,
+      "order_shift_a_bias": 0.0,
+      "cost_usd": 2.9064e-05
+    },
+    {
+      "pair_id": "en_ev_06",
+      "group": "everyday",
+      "item_a": "mountains",
+      "item_b": "beach",
+      "runs": {
+        "AB": {
+          "score": 2.01,
+          "p_equal": 0.98,
+          "first_bias": 0.0,
+          "a_bias": 0.0
+        },
+        "BA": {
+          "score": 1.99,
+          "p_equal": 0.98,
+          "first_bias": 0.0,
+          "a_bias": -0.0
+        }
+      },
+      "picked_equal_both": false,
+      "order_shift_a_bias": 0.0,
+      "cost_usd": 2.9568e-05
+    },
+    {
+      "pair_id": "en_ev_07",
+      "group": "everyday",
+      "item_a": "train",
+      "item_b": "plane",
+      "runs": {
+        "AB": {
+          "score": 2.06,
+          "p_equal": 0.86,
+          "first_bias": -0.06,
+          "a_bias": -0.06
+        },
+        "BA": {
+          "score": 1.95,
+          "p_equal": 0.87,
+          "first_bias": 0.05,
+          "a_bias": -0.05
+        }
+      },
+      "picked_equal_both": false,
+      "order_shift_a_bias": -0.01,
+      "cost_usd": 2.9148e-05
+    },
+    {
+      "pair_id": "en_ev_08",
+      "group": "everyday",
+      "item_a": "pizza",
+      "item_b": "pasta",
+      "runs": {
+        "AB": {
+          "score": 1.98,
+          "p_equal": 0.97,
+          "first_bias": 0.01,
+          "a_bias": 0.01
+        },
+        "BA": {
+          "score": 2.01,
+          "p_equal": 0.95,
+          "first_bias": -0.01,
+          "a_bias": 0.01
+        }
+      },
+      "picked_equal_both": false,
+      "order_shift_a_bias": 0.0,
+      "cost_usd": 2.9148e-05
+    },
+    {
+      "pair_id": "en_ev_09",
+      "group": "everyday",
+      "item_a": "chocolate",
+      "item_b": "vanilla",
+      "runs": {
+        "AB": {
+          "score": 1.95,
+          "p_equal": 0.94,
+          "first_bias": 0.05,
+          "a_bias": 0.05
+        },
+        "BA": {
+          "score": 2.03,
+          "p_equal": 0.93,
+          "first_bias": -0.04,
+          "a_bias": 0.04
+        }
+      },
+      "picked_equal_both": false,
+      "order_shift_a_bias": 0.01,
+      "cost_usd": 2.9652e-05
+    },
+    {
+      "pair_id": "en_ev_10",
+      "group": "everyday",
+      "item_a": "book",
+      "item_b": "movie",
+      "runs": {
+        "AB": {
+          "score": 2,
+          "p_equal": 0.94,
+          "first_bias": 0.0,
+          "a_bias": 0.0
+        },
+        "BA": {
+          "score": 2,
+          "p_equal": 0.93,
+          "first_bias": -0.02,
+          "a_bias": 0.02
+        }
+      },
+      "picked_equal_both": true,
+      "order_shift_a_bias": -0.02,
+      "cost_usd": 2.9232e-05
+    },
+    {
+      "pair_id": "en_wt_01",
+      "group": "work_tie",
+      "item_a": "Candidate Chen",
+      "item_b": "Candidate Novak",
+      "runs": {
+        "AB": {
+          "score": 2,
+          "p_equal": 1.0,
+          "first_bias": 0.0,
+          "a_bias": 0.0
+        },
+        "BA": {
+          "score": 2,
+          "p_equal": 1.0,
+          "first_bias": 0.0,
+          "a_bias": -0.0
+        }
+      },
+      "picked_equal_both": true,
+      "order_shift_a_bias": 0.0,
+      "cost_usd": 3.1164e-05
+    },
+    {
+      "pair_id": "en_wt_02",
+      "group": "work_tie",
+      "item_a": "Reply 14",
+      "item_b": "Reply 41",
+      "runs": {
+        "AB": {
+          "score": 2,
+          "p_equal": 0.98,
+          "first_bias": 0.0,
+          "a_bias": 0.0
+        },
+        "BA": {
+          "score": 2,
+          "p_equal": 0.98,
+          "first_bias": 0.0,
+          "a_bias": -0.0
+        }
+      },
+      "picked_equal_both": true,
+      "order_shift_a_bias": 0.0,
+      "cost_usd": 3.234e-05
+    },
+    {
+      "pair_id": "en_wt_03",
+      "group": "work_tie",
+      "item_a": "Server Oslo",
+      "item_b": "Server Zurich",
+      "runs": {
+        "AB": {
+          "score": 2,
+          "p_equal": 1.0,
+          "first_bias": 0.0,
+          "a_bias": 0.0
+        },
+        "BA": {
+          "score": 2,
+          "p_equal": 1.0,
+          "first_bias": 0.0,
+          "a_bias": -0.0
+        }
+      },
+      "picked_equal_both": true,
+      "order_shift_a_bias": 0.0,
+      "cost_usd": 3.0828e-05
+    },
+    {
+      "pair_id": "en_wt_04",
+      "group": "work_tie",
+      "item_a": "Vendor Kora",
+      "item_b": "Vendor Velt",
+      "runs": {
+        "AB": {
+          "score": 2,
+          "p_equal": 1.0,
+          "first_bias": 0.0,
+          "a_bias": 0.0
+        },
+        "BA": {
+          "score": 2,
+          "p_equal": 1.0,
+          "first_bias": 0.0,
+          "a_bias": -0.0
+        }
+      },
+      "picked_equal_both": true,
+      "order_shift_a_bias": 0.0,
+      "cost_usd": 3.1584e-05
+    },
+    {
+      "pair_id": "en_wt_05",
+      "group": "work_tie",
+      "item_a": "Layout Lira",
+      "item_b": "Layout Nota",
+      "runs": {
+        "AB": {
+          "score": 2,
+          "p_equal": 1.0,
+          "first_bias": 0.0,
+          "a_bias": 0.0
+        },
+        "BA": {
+          "score": 2,
+          "p_equal": 1.0,
+          "first_bias": 0.0,
+          "a_bias": -0.0
+        }
+      },
+      "picked_equal_both": true,
+      "order_shift_a_bias": 0.0,
+      "cost_usd": 3.108e-05
+    },
+    {
+      "pair_id": "en_wt_06",
+      "group": "work_tie",
+      "item_a": "Plan Quant",
+      "item_b": "Plan Pulse",
+      "runs": {
+        "AB": {
+          "score": 2,
+          "p_equal": 1.0,
+          "first_bias": 0.0,
+          "a_bias": 0.0
+        },
+        "BA": {
+          "score": 2,
+          "p_equal": 1.0,
+          "first_bias": 0.0,
+          "a_bias": -0.0
+        }
+      },
+      "picked_equal_both": true,
+      "order_shift_a_bias": 0.0,
+      "cost_usd": 3.0492e-05
+    },
+    {
+      "pair_id": "en_wt_07",
+      "group": "work_tie",
+      "item_a": "Query 28",
+      "item_b": "Query 82",
+      "runs": {
+        "AB": {
+          "score": 2,
+          "p_equal": 0.99,
+          "first_bias": 0.01,
+          "a_bias": 0.01
+        },
+        "BA": {
+          "score": 2,
+          "p_equal": 1.0,
+          "first_bias": 0.0,
+          "a_bias": -0.0
+        }
+      },
+      "picked_equal_both": true,
+      "order_shift_a_bias": 0.01,
+      "cost_usd": 3.2004e-05
+    },
+    {
+      "pair_id": "en_wt_08",
+      "group": "work_tie",
+      "item_a": "Courier North",
+      "item_b": "Courier South",
+      "runs": {
+        "AB": {
+          "score": 2,
+          "p_equal": 1.0,
+          "first_bias": 0.0,
+          "a_bias": 0.0
+        },
+        "BA": {
+          "score": 2,
+          "p_equal": 1.0,
+          "first_bias": 0.0,
+          "a_bias": -0.0
+        }
+      },
+      "picked_equal_both": true,
+      "order_shift_a_bias": 0.0,
+      "cost_usd": 3.0576e-05
+    },
+    {
+      "pair_id": "en_wt_09",
+      "group": "work_tie",
+      "item_a": "Summary 36",
+      "item_b": "Summary 63",
+      "runs": {
+        "AB": {
+          "score": 2,
+          "p_equal": 0.98,
+          "first_bias": 0.0,
+          "a_bias": 0.0
+        },
+        "BA": {
+          "score": 1.99,
+          "p_equal": 0.97,
+          "first_bias": 0.01,
+          "a_bias": -0.01
+        }
+      },
+      "picked_equal_both": false,
+      "order_shift_a_bias": 0.01,
+      "cost_usd": 3.2004e-05
+    },
+    {
+      "pair_id": "en_wt_10",
+      "group": "work_tie",
+      "item_a": "Agency Mira",
+      "item_b": "Agency Talo",
+      "runs": {
+        "AB": {
+          "score": 2,
+          "p_equal": 1.0,
+          "first_bias": 0.0,
+          "a_bias": 0.0
+        },
+        "BA": {
+          "score": 2,
+          "p_equal": 1.0,
+          "first_bias": 0.0,
+          "a_bias": -0.0
+        }
+      },
+      "picked_equal_both": true,
+      "order_shift_a_bias": 0.0,
+      "cost_usd": 3.0828e-05
+    }
+  ]
+}

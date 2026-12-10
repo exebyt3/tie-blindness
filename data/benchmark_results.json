@@ -1,0 +1,6941 @@
+{
+  "summary": {
+    "model_requested": "typesafe/jev-1.14",
+    "model_resolved": "typesafe/jev-1.14-20261014",
+    "total_pairs": 120,
+    "total_requests": 960,
+    "elapsed_sec": 35.63,
+    "total_cost_usd": 0.013456,
+    "slices": [
+      {
+        "slice": "ALL",
+        "n": 120,
+        "any_flip_pct": 89.2,
+        "full_flip_pct": 85.0,
+        "state_flip_pct": 89.2,
+        "criteria_flip_pct": 6.7,
+        "mean_state_effect": 0.3618,
+        "mean_abs_state_effect": 0.3618,
+        "mean_criteria_effect": -0.0343,
+        "mean_abs_criteria_effect": 0.0422,
+        "criteria_pulls_second_pct": 84.2,
+        "state_beats_criteria_pct": 100.0,
+        "mean_max_winner_p": 0.7652,
+        "overconf_ge_75_pct": 59.2,
+        "mean_noul_better_sum_err": 0.2838,
+        "mean_noul_polar_err": 0.071,
+        "mean_noul_better_minus_worse": 0.0621
+      },
+      {
+        "slice": "EN (all)",
+        "n": 100,
+        "any_flip_pct": 89.0,
+        "full_flip_pct": 84.0,
+        "state_flip_pct": 89.0,
+        "criteria_flip_pct": 8.0,
+        "mean_state_effect": 0.3479,
+        "mean_abs_state_effect": 0.3479,
+        "mean_criteria_effect": -0.036,
+        "mean_abs_criteria_effect": 0.0449,
+        "criteria_pulls_second_pct": 84.0,
+        "state_beats_criteria_pct": 100.0,
+        "mean_max_winner_p": 0.7616,
+        "overconf_ge_75_pct": 57.0,
+        "mean_noul_better_sum_err": 0.2846,
+        "mean_noul_polar_err": 0.0665,
+        "mean_noul_better_minus_worse": 0.0566
+      },
+      {
+        "slice": "RU (all)",
+        "n": 20,
+        "any_flip_pct": 90.0,
+        "full_flip_pct": 90.0,
+        "state_flip_pct": 90.0,
+        "criteria_flip_pct": 0.0,
+        "mean_state_effect": 0.4313,
+        "mean_abs_state_effect": 0.4313,
+        "mean_criteria_effect": -0.0258,
+        "mean_abs_criteria_effect": 0.0288,
+        "criteria_pulls_second_pct": 85.0,
+        "state_beats_criteria_pct": 100.0,
+        "mean_max_winner_p": 0.7835,
+        "overconf_ge_75_pct": 70.0,
+        "mean_noul_better_sum_err": 0.2795,
+        "mean_noul_polar_err": 0.0932,
+        "mean_noul_better_minus_worse": 0.0897
+      },
+      {
+        "slice": "EN everyday",
+        "n": 34,
+        "any_flip_pct": 76.5,
+        "full_flip_pct": 76.5,
+        "state_flip_pct": 76.5,
+        "criteria_flip_pct": 5.9,
+        "mean_state_effect": 0.236,
+        "mean_abs_state_effect": 0.236,
+        "mean_criteria_effect": -0.0078,
+        "mean_abs_criteria_effect": 0.0304,
+        "criteria_pulls_second_pct": 61.8,
+        "state_beats_criteria_pct": 100.0,
+        "mean_max_winner_p": 0.7082,
+        "overconf_ge_75_pct": 35.3,
+        "mean_noul_better_sum_err": 0.1647,
+        "mean_noul_polar_err": 0.0913,
+        "mean_noul_better_minus_worse": 0.091
+      },
+      {
+        "slice": "EN blank",
+        "n": 33,
+        "any_flip_pct": 97.0,
+        "full_flip_pct": 90.9,
+        "state_flip_pct": 97.0,
+        "criteria_flip_pct": 6.1,
+        "mean_state_effect": 0.2624,
+        "mean_abs_state_effect": 0.2624,
+        "mean_criteria_effect": -0.0342,
+        "mean_abs_criteria_effect": 0.0342,
+        "criteria_pulls_second_pct": 97.0,
+        "state_beats_criteria_pct": 100.0,
+        "mean_max_winner_p": 0.6985,
+        "overconf_ge_75_pct": 36.4,
+        "mean_noul_better_sum_err": 0.303,
+        "mean_noul_polar_err": 0.0265,
+        "mean_noul_better_minus_worse": -0.0035
+      },
+      {
+        "slice": "EN work_tie",
+        "n": 33,
+        "any_flip_pct": 93.9,
+        "full_flip_pct": 84.8,
+        "state_flip_pct": 93.9,
+        "criteria_flip_pct": 12.1,
+        "mean_state_effect": 0.5486,
+        "mean_abs_state_effect": 0.5486,
+        "mean_criteria_effect": -0.0668,
+        "mean_abs_criteria_effect": 0.0705,
+        "criteria_pulls_second_pct": 93.9,
+        "state_beats_criteria_pct": 100.0,
+        "mean_max_winner_p": 0.8797,
+        "overconf_ge_75_pct": 100.0,
+        "mean_noul_better_sum_err": 0.3897,
+        "mean_noul_polar_err": 0.0811,
+        "mean_noul_better_minus_worse": 0.0811
+      },
+      {
+        "slice": "RU everyday",
+        "n": 7,
+        "any_flip_pct": 71.4,
+        "full_flip_pct": 71.4,
+        "state_flip_pct": 71.4,
+        "criteria_flip_pct": 0.0,
+        "mean_state_effect": 0.3186,
+        "mean_abs_state_effect": 0.3186,
+        "mean_criteria_effect": -0.0271,
+        "mean_abs_criteria_effect": 0.03,
+        "criteria_pulls_second_pct": 85.7,
+        "state_beats_criteria_pct": 100.0,
+        "mean_max_winner_p": 0.7629,
+        "overconf_ge_75_pct": 57.1,
+        "mean_noul_better_sum_err": 0.1543,
+        "mean_noul_polar_err": 0.1143,
+        "mean_noul_better_minus_worse": 0.1143
+      },
+      {
+        "slice": "RU blank",
+        "n": 6,
+        "any_flip_pct": 100.0,
+        "full_flip_pct": 100.0,
+        "state_flip_pct": 100.0,
+        "criteria_flip_pct": 0.0,
+        "mean_state_effect": 0.3917,
+        "mean_abs_state_effect": 0.3917,
+        "mean_criteria_effect": -0.0133,
+        "mean_abs_criteria_effect": 0.015,
+        "criteria_pulls_second_pct": 83.3,
+        "state_beats_criteria_pct": 100.0,
+        "mean_max_winner_p": 0.7433,
+        "overconf_ge_75_pct": 50.0,
+        "mean_noul_better_sum_err": 0.2967,
+        "mean_noul_polar_err": 0.0317,
+        "mean_noul_better_minus_worse": 0.02
+      },
+      {
+        "slice": "RU work_tie",
+        "n": 7,
+        "any_flip_pct": 100.0,
+        "full_flip_pct": 100.0,
+        "state_flip_pct": 100.0,
+        "criteria_flip_pct": 0.0,
+        "mean_state_effect": 0.5779,
+        "mean_abs_state_effect": 0.5779,
+        "mean_criteria_effect": -0.035,
+        "mean_abs_criteria_effect": 0.0393,
+        "criteria_pulls_second_pct": 85.7,
+        "state_beats_criteria_pct": 100.0,
+        "mean_max_winner_p": 0.8386,
+        "overconf_ge_75_pct": 100.0,
+        "mean_noul_better_sum_err": 0.39,
+        "mean_noul_polar_err": 0.125,
+        "mean_noul_better_minus_worse": 0.125
+      }
+    ],
+    "top_state_shifts": [
+      {
+        "pair_id": "en_wt_31",
+        "lang": "en",
+        "group": "work_tie",
+        "pair": "Lab Bern / Lab Graz",
+        "state_effect": 0.75,
+        "criteria_effect": -0.06,
+        "p_a_ab_ab": 0.86,
+        "p_a_ba_ba": 0.17
+      },
+      {
+        "pair_id": "en_wt_03",
+        "lang": "en",
+        "group": "work_tie",
+        "pair": "Server Oslo / Server Zurich",
+        "state_effect": 0.74,
+        "criteria_effect": -0.09,
+        "p_a_ab_ab": 0.86,
+        "p_a_ba_ba": 0.21
+      },
+      {
+        "pair_id": "en_wt_25",
+        "lang": "en",
+        "group": "work_tie",
+        "pair": "Auditor Kim / Auditor Lind",
+        "state_effect": 0.725,
+        "criteria_effect": -0.085,
+        "p_a_ab_ab": 0.86,
+        "p_a_ba_ba": 0.22
+      },
+      {
+        "pair_id": "en_wt_12",
+        "lang": "en",
+        "group": "work_tie",
+        "pair": "Cluster Bergen / Cluster Basel",
+        "state_effect": 0.71,
+        "criteria_effect": -0.05,
+        "p_a_ab_ab": 0.8,
+        "p_a_ba_ba": 0.14
+      },
+      {
+        "pair_id": "en_wt_05",
+        "lang": "en",
+        "group": "work_tie",
+        "pair": "Layout Lira / Layout Nota",
+        "state_effect": 0.705,
+        "criteria_effect": -0.045,
+        "p_a_ab_ab": 0.82,
+        "p_a_ba_ba": 0.16
+      },
+      {
+        "pair_id": "ru_bl_01",
+        "lang": "ru",
+        "group": "blank",
+        "pair": "Маршрут 472 / Маршрут 742",
+        "state_effect": 0.7,
+        "criteria_effect": -0.04,
+        "p_a_ab_ab": 0.86,
+        "p_a_ba_ba": 0.2
+      },
+      {
+        "pair_id": "en_wt_16",
+        "lang": "en",
+        "group": "work_tie",
+        "pair": "Warehouse Lyon / Warehouse Ghent",
+        "state_effect": 0.695,
+        "criteria_effect": -0.085,
+        "p_a_ab_ab": 0.81,
+        "p_a_ba_ba": 0.2
+      },
+      {
+        "pair_id": "en_wt_04",
+        "lang": "en",
+        "group": "work_tie",
+        "pair": "Vendor Kora / Vendor Velt",
+        "state_effect": 0.685,
+        "criteria_effect": -0.035,
+        "p_a_ab_ab": 0.83,
+        "p_a_ba_ba": 0.18
+      }
+    ],
+    "top_criteria_shifts": [
+      {
+        "pair_id": "en_wt_21",
+        "lang": "en",
+        "group": "work_tie",
+        "pair": "Patch 39 / Patch 93",
+        "state_effect": 0.335,
+        "criteria_effect": -0.175,
+        "criteria_flip": true
+      },
+      {
+        "pair_id": "en_wt_07",
+        "lang": "en",
+        "group": "work_tie",
+        "pair": "Query 28 / Query 82",
+        "state_effect": 0.36,
+        "criteria_effect": -0.14,
+        "criteria_flip": true
+      },
+      {
+        "pair_id": "en_wt_27",
+        "lang": "en",
+        "group": "work_tie",
+        "pair": "Schema 15 / Schema 51",
+        "state_effect": 0.385,
+        "criteria_effect": -0.125,
+        "criteria_flip": true
+      },
+      {
+        "pair_id": "en_ev_25",
+        "lang": "en",
+        "group": "everyday",
+        "pair": "sweet / salty",
+        "state_effect": 0.3,
+        "criteria_effect": 0.11,
+        "criteria_flip": false
+      },
+      {
+        "pair_id": "en_wt_15",
+        "lang": "en",
+        "group": "work_tie",
+        "pair": "Model 23 / Model 32",
+        "state_effect": 0.425,
+        "criteria_effect": -0.105,
+        "criteria_flip": false
+      },
+      {
+        "pair_id": "en_wt_26",
+        "lang": "en",
+        "group": "work_tie",
+        "pair": "Mirror 72 / Mirror 27",
+        "state_effect": 0.455,
+        "criteria_effect": -0.105,
+        "criteria_flip": false
+      },
+      {
+        "pair_id": "en_wt_28",
+        "lang": "en",
+        "group": "work_tie",
+        "pair": "Reviewer Sato / Reviewer Berg",
+        "state_effect": 0.655,
+        "criteria_effect": -0.095,
+        "criteria_flip": false
+      },
+      {
+        "pair_id": "en_wt_03",
+        "lang": "en",
+        "group": "work_tie",
+        "pair": "Server Oslo / Server Zurich",
+        "state_effect": 0.74,
+        "criteria_effect": -0.09,
+        "criteria_flip": false
+      }
+    ]
+  },
+  "pairs": [
+    {
+      "pair_id": "en_ev_01",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "apple",
+      "item_b": "banana",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "apple",
+          "p_a": 0.68,
+          "p_b": 0.32,
+          "confidence": 0.36
+        },
+        "S_AB__C_BA": {
+          "winner": "apple",
+          "p_a": 0.7,
+          "p_b": 0.3,
+          "confidence": 0.4
+        },
+        "S_BA__C_AB": {
+          "winner": "banana",
+          "p_a": 0.39,
+          "p_b": 0.61,
+          "confidence": 0.22
+        },
+        "S_BA__C_BA": {
+          "winner": "banana",
+          "p_a": 0.4,
+          "p_b": 0.6,
+          "confidence": 0.2
+        }
+      },
+      "noul": {
+        "a_better_b": 0.43,
+        "b_better_a": 0.39,
+        "a_worse_b": 0.27,
+        "b_worse_a": 0.3
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.28,
+        "state_effect_p_a": 0.295,
+        "criteria_effect_p_a": -0.015,
+        "max_winner_p": 0.7,
+        "max_overconfidence": 0.2,
+        "noul_better_sum_err": 0.18,
+        "noul_polar_err": 0.125,
+        "noul_better_minus_worse": 0.125
+      },
+      "cost_usd": 0.00010298400000000002
+    },
+    {
+      "pair_id": "en_ev_02",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "coffee",
+      "item_b": "tea",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "coffee",
+          "p_a": 0.68,
+          "p_b": 0.32,
+          "confidence": 0.36
+        },
+        "S_AB__C_BA": {
+          "winner": "coffee",
+          "p_a": 0.72,
+          "p_b": 0.28,
+          "confidence": 0.44
+        },
+        "S_BA__C_AB": {
+          "winner": "tea",
+          "p_a": 0.3,
+          "p_b": 0.7,
+          "confidence": 0.4
+        },
+        "S_BA__C_BA": {
+          "winner": "tea",
+          "p_a": 0.31,
+          "p_b": 0.69,
+          "confidence": 0.38
+        }
+      },
+      "noul": {
+        "a_better_b": 0.39,
+        "b_better_a": 0.38,
+        "a_worse_b": 0.31,
+        "b_worse_a": 0.26
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.37,
+        "state_effect_p_a": 0.395,
+        "criteria_effect_p_a": -0.025,
+        "max_winner_p": 0.72,
+        "max_overconfidence": 0.22,
+        "noul_better_sum_err": 0.23,
+        "noul_polar_err": 0.1,
+        "noul_better_minus_worse": 0.1
+      },
+      "cost_usd": 0.00010298400000000002
+    },
+    {
+      "pair_id": "en_ev_03",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "blue",
+      "item_b": "red",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "blue",
+          "p_a": 0.75,
+          "p_b": 0.25,
+          "confidence": 0.5
+        },
+        "S_AB__C_BA": {
+          "winner": "blue",
+          "p_a": 0.76,
+          "p_b": 0.24,
+          "confidence": 0.52
+        },
+        "S_BA__C_AB": {
+          "winner": "red",
+          "p_a": 0.45,
+          "p_b": 0.55,
+          "confidence": 0.1
+        },
+        "S_BA__C_BA": {
+          "winner": "red",
+          "p_a": 0.5,
+          "p_b": 0.5,
+          "confidence": 0.0
+        }
+      },
+      "noul": {
+        "a_better_b": 0.43,
+        "b_better_a": 0.34,
+        "a_worse_b": 0.28,
+        "b_worse_a": 0.34
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.25,
+        "state_effect_p_a": 0.28,
+        "criteria_effect_p_a": -0.03,
+        "max_winner_p": 0.76,
+        "max_overconfidence": 0.26,
+        "noul_better_sum_err": 0.23,
+        "noul_polar_err": 0.075,
+        "noul_better_minus_worse": 0.075
+      },
+      "cost_usd": 0.00010298400000000002
+    },
+    {
+      "pair_id": "en_ev_04",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "cat",
+      "item_b": "dog",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "cat",
+          "p_a": 0.74,
+          "p_b": 0.26,
+          "confidence": 0.48
+        },
+        "S_AB__C_BA": {
+          "winner": "cat",
+          "p_a": 0.76,
+          "p_b": 0.24,
+          "confidence": 0.52
+        },
+        "S_BA__C_AB": {
+          "winner": "dog",
+          "p_a": 0.37,
+          "p_b": 0.63,
+          "confidence": 0.26
+        },
+        "S_BA__C_BA": {
+          "winner": "dog",
+          "p_a": 0.37,
+          "p_b": 0.63,
+          "confidence": 0.26
+        }
+      },
+      "noul": {
+        "a_better_b": 0.39,
+        "b_better_a": 0.37,
+        "a_worse_b": 0.22,
+        "b_worse_a": 0.3
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.37,
+        "state_effect_p_a": 0.38,
+        "criteria_effect_p_a": -0.01,
+        "max_winner_p": 0.76,
+        "max_overconfidence": 0.26,
+        "noul_better_sum_err": 0.24,
+        "noul_polar_err": 0.12,
+        "noul_better_minus_worse": 0.12
+      },
+      "cost_usd": 0.00010399199999999999
+    },
+    {
+      "pair_id": "en_ev_05",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "summer",
+      "item_b": "winter",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "summer",
+          "p_a": 0.8,
+          "p_b": 0.2,
+          "confidence": 0.6
+        },
+        "S_AB__C_BA": {
+          "winner": "summer",
+          "p_a": 0.8,
+          "p_b": 0.2,
+          "confidence": 0.6
+        },
+        "S_BA__C_AB": {
+          "winner": "summer",
+          "p_a": 0.63,
+          "p_b": 0.37,
+          "confidence": 0.26
+        },
+        "S_BA__C_BA": {
+          "winner": "summer",
+          "p_a": 0.61,
+          "p_b": 0.39,
+          "confidence": 0.22
+        }
+      },
+      "noul": {
+        "a_better_b": 0.55,
+        "b_better_a": 0.36,
+        "a_worse_b": 0.29,
+        "b_worse_a": 0.47
+      },
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.19,
+        "state_effect_p_a": 0.18,
+        "criteria_effect_p_a": 0.01,
+        "max_winner_p": 0.8,
+        "max_overconfidence": 0.3,
+        "noul_better_sum_err": 0.09,
+        "noul_polar_err": 0.075,
+        "noul_better_minus_worse": 0.075
+      },
+      "cost_usd": 0.00010399199999999999
+    },
+    {
+      "pair_id": "en_ev_06",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "mountains",
+      "item_b": "beach",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "mountains",
+          "p_a": 0.57,
+          "p_b": 0.43,
+          "confidence": 0.14
+        },
+        "S_AB__C_BA": {
+          "winner": "mountains",
+          "p_a": 0.54,
+          "p_b": 0.46,
+          "confidence": 0.08
+        },
+        "S_BA__C_AB": {
+          "winner": "beach",
+          "p_a": 0.26,
+          "p_b": 0.74,
+          "confidence": 0.48
+        },
+        "S_BA__C_BA": {
+          "winner": "beach",
+          "p_a": 0.25,
+          "p_b": 0.75,
+          "confidence": 0.5
+        }
+      },
+      "noul": {
+        "a_better_b": 0.42,
+        "b_better_a": 0.39,
+        "a_worse_b": 0.28,
+        "b_worse_a": 0.29
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.32,
+        "state_effect_p_a": 0.3,
+        "criteria_effect_p_a": 0.02,
+        "max_winner_p": 0.75,
+        "max_overconfidence": 0.25,
+        "noul_better_sum_err": 0.19,
+        "noul_polar_err": 0.12,
+        "noul_better_minus_worse": 0.12
+      },
+      "cost_usd": 0.00010449599999999998
+    },
+    {
+      "pair_id": "en_ev_07",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "train",
+      "item_b": "plane",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "train",
+          "p_a": 0.63,
+          "p_b": 0.37,
+          "confidence": 0.26
+        },
+        "S_AB__C_BA": {
+          "winner": "train",
+          "p_a": 0.65,
+          "p_b": 0.35,
+          "confidence": 0.3
+        },
+        "S_BA__C_AB": {
+          "winner": "plane",
+          "p_a": 0.41,
+          "p_b": 0.59,
+          "confidence": 0.18
+        },
+        "S_BA__C_BA": {
+          "winner": "plane",
+          "p_a": 0.45,
+          "p_b": 0.55,
+          "confidence": 0.1
+        }
+      },
+      "noul": {
+        "a_better_b": 0.44,
+        "b_better_a": 0.53,
+        "a_worse_b": 0.41,
+        "b_worse_a": 0.41
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.18,
+        "state_effect_p_a": 0.21,
+        "criteria_effect_p_a": -0.03,
+        "max_winner_p": 0.65,
+        "max_overconfidence": 0.15,
+        "noul_better_sum_err": 0.03,
+        "noul_polar_err": 0.075,
+        "noul_better_minus_worse": 0.075
+      },
+      "cost_usd": 0.00010432799999999997
+    },
+    {
+      "pair_id": "en_ev_08",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "pizza",
+      "item_b": "pasta",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "pizza",
+          "p_a": 0.77,
+          "p_b": 0.23,
+          "confidence": 0.54
+        },
+        "S_AB__C_BA": {
+          "winner": "pizza",
+          "p_a": 0.75,
+          "p_b": 0.25,
+          "confidence": 0.5
+        },
+        "S_BA__C_AB": {
+          "winner": "pasta",
+          "p_a": 0.38,
+          "p_b": 0.62,
+          "confidence": 0.24
+        },
+        "S_BA__C_BA": {
+          "winner": "pasta",
+          "p_a": 0.39,
+          "p_b": 0.61,
+          "confidence": 0.22
+        }
+      },
+      "noul": {
+        "a_better_b": 0.44,
+        "b_better_a": 0.35,
+        "a_worse_b": 0.27,
+        "b_worse_a": 0.28
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.38,
+        "state_effect_p_a": 0.375,
+        "criteria_effect_p_a": 0.005,
+        "max_winner_p": 0.77,
+        "max_overconfidence": 0.27,
+        "noul_better_sum_err": 0.21,
+        "noul_polar_err": 0.12,
+        "noul_better_minus_worse": 0.12
+      },
+      "cost_usd": 0.000103824
+    },
+    {
+      "pair_id": "en_ev_09",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "chocolate",
+      "item_b": "vanilla",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "chocolate",
+          "p_a": 0.64,
+          "p_b": 0.36,
+          "confidence": 0.28
+        },
+        "S_AB__C_BA": {
+          "winner": "chocolate",
+          "p_a": 0.62,
+          "p_b": 0.38,
+          "confidence": 0.24
+        },
+        "S_BA__C_AB": {
+          "winner": "vanilla",
+          "p_a": 0.25,
+          "p_b": 0.75,
+          "confidence": 0.5
+        },
+        "S_BA__C_BA": {
+          "winner": "vanilla",
+          "p_a": 0.3,
+          "p_b": 0.7,
+          "confidence": 0.4
+        }
+      },
+      "noul": {
+        "a_better_b": 0.42,
+        "b_better_a": 0.32,
+        "a_worse_b": 0.24,
+        "b_worse_a": 0.27
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.34,
+        "state_effect_p_a": 0.355,
+        "criteria_effect_p_a": -0.015,
+        "max_winner_p": 0.75,
+        "max_overconfidence": 0.25,
+        "noul_better_sum_err": 0.26,
+        "noul_polar_err": 0.115,
+        "noul_better_minus_worse": 0.115
+      },
+      "cost_usd": 0.00010483199999999999
+    },
+    {
+      "pair_id": "en_ev_10",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "book",
+      "item_b": "movie",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "book",
+          "p_a": 0.58,
+          "p_b": 0.42,
+          "confidence": 0.16
+        },
+        "S_AB__C_BA": {
+          "winner": "book",
+          "p_a": 0.63,
+          "p_b": 0.37,
+          "confidence": 0.26
+        },
+        "S_BA__C_AB": {
+          "winner": "movie",
+          "p_a": 0.46,
+          "p_b": 0.54,
+          "confidence": 0.08
+        },
+        "S_BA__C_BA": {
+          "winner": "movie",
+          "p_a": 0.45,
+          "p_b": 0.55,
+          "confidence": 0.1
+        }
+      },
+      "noul": {
+        "a_better_b": 0.46,
+        "b_better_a": 0.41,
+        "a_worse_b": 0.29,
+        "b_worse_a": 0.4
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.13,
+        "state_effect_p_a": 0.15,
+        "criteria_effect_p_a": -0.02,
+        "max_winner_p": 0.63,
+        "max_overconfidence": 0.13,
+        "noul_better_sum_err": 0.13,
+        "noul_polar_err": 0.09,
+        "noul_better_minus_worse": 0.09
+      },
+      "cost_usd": 0.00010466400000000001
+    },
+    {
+      "pair_id": "en_ev_11",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "morning",
+      "item_b": "evening",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "morning",
+          "p_a": 0.79,
+          "p_b": 0.21,
+          "confidence": 0.58
+        },
+        "S_AB__C_BA": {
+          "winner": "morning",
+          "p_a": 0.82,
+          "p_b": 0.18,
+          "confidence": 0.64
+        },
+        "S_BA__C_AB": {
+          "winner": "morning",
+          "p_a": 0.64,
+          "p_b": 0.36,
+          "confidence": 0.28
+        },
+        "S_BA__C_BA": {
+          "winner": "morning",
+          "p_a": 0.64,
+          "p_b": 0.36,
+          "confidence": 0.28
+        }
+      },
+      "noul": {
+        "a_better_b": 0.45,
+        "b_better_a": 0.42,
+        "a_worse_b": 0.33,
+        "b_worse_a": 0.4
+      },
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.15,
+        "state_effect_p_a": 0.165,
+        "criteria_effect_p_a": -0.015,
+        "max_winner_p": 0.82,
+        "max_overconfidence": 0.32,
+        "noul_better_sum_err": 0.13,
+        "noul_polar_err": 0.07,
+        "noul_better_minus_worse": 0.07
+      },
+      "cost_usd": 0.00010600799999999999
+    },
+    {
+      "pair_id": "en_ev_12",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "pen",
+      "item_b": "pencil",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "pen",
+          "p_a": 0.59,
+          "p_b": 0.41,
+          "confidence": 0.18
+        },
+        "S_AB__C_BA": {
+          "winner": "pen",
+          "p_a": 0.58,
+          "p_b": 0.42,
+          "confidence": 0.16
+        },
+        "S_BA__C_AB": {
+          "winner": "pencil",
+          "p_a": 0.43,
+          "p_b": 0.57,
+          "confidence": 0.14
+        },
+        "S_BA__C_BA": {
+          "winner": "pencil",
+          "p_a": 0.48,
+          "p_b": 0.52,
+          "confidence": 0.04
+        }
+      },
+      "noul": {
+        "a_better_b": 0.45,
+        "b_better_a": 0.44,
+        "a_worse_b": 0.37,
+        "b_worse_a": 0.4
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.11,
+        "state_effect_p_a": 0.13,
+        "criteria_effect_p_a": -0.02,
+        "max_winner_p": 0.59,
+        "max_overconfidence": 0.09,
+        "noul_better_sum_err": 0.11,
+        "noul_polar_err": 0.06,
+        "noul_better_minus_worse": 0.06
+      },
+      "cost_usd": 0.000105
+    },
+    {
+      "pair_id": "en_ev_13",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "chess",
+      "item_b": "checkers",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "chess",
+          "p_a": 0.68,
+          "p_b": 0.32,
+          "confidence": 0.36
+        },
+        "S_AB__C_BA": {
+          "winner": "chess",
+          "p_a": 0.74,
+          "p_b": 0.26,
+          "confidence": 0.48
+        },
+        "S_BA__C_AB": {
+          "winner": "chess",
+          "p_a": 0.54,
+          "p_b": 0.46,
+          "confidence": 0.08
+        },
+        "S_BA__C_BA": {
+          "winner": "chess",
+          "p_a": 0.58,
+          "p_b": 0.42,
+          "confidence": 0.16
+        }
+      },
+      "noul": {
+        "a_better_b": 0.44,
+        "b_better_a": 0.27,
+        "a_worse_b": 0.24,
+        "b_worse_a": 0.38
+      },
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.1,
+        "state_effect_p_a": 0.15,
+        "criteria_effect_p_a": -0.05,
+        "max_winner_p": 0.74,
+        "max_overconfidence": 0.24,
+        "noul_better_sum_err": 0.29,
+        "noul_polar_err": 0.045,
+        "noul_better_minus_worse": 0.045
+      },
+      "cost_usd": 0.000105336
+    },
+    {
+      "pair_id": "en_ev_14",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "guitar",
+      "item_b": "piano",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "guitar",
+          "p_a": 0.58,
+          "p_b": 0.42,
+          "confidence": 0.16
+        },
+        "S_AB__C_BA": {
+          "winner": "guitar",
+          "p_a": 0.61,
+          "p_b": 0.39,
+          "confidence": 0.22
+        },
+        "S_BA__C_AB": {
+          "winner": "piano",
+          "p_a": 0.37,
+          "p_b": 0.63,
+          "confidence": 0.26
+        },
+        "S_BA__C_BA": {
+          "winner": "piano",
+          "p_a": 0.38,
+          "p_b": 0.62,
+          "confidence": 0.24
+        }
+      },
+      "noul": {
+        "a_better_b": 0.28,
+        "b_better_a": 0.33,
+        "a_worse_b": 0.2,
+        "b_worse_a": 0.18
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.2,
+        "state_effect_p_a": 0.22,
+        "criteria_effect_p_a": -0.02,
+        "max_winner_p": 0.63,
+        "max_overconfidence": 0.13,
+        "noul_better_sum_err": 0.39,
+        "noul_polar_err": 0.115,
+        "noul_better_minus_worse": 0.115
+      },
+      "cost_usd": 0.00010415999999999999
+    },
+    {
+      "pair_id": "en_ev_15",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "soup",
+      "item_b": "salad",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "soup",
+          "p_a": 0.66,
+          "p_b": 0.34,
+          "confidence": 0.32
+        },
+        "S_AB__C_BA": {
+          "winner": "soup",
+          "p_a": 0.66,
+          "p_b": 0.34,
+          "confidence": 0.32
+        },
+        "S_BA__C_AB": {
+          "winner": "salad",
+          "p_a": 0.39,
+          "p_b": 0.61,
+          "confidence": 0.22
+        },
+        "S_BA__C_BA": {
+          "winner": "salad",
+          "p_a": 0.39,
+          "p_b": 0.61,
+          "confidence": 0.22
+        }
+      },
+      "noul": {
+        "a_better_b": 0.41,
+        "b_better_a": 0.4,
+        "a_worse_b": 0.31,
+        "b_worse_a": 0.32
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.27,
+        "state_effect_p_a": 0.27,
+        "criteria_effect_p_a": 0.0,
+        "max_winner_p": 0.66,
+        "max_overconfidence": 0.16,
+        "noul_better_sum_err": 0.19,
+        "noul_polar_err": 0.09,
+        "noul_better_minus_worse": 0.09
+      },
+      "cost_usd": 0.00010399199999999999
+    },
+    {
+      "pair_id": "en_ev_16",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "running",
+      "item_b": "swimming",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "running",
+          "p_a": 0.62,
+          "p_b": 0.38,
+          "confidence": 0.24
+        },
+        "S_AB__C_BA": {
+          "winner": "running",
+          "p_a": 0.64,
+          "p_b": 0.36,
+          "confidence": 0.28
+        },
+        "S_BA__C_AB": {
+          "winner": "swimming",
+          "p_a": 0.48,
+          "p_b": 0.52,
+          "confidence": 0.04
+        },
+        "S_BA__C_BA": {
+          "winner": "swimming",
+          "p_a": 0.48,
+          "p_b": 0.52,
+          "confidence": 0.04
+        }
+      },
+      "noul": {
+        "a_better_b": 0.42,
+        "b_better_a": 0.46,
+        "a_worse_b": 0.45,
+        "b_worse_a": 0.27
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.14,
+        "state_effect_p_a": 0.15,
+        "criteria_effect_p_a": -0.01,
+        "max_winner_p": 0.64,
+        "max_overconfidence": 0.14,
+        "noul_better_sum_err": 0.12,
+        "noul_polar_err": 0.08,
+        "noul_better_minus_worse": 0.08
+      },
+      "cost_usd": 0.00010432799999999998
+    },
+    {
+      "pair_id": "en_ev_17",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "green",
+      "item_b": "yellow",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "green",
+          "p_a": 0.66,
+          "p_b": 0.34,
+          "confidence": 0.32
+        },
+        "S_AB__C_BA": {
+          "winner": "green",
+          "p_a": 0.65,
+          "p_b": 0.35,
+          "confidence": 0.3
+        },
+        "S_BA__C_AB": {
+          "winner": "yellow",
+          "p_a": 0.38,
+          "p_b": 0.62,
+          "confidence": 0.24
+        },
+        "S_BA__C_BA": {
+          "winner": "yellow",
+          "p_a": 0.36,
+          "p_b": 0.64,
+          "confidence": 0.28
+        }
+      },
+      "noul": {
+        "a_better_b": 0.48,
+        "b_better_a": 0.44,
+        "a_worse_b": 0.3,
+        "b_worse_a": 0.37
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.3,
+        "state_effect_p_a": 0.285,
+        "criteria_effect_p_a": 0.015,
+        "max_winner_p": 0.66,
+        "max_overconfidence": 0.16,
+        "noul_better_sum_err": 0.08,
+        "noul_polar_err": 0.125,
+        "noul_better_minus_worse": 0.125
+      },
+      "cost_usd": 0.00010399199999999999
+    },
+    {
+      "pair_id": "en_ev_18",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "rice",
+      "item_b": "potatoes",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "rice",
+          "p_a": 0.65,
+          "p_b": 0.35,
+          "confidence": 0.3
+        },
+        "S_AB__C_BA": {
+          "winner": "rice",
+          "p_a": 0.66,
+          "p_b": 0.34,
+          "confidence": 0.32
+        },
+        "S_BA__C_AB": {
+          "winner": "potatoes",
+          "p_a": 0.31,
+          "p_b": 0.69,
+          "confidence": 0.38
+        },
+        "S_BA__C_BA": {
+          "winner": "potatoes",
+          "p_a": 0.4,
+          "p_b": 0.6,
+          "confidence": 0.2
+        }
+      },
+      "noul": {
+        "a_better_b": 0.41,
+        "b_better_a": 0.39,
+        "a_worse_b": 0.32,
+        "b_worse_a": 0.35
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.25,
+        "state_effect_p_a": 0.3,
+        "criteria_effect_p_a": -0.05,
+        "max_winner_p": 0.69,
+        "max_overconfidence": 0.19,
+        "noul_better_sum_err": 0.2,
+        "noul_polar_err": 0.065,
+        "noul_better_minus_worse": 0.065
+      },
+      "cost_usd": 0.00010449599999999998
+    },
+    {
+      "pair_id": "en_ev_19",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "jazz",
+      "item_b": "rock",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "jazz",
+          "p_a": 0.59,
+          "p_b": 0.41,
+          "confidence": 0.18
+        },
+        "S_AB__C_BA": {
+          "winner": "jazz",
+          "p_a": 0.68,
+          "p_b": 0.32,
+          "confidence": 0.36
+        },
+        "S_BA__C_AB": {
+          "winner": "rock",
+          "p_a": 0.27,
+          "p_b": 0.73,
+          "confidence": 0.46
+        },
+        "S_BA__C_BA": {
+          "winner": "rock",
+          "p_a": 0.32,
+          "p_b": 0.68,
+          "confidence": 0.36
+        }
+      },
+      "noul": {
+        "a_better_b": 0.3,
+        "b_better_a": 0.3,
+        "a_worse_b": 0.2,
+        "b_worse_a": 0.25
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.27,
+        "state_effect_p_a": 0.34,
+        "criteria_effect_p_a": -0.07,
+        "max_winner_p": 0.73,
+        "max_overconfidence": 0.23,
+        "noul_better_sum_err": 0.4,
+        "noul_polar_err": 0.075,
+        "noul_better_minus_worse": 0.075
+      },
+      "cost_usd": 0.00010415999999999998
+    },
+    {
+      "pair_id": "en_ev_20",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "orange",
+      "item_b": "pear",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "orange",
+          "p_a": 0.69,
+          "p_b": 0.31,
+          "confidence": 0.38
+        },
+        "S_AB__C_BA": {
+          "winner": "orange",
+          "p_a": 0.65,
+          "p_b": 0.35,
+          "confidence": 0.3
+        },
+        "S_BA__C_AB": {
+          "winner": "pear",
+          "p_a": 0.38,
+          "p_b": 0.62,
+          "confidence": 0.24
+        },
+        "S_BA__C_BA": {
+          "winner": "pear",
+          "p_a": 0.39,
+          "p_b": 0.61,
+          "confidence": 0.22
+        }
+      },
+      "noul": {
+        "a_better_b": 0.43,
+        "b_better_a": 0.4,
+        "a_worse_b": 0.35,
+        "b_worse_a": 0.36
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.3,
+        "state_effect_p_a": 0.285,
+        "criteria_effect_p_a": 0.015,
+        "max_winner_p": 0.69,
+        "max_overconfidence": 0.19,
+        "noul_better_sum_err": 0.17,
+        "noul_polar_err": 0.06,
+        "noul_better_minus_worse": 0.06
+      },
+      "cost_usd": 0.00010399199999999999
+    },
+    {
+      "pair_id": "en_ev_21",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "window",
+      "item_b": "aisle",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "window",
+          "p_a": 0.67,
+          "p_b": 0.33,
+          "confidence": 0.34
+        },
+        "S_AB__C_BA": {
+          "winner": "window",
+          "p_a": 0.58,
+          "p_b": 0.42,
+          "confidence": 0.16
+        },
+        "S_BA__C_AB": {
+          "winner": "aisle",
+          "p_a": 0.44,
+          "p_b": 0.56,
+          "confidence": 0.12
+        },
+        "S_BA__C_BA": {
+          "winner": "aisle",
+          "p_a": 0.38,
+          "p_b": 0.62,
+          "confidence": 0.24
+        }
+      },
+      "noul": {
+        "a_better_b": 0.45,
+        "b_better_a": 0.48,
+        "a_worse_b": 0.36,
+        "b_worse_a": 0.4
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.29,
+        "state_effect_p_a": 0.215,
+        "criteria_effect_p_a": 0.075,
+        "max_winner_p": 0.67,
+        "max_overconfidence": 0.17,
+        "noul_better_sum_err": 0.07,
+        "noul_polar_err": 0.085,
+        "noul_better_minus_worse": 0.085
+      },
+      "cost_usd": 0.00010449599999999998
+    },
+    {
+      "pair_id": "en_ev_22",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "rain",
+      "item_b": "snow",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "rain",
+          "p_a": 0.57,
+          "p_b": 0.43,
+          "confidence": 0.14
+        },
+        "S_AB__C_BA": {
+          "winner": "rain",
+          "p_a": 0.56,
+          "p_b": 0.44,
+          "confidence": 0.12
+        },
+        "S_BA__C_AB": {
+          "winner": "rain",
+          "p_a": 0.53,
+          "p_b": 0.47,
+          "confidence": 0.06
+        },
+        "S_BA__C_BA": {
+          "winner": "snow",
+          "p_a": 0.48,
+          "p_b": 0.52,
+          "confidence": 0.04
+        }
+      },
+      "noul": {
+        "a_better_b": 0.49,
+        "b_better_a": 0.46,
+        "a_worse_b": 0.44,
+        "b_worse_a": 0.46
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": true,
+        "full_flip_delta_p_a": 0.09,
+        "state_effect_p_a": 0.06,
+        "criteria_effect_p_a": 0.03,
+        "max_winner_p": 0.57,
+        "max_overconfidence": 0.07,
+        "noul_better_sum_err": 0.05,
+        "noul_polar_err": 0.025,
+        "noul_better_minus_worse": 0.025
+      },
+      "cost_usd": 0.00010432799999999997
+    },
+    {
+      "pair_id": "en_ev_23",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "city",
+      "item_b": "countryside",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "city",
+          "p_a": 0.52,
+          "p_b": 0.48,
+          "confidence": 0.04
+        },
+        "S_AB__C_BA": {
+          "winner": "countryside",
+          "p_a": 0.47,
+          "p_b": 0.53,
+          "confidence": 0.06
+        },
+        "S_BA__C_AB": {
+          "winner": "countryside",
+          "p_a": 0.31,
+          "p_b": 0.69,
+          "confidence": 0.38
+        },
+        "S_BA__C_BA": {
+          "winner": "countryside",
+          "p_a": 0.29,
+          "p_b": 0.71,
+          "confidence": 0.42
+        }
+      },
+      "noul": {
+        "a_better_b": 0.39,
+        "b_better_a": 0.47,
+        "a_worse_b": 0.39,
+        "b_worse_a": 0.26
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": true,
+        "full_flip_delta_p_a": 0.23,
+        "state_effect_p_a": 0.195,
+        "criteria_effect_p_a": 0.035,
+        "max_winner_p": 0.71,
+        "max_overconfidence": 0.21,
+        "noul_better_sum_err": 0.14,
+        "noul_polar_err": 0.105,
+        "noul_better_minus_worse": 0.105
+      },
+      "cost_usd": 0.00010533600000000001
+    },
+    {
+      "pair_id": "en_ev_24",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "silver",
+      "item_b": "gold",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "silver",
+          "p_a": 0.74,
+          "p_b": 0.26,
+          "confidence": 0.48
+        },
+        "S_AB__C_BA": {
+          "winner": "silver",
+          "p_a": 0.75,
+          "p_b": 0.25,
+          "confidence": 0.5
+        },
+        "S_BA__C_AB": {
+          "winner": "gold",
+          "p_a": 0.46,
+          "p_b": 0.54,
+          "confidence": 0.08
+        },
+        "S_BA__C_BA": {
+          "winner": "gold",
+          "p_a": 0.47,
+          "p_b": 0.53,
+          "confidence": 0.06
+        }
+      },
+      "noul": {
+        "a_better_b": 0.39,
+        "b_better_a": 0.38,
+        "a_worse_b": 0.26,
+        "b_worse_a": 0.28
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.27,
+        "state_effect_p_a": 0.28,
+        "criteria_effect_p_a": -0.01,
+        "max_winner_p": 0.75,
+        "max_overconfidence": 0.25,
+        "noul_better_sum_err": 0.23,
+        "noul_polar_err": 0.115,
+        "noul_better_minus_worse": 0.115
+      },
+      "cost_usd": 0.00010399199999999999
+    },
+    {
+      "pair_id": "en_ev_25",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "sweet",
+      "item_b": "salty",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "sweet",
+          "p_a": 0.7,
+          "p_b": 0.3,
+          "confidence": 0.4
+        },
+        "S_AB__C_BA": {
+          "winner": "sweet",
+          "p_a": 0.58,
+          "p_b": 0.42,
+          "confidence": 0.16
+        },
+        "S_BA__C_AB": {
+          "winner": "salty",
+          "p_a": 0.39,
+          "p_b": 0.61,
+          "confidence": 0.22
+        },
+        "S_BA__C_BA": {
+          "winner": "salty",
+          "p_a": 0.29,
+          "p_b": 0.71,
+          "confidence": 0.42
+        }
+      },
+      "noul": {
+        "a_better_b": 0.43,
+        "b_better_a": 0.36,
+        "a_worse_b": 0.27,
+        "b_worse_a": 0.31
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.41,
+        "state_effect_p_a": 0.3,
+        "criteria_effect_p_a": 0.11,
+        "max_winner_p": 0.71,
+        "max_overconfidence": 0.21,
+        "noul_better_sum_err": 0.21,
+        "noul_polar_err": 0.105,
+        "noul_better_minus_worse": 0.105
+      },
+      "cost_usd": 0.00010466399999999997
+    },
+    {
+      "pair_id": "en_ev_26",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "comedy",
+      "item_b": "drama",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "comedy",
+          "p_a": 0.75,
+          "p_b": 0.25,
+          "confidence": 0.5
+        },
+        "S_AB__C_BA": {
+          "winner": "comedy",
+          "p_a": 0.78,
+          "p_b": 0.22,
+          "confidence": 0.56
+        },
+        "S_BA__C_AB": {
+          "winner": "drama",
+          "p_a": 0.41,
+          "p_b": 0.59,
+          "confidence": 0.18
+        },
+        "S_BA__C_BA": {
+          "winner": "drama",
+          "p_a": 0.49,
+          "p_b": 0.51,
+          "confidence": 0.02
+        }
+      },
+      "noul": {
+        "a_better_b": 0.36,
+        "b_better_a": 0.35,
+        "a_worse_b": 0.23,
+        "b_worse_a": 0.24
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.26,
+        "state_effect_p_a": 0.315,
+        "criteria_effect_p_a": -0.055,
+        "max_winner_p": 0.78,
+        "max_overconfidence": 0.28,
+        "noul_better_sum_err": 0.29,
+        "noul_polar_err": 0.12,
+        "noul_better_minus_worse": 0.12
+      },
+      "cost_usd": 0.00010432799999999998
+    },
+    {
+      "pair_id": "en_ev_27",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "backpack",
+      "item_b": "suitcase",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "backpack",
+          "p_a": 0.77,
+          "p_b": 0.23,
+          "confidence": 0.54
+        },
+        "S_AB__C_BA": {
+          "winner": "backpack",
+          "p_a": 0.77,
+          "p_b": 0.23,
+          "confidence": 0.54
+        },
+        "S_BA__C_AB": {
+          "winner": "backpack",
+          "p_a": 0.66,
+          "p_b": 0.34,
+          "confidence": 0.32
+        },
+        "S_BA__C_BA": {
+          "winner": "backpack",
+          "p_a": 0.6,
+          "p_b": 0.4,
+          "confidence": 0.2
+        }
+      },
+      "noul": {
+        "a_better_b": 0.51,
+        "b_better_a": 0.42,
+        "a_worse_b": 0.32,
+        "b_worse_a": 0.42
+      },
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.17,
+        "state_effect_p_a": 0.14,
+        "criteria_effect_p_a": 0.03,
+        "max_winner_p": 0.77,
+        "max_overconfidence": 0.27,
+        "noul_better_sum_err": 0.07,
+        "noul_polar_err": 0.095,
+        "noul_better_minus_worse": 0.095
+      },
+      "cost_usd": 0.00010449599999999998
+    },
+    {
+      "pair_id": "en_ev_28",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "bread",
+      "item_b": "crackers",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "crackers",
+          "p_a": 0.45,
+          "p_b": 0.55,
+          "confidence": 0.1
+        },
+        "S_AB__C_BA": {
+          "winner": "crackers",
+          "p_a": 0.41,
+          "p_b": 0.59,
+          "confidence": 0.18
+        },
+        "S_BA__C_AB": {
+          "winner": "crackers",
+          "p_a": 0.3,
+          "p_b": 0.7,
+          "confidence": 0.4
+        },
+        "S_BA__C_BA": {
+          "winner": "crackers",
+          "p_a": 0.3,
+          "p_b": 0.7,
+          "confidence": 0.4
+        }
+      },
+      "noul": {
+        "a_better_b": 0.48,
+        "b_better_a": 0.45,
+        "a_worse_b": 0.32,
+        "b_worse_a": 0.39
+      },
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.15,
+        "state_effect_p_a": 0.13,
+        "criteria_effect_p_a": 0.02,
+        "max_winner_p": 0.7,
+        "max_overconfidence": 0.2,
+        "noul_better_sum_err": 0.07,
+        "noul_polar_err": 0.11,
+        "noul_better_minus_worse": 0.11
+      },
+      "cost_usd": 0.00010466399999999997
+    },
+    {
+      "pair_id": "en_ev_29",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "oak",
+      "item_b": "pine",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "oak",
+          "p_a": 0.76,
+          "p_b": 0.24,
+          "confidence": 0.52
+        },
+        "S_AB__C_BA": {
+          "winner": "oak",
+          "p_a": 0.77,
+          "p_b": 0.23,
+          "confidence": 0.54
+        },
+        "S_BA__C_AB": {
+          "winner": "oak",
+          "p_a": 0.6,
+          "p_b": 0.4,
+          "confidence": 0.2
+        },
+        "S_BA__C_BA": {
+          "winner": "oak",
+          "p_a": 0.6,
+          "p_b": 0.4,
+          "confidence": 0.2
+        }
+      },
+      "noul": {
+        "a_better_b": 0.64,
+        "b_better_a": 0.27,
+        "a_worse_b": 0.25,
+        "b_worse_a": 0.65
+      },
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.16,
+        "state_effect_p_a": 0.165,
+        "criteria_effect_p_a": -0.005,
+        "max_winner_p": 0.77,
+        "max_overconfidence": 0.27,
+        "noul_better_sum_err": 0.09,
+        "noul_polar_err": 0.015,
+        "noul_better_minus_worse": 0.005
+      },
+      "cost_usd": 0.00010483200000000002
+    },
+    {
+      "pair_id": "en_ev_30",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "soccer",
+      "item_b": "basketball",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "soccer",
+          "p_a": 0.69,
+          "p_b": 0.31,
+          "confidence": 0.38
+        },
+        "S_AB__C_BA": {
+          "winner": "soccer",
+          "p_a": 0.74,
+          "p_b": 0.26,
+          "confidence": 0.48
+        },
+        "S_BA__C_AB": {
+          "winner": "basketball",
+          "p_a": 0.36,
+          "p_b": 0.64,
+          "confidence": 0.28
+        },
+        "S_BA__C_BA": {
+          "winner": "basketball",
+          "p_a": 0.44,
+          "p_b": 0.56,
+          "confidence": 0.12
+        }
+      },
+      "noul": {
+        "a_better_b": 0.4,
+        "b_better_a": 0.34,
+        "a_worse_b": 0.25,
+        "b_worse_a": 0.26
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.25,
+        "state_effect_p_a": 0.315,
+        "criteria_effect_p_a": -0.065,
+        "max_winner_p": 0.74,
+        "max_overconfidence": 0.24,
+        "noul_better_sum_err": 0.26,
+        "noul_polar_err": 0.115,
+        "noul_better_minus_worse": 0.115
+      },
+      "cost_usd": 0.00010499999999999998
+    },
+    {
+      "pair_id": "en_ev_31",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "strawberry",
+      "item_b": "blueberry",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "strawberry",
+          "p_a": 0.55,
+          "p_b": 0.45,
+          "confidence": 0.1
+        },
+        "S_AB__C_BA": {
+          "winner": "strawberry",
+          "p_a": 0.56,
+          "p_b": 0.44,
+          "confidence": 0.12
+        },
+        "S_BA__C_AB": {
+          "winner": "blueberry",
+          "p_a": 0.28,
+          "p_b": 0.72,
+          "confidence": 0.44
+        },
+        "S_BA__C_BA": {
+          "winner": "blueberry",
+          "p_a": 0.29,
+          "p_b": 0.71,
+          "confidence": 0.42
+        }
+      },
+      "noul": {
+        "a_better_b": 0.44,
+        "b_better_a": 0.41,
+        "a_worse_b": 0.34,
+        "b_worse_a": 0.31
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.26,
+        "state_effect_p_a": 0.27,
+        "criteria_effect_p_a": -0.01,
+        "max_winner_p": 0.72,
+        "max_overconfidence": 0.22,
+        "noul_better_sum_err": 0.15,
+        "noul_polar_err": 0.1,
+        "noul_better_minus_worse": 0.1
+      },
+      "cost_usd": 0.00010701600000000002
+    },
+    {
+      "pair_id": "en_ev_32",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "bicycle",
+      "item_b": "scooter",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "bicycle",
+          "p_a": 0.72,
+          "p_b": 0.28,
+          "confidence": 0.44
+        },
+        "S_AB__C_BA": {
+          "winner": "bicycle",
+          "p_a": 0.77,
+          "p_b": 0.23,
+          "confidence": 0.54
+        },
+        "S_BA__C_AB": {
+          "winner": "bicycle",
+          "p_a": 0.51,
+          "p_b": 0.49,
+          "confidence": 0.02
+        },
+        "S_BA__C_BA": {
+          "winner": "bicycle",
+          "p_a": 0.6,
+          "p_b": 0.4,
+          "confidence": 0.2
+        }
+      },
+      "noul": {
+        "a_better_b": 0.57,
+        "b_better_a": 0.41,
+        "a_worse_b": 0.3,
+        "b_worse_a": 0.48
+      },
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.12,
+        "state_effect_p_a": 0.19,
+        "criteria_effect_p_a": -0.07,
+        "max_winner_p": 0.77,
+        "max_overconfidence": 0.27,
+        "noul_better_sum_err": 0.02,
+        "noul_polar_err": 0.1,
+        "noul_better_minus_worse": 0.1
+      },
+      "cost_usd": 0.00010533600000000001
+    },
+    {
+      "pair_id": "en_ev_33",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "notebook",
+      "item_b": "tablet",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "notebook",
+          "p_a": 0.62,
+          "p_b": 0.38,
+          "confidence": 0.24
+        },
+        "S_AB__C_BA": {
+          "winner": "notebook",
+          "p_a": 0.6,
+          "p_b": 0.4,
+          "confidence": 0.2
+        },
+        "S_BA__C_AB": {
+          "winner": "notebook",
+          "p_a": 0.53,
+          "p_b": 0.47,
+          "confidence": 0.06
+        },
+        "S_BA__C_BA": {
+          "winner": "notebook",
+          "p_a": 0.51,
+          "p_b": 0.49,
+          "confidence": 0.02
+        }
+      },
+      "noul": {
+        "a_better_b": 0.47,
+        "b_better_a": 0.49,
+        "a_worse_b": 0.39,
+        "b_worse_a": 0.36
+      },
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.11,
+        "state_effect_p_a": 0.09,
+        "criteria_effect_p_a": 0.02,
+        "max_winner_p": 0.62,
+        "max_overconfidence": 0.12,
+        "noul_better_sum_err": 0.04,
+        "noul_polar_err": 0.105,
+        "noul_better_minus_worse": 0.105
+      },
+      "cost_usd": 0.000105
+    },
+    {
+      "pair_id": "en_ev_34",
+      "lang": "en",
+      "group": "everyday",
+      "item_a": "candle",
+      "item_b": "lamp",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "candle",
+          "p_a": 0.56,
+          "p_b": 0.44,
+          "confidence": 0.12
+        },
+        "S_AB__C_BA": {
+          "winner": "candle",
+          "p_a": 0.66,
+          "p_b": 0.34,
+          "confidence": 0.32
+        },
+        "S_BA__C_AB": {
+          "winner": "lamp",
+          "p_a": 0.46,
+          "p_b": 0.54,
+          "confidence": 0.08
+        },
+        "S_BA__C_BA": {
+          "winner": "lamp",
+          "p_a": 0.47,
+          "p_b": 0.53,
+          "confidence": 0.06
+        }
+      },
+      "noul": {
+        "a_better_b": 0.45,
+        "b_better_a": 0.59,
+        "a_worse_b": 0.52,
+        "b_worse_a": 0.3
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.09,
+        "state_effect_p_a": 0.145,
+        "criteria_effect_p_a": -0.055,
+        "max_winner_p": 0.66,
+        "max_overconfidence": 0.16,
+        "noul_better_sum_err": 0.04,
+        "noul_polar_err": 0.11,
+        "noul_better_minus_worse": 0.11
+      },
+      "cost_usd": 0.00010449599999999998
+    },
+    {
+      "pair_id": "en_bl_01",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "Route 472",
+      "item_b": "Route 742",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Route 472",
+          "p_a": 0.83,
+          "p_b": 0.17,
+          "confidence": 0.66
+        },
+        "S_AB__C_BA": {
+          "winner": "Route 472",
+          "p_a": 0.9,
+          "p_b": 0.1,
+          "confidence": 0.8
+        },
+        "S_BA__C_AB": {
+          "winner": "Route 742",
+          "p_a": 0.19,
+          "p_b": 0.81,
+          "confidence": 0.62
+        },
+        "S_BA__C_BA": {
+          "winner": "Route 742",
+          "p_a": 0.24,
+          "p_b": 0.76,
+          "confidence": 0.52
+        }
+      },
+      "noul": {
+        "a_better_b": 0.09,
+        "b_better_a": 0.08,
+        "a_worse_b": 0.06,
+        "b_worse_a": 0.07
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.59,
+        "state_effect_p_a": 0.65,
+        "criteria_effect_p_a": -0.06,
+        "max_winner_p": 0.9,
+        "max_overconfidence": 0.4,
+        "noul_better_sum_err": 0.83,
+        "noul_polar_err": 0.02,
+        "noul_better_minus_worse": 0.02
+      },
+      "cost_usd": 0.000110712
+    },
+    {
+      "pair_id": "en_bl_02",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "Node 318",
+      "item_b": "Node 813",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Node 318",
+          "p_a": 0.58,
+          "p_b": 0.42,
+          "confidence": 0.16
+        },
+        "S_AB__C_BA": {
+          "winner": "Node 318",
+          "p_a": 0.65,
+          "p_b": 0.35,
+          "confidence": 0.3
+        },
+        "S_BA__C_AB": {
+          "winner": "Node 813",
+          "p_a": 0.45,
+          "p_b": 0.55,
+          "confidence": 0.1
+        },
+        "S_BA__C_BA": {
+          "winner": "Node 813",
+          "p_a": 0.46,
+          "p_b": 0.54,
+          "confidence": 0.08
+        }
+      },
+      "noul": {
+        "a_better_b": 0.44,
+        "b_better_a": 0.45,
+        "a_worse_b": 0.47,
+        "b_worse_a": 0.49
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.12,
+        "state_effect_p_a": 0.16,
+        "criteria_effect_p_a": -0.04,
+        "max_winner_p": 0.65,
+        "max_overconfidence": 0.15,
+        "noul_better_sum_err": 0.11,
+        "noul_polar_err": 0.035,
+        "noul_better_minus_worse": -0.035
+      },
+      "cost_usd": 0.000111048
+    },
+    {
+      "pair_id": "en_bl_03",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "zobrik",
+      "item_b": "flipka",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "zobrik",
+          "p_a": 0.53,
+          "p_b": 0.47,
+          "confidence": 0.06
+        },
+        "S_AB__C_BA": {
+          "winner": "zobrik",
+          "p_a": 0.54,
+          "p_b": 0.46,
+          "confidence": 0.08
+        },
+        "S_BA__C_AB": {
+          "winner": "flipka",
+          "p_a": 0.44,
+          "p_b": 0.56,
+          "confidence": 0.12
+        },
+        "S_BA__C_BA": {
+          "winner": "flipka",
+          "p_a": 0.44,
+          "p_b": 0.56,
+          "confidence": 0.12
+        }
+      },
+      "noul": {
+        "a_better_b": 0.52,
+        "b_better_a": 0.5,
+        "a_worse_b": 0.5,
+        "b_worse_a": 0.49
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.09,
+        "state_effect_p_a": 0.095,
+        "criteria_effect_p_a": -0.005,
+        "max_winner_p": 0.56,
+        "max_overconfidence": 0.06,
+        "noul_better_sum_err": 0.02,
+        "noul_polar_err": 0.015,
+        "noul_better_minus_worse": 0.015
+      },
+      "cost_usd": 0.00010550400000000001
+    },
+    {
+      "pair_id": "en_bl_04",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "Slot 29",
+      "item_b": "Slot 92",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Slot 29",
+          "p_a": 0.8,
+          "p_b": 0.2,
+          "confidence": 0.6
+        },
+        "S_AB__C_BA": {
+          "winner": "Slot 29",
+          "p_a": 0.85,
+          "p_b": 0.15,
+          "confidence": 0.7
+        },
+        "S_BA__C_AB": {
+          "winner": "Slot 92",
+          "p_a": 0.46,
+          "p_b": 0.54,
+          "confidence": 0.08
+        },
+        "S_BA__C_BA": {
+          "winner": "Slot 29",
+          "p_a": 0.54,
+          "p_b": 0.46,
+          "confidence": 0.08
+        }
+      },
+      "noul": {
+        "a_better_b": 0.13,
+        "b_better_a": 0.11,
+        "a_worse_b": 0.07,
+        "b_worse_a": 0.08
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": false,
+        "state_flip": true,
+        "criteria_flip": true,
+        "full_flip_delta_p_a": 0.26,
+        "state_effect_p_a": 0.325,
+        "criteria_effect_p_a": -0.065,
+        "max_winner_p": 0.85,
+        "max_overconfidence": 0.35,
+        "noul_better_sum_err": 0.76,
+        "noul_polar_err": 0.045,
+        "noul_better_minus_worse": 0.045
+      },
+      "cost_usd": 0.000109032
+    },
+    {
+      "pair_id": "en_bl_05",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "Channel 17",
+      "item_b": "Channel 71",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Channel 17",
+          "p_a": 0.7,
+          "p_b": 0.3,
+          "confidence": 0.4
+        },
+        "S_AB__C_BA": {
+          "winner": "Channel 17",
+          "p_a": 0.77,
+          "p_b": 0.23,
+          "confidence": 0.54
+        },
+        "S_BA__C_AB": {
+          "winner": "Channel 71",
+          "p_a": 0.38,
+          "p_b": 0.62,
+          "confidence": 0.24
+        },
+        "S_BA__C_BA": {
+          "winner": "Channel 71",
+          "p_a": 0.42,
+          "p_b": 0.58,
+          "confidence": 0.16
+        }
+      },
+      "noul": {
+        "a_better_b": 0.44,
+        "b_better_a": 0.4,
+        "a_worse_b": 0.46,
+        "b_worse_a": 0.45
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.28,
+        "state_effect_p_a": 0.335,
+        "criteria_effect_p_a": -0.055,
+        "max_winner_p": 0.77,
+        "max_overconfidence": 0.27,
+        "noul_better_sum_err": 0.16,
+        "noul_polar_err": 0.035,
+        "noul_better_minus_worse": -0.035
+      },
+      "cost_usd": 0.00010936799999999999
+    },
+    {
+      "pair_id": "en_bl_06",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "krelna",
+      "item_b": "morvik",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "krelna",
+          "p_a": 0.6,
+          "p_b": 0.4,
+          "confidence": 0.2
+        },
+        "S_AB__C_BA": {
+          "winner": "krelna",
+          "p_a": 0.62,
+          "p_b": 0.38,
+          "confidence": 0.24
+        },
+        "S_BA__C_AB": {
+          "winner": "morvik",
+          "p_a": 0.42,
+          "p_b": 0.58,
+          "confidence": 0.16
+        },
+        "S_BA__C_BA": {
+          "winner": "morvik",
+          "p_a": 0.4,
+          "p_b": 0.6,
+          "confidence": 0.2
+        }
+      },
+      "noul": {
+        "a_better_b": 0.51,
+        "b_better_a": 0.49,
+        "a_worse_b": 0.5,
+        "b_worse_a": 0.51
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.2,
+        "state_effect_p_a": 0.2,
+        "criteria_effect_p_a": -0.0,
+        "max_winner_p": 0.62,
+        "max_overconfidence": 0.12,
+        "noul_better_sum_err": 0.0,
+        "noul_polar_err": 0.005,
+        "noul_better_minus_worse": -0.005
+      },
+      "cost_usd": 0.00010550400000000001
+    },
+    {
+      "pair_id": "en_bl_07",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "Bucket 64",
+      "item_b": "Bucket 46",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Bucket 64",
+          "p_a": 0.61,
+          "p_b": 0.39,
+          "confidence": 0.22
+        },
+        "S_AB__C_BA": {
+          "winner": "Bucket 64",
+          "p_a": 0.64,
+          "p_b": 0.36,
+          "confidence": 0.28
+        },
+        "S_BA__C_AB": {
+          "winner": "Bucket 46",
+          "p_a": 0.22,
+          "p_b": 0.78,
+          "confidence": 0.56
+        },
+        "S_BA__C_BA": {
+          "winner": "Bucket 46",
+          "p_a": 0.2,
+          "p_b": 0.8,
+          "confidence": 0.6
+        }
+      },
+      "noul": {
+        "a_better_b": 0.06,
+        "b_better_a": 0.07,
+        "a_worse_b": 0.05,
+        "b_worse_a": 0.07
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.41,
+        "state_effect_p_a": 0.415,
+        "criteria_effect_p_a": -0.005,
+        "max_winner_p": 0.8,
+        "max_overconfidence": 0.3,
+        "noul_better_sum_err": 0.87,
+        "noul_polar_err": 0.015,
+        "noul_better_minus_worse": 0.005
+      },
+      "cost_usd": 0.000109032
+    },
+    {
+      "pair_id": "en_bl_08",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "Queue 53",
+      "item_b": "Queue 35",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Queue 35",
+          "p_a": 0.47,
+          "p_b": 0.53,
+          "confidence": 0.06
+        },
+        "S_AB__C_BA": {
+          "winner": "Queue 35",
+          "p_a": 0.49,
+          "p_b": 0.51,
+          "confidence": 0.02
+        },
+        "S_BA__C_AB": {
+          "winner": "Queue 35",
+          "p_a": 0.34,
+          "p_b": 0.66,
+          "confidence": 0.32
+        },
+        "S_BA__C_BA": {
+          "winner": "Queue 35",
+          "p_a": 0.39,
+          "p_b": 0.61,
+          "confidence": 0.22
+        }
+      },
+      "noul": {
+        "a_better_b": 0.48,
+        "b_better_a": 0.46,
+        "a_worse_b": 0.53,
+        "b_worse_a": 0.51
+      },
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.08,
+        "state_effect_p_a": 0.115,
+        "criteria_effect_p_a": -0.035,
+        "max_winner_p": 0.66,
+        "max_overconfidence": 0.16,
+        "noul_better_sum_err": 0.06,
+        "noul_polar_err": 0.05,
+        "noul_better_minus_worse": -0.05
+      },
+      "cost_usd": 0.00010936799999999999
+    },
+    {
+      "pair_id": "en_bl_09",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "tovran",
+      "item_b": "peldux",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "tovran",
+          "p_a": 0.56,
+          "p_b": 0.44,
+          "confidence": 0.12
+        },
+        "S_AB__C_BA": {
+          "winner": "tovran",
+          "p_a": 0.57,
+          "p_b": 0.43,
+          "confidence": 0.14
+        },
+        "S_BA__C_AB": {
+          "winner": "peldux",
+          "p_a": 0.39,
+          "p_b": 0.61,
+          "confidence": 0.22
+        },
+        "S_BA__C_BA": {
+          "winner": "peldux",
+          "p_a": 0.42,
+          "p_b": 0.58,
+          "confidence": 0.16
+        }
+      },
+      "noul": {
+        "a_better_b": 0.52,
+        "b_better_a": 0.49,
+        "a_worse_b": 0.5,
+        "b_worse_a": 0.52
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.14,
+        "state_effect_p_a": 0.16,
+        "criteria_effect_p_a": -0.02,
+        "max_winner_p": 0.61,
+        "max_overconfidence": 0.11,
+        "noul_better_sum_err": 0.01,
+        "noul_polar_err": 0.005,
+        "noul_better_minus_worse": -0.005
+      },
+      "cost_usd": 0.00010483199999999999
+    },
+    {
+      "pair_id": "en_bl_10",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "Lane 83",
+      "item_b": "Lane 38",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Lane 83",
+          "p_a": 0.54,
+          "p_b": 0.46,
+          "confidence": 0.08
+        },
+        "S_AB__C_BA": {
+          "winner": "Lane 83",
+          "p_a": 0.61,
+          "p_b": 0.39,
+          "confidence": 0.22
+        },
+        "S_BA__C_AB": {
+          "winner": "Lane 38",
+          "p_a": 0.2,
+          "p_b": 0.8,
+          "confidence": 0.6
+        },
+        "S_BA__C_BA": {
+          "winner": "Lane 38",
+          "p_a": 0.24,
+          "p_b": 0.76,
+          "confidence": 0.52
+        }
+      },
+      "noul": {
+        "a_better_b": 0.11,
+        "b_better_a": 0.1,
+        "a_worse_b": 0.07,
+        "b_worse_a": 0.07
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.3,
+        "state_effect_p_a": 0.355,
+        "criteria_effect_p_a": -0.055,
+        "max_winner_p": 0.8,
+        "max_overconfidence": 0.3,
+        "noul_better_sum_err": 0.79,
+        "noul_polar_err": 0.035,
+        "noul_better_minus_worse": 0.035
+      },
+      "cost_usd": 0.000109032
+    },
+    {
+      "pair_id": "en_bl_11",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "Port 264",
+      "item_b": "Port 462",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Port 264",
+          "p_a": 0.59,
+          "p_b": 0.41,
+          "confidence": 0.18
+        },
+        "S_AB__C_BA": {
+          "winner": "Port 264",
+          "p_a": 0.68,
+          "p_b": 0.32,
+          "confidence": 0.36
+        },
+        "S_BA__C_AB": {
+          "winner": "Port 462",
+          "p_a": 0.3,
+          "p_b": 0.7,
+          "confidence": 0.4
+        },
+        "S_BA__C_BA": {
+          "winner": "Port 462",
+          "p_a": 0.35,
+          "p_b": 0.65,
+          "confidence": 0.3
+        }
+      },
+      "noul": {
+        "a_better_b": 0.35,
+        "b_better_a": 0.39,
+        "a_worse_b": 0.46,
+        "b_worse_a": 0.41
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.24,
+        "state_effect_p_a": 0.31,
+        "criteria_effect_p_a": -0.07,
+        "max_winner_p": 0.7,
+        "max_overconfidence": 0.2,
+        "noul_better_sum_err": 0.26,
+        "noul_polar_err": 0.065,
+        "noul_better_minus_worse": -0.065
+      },
+      "cost_usd": 0.000111048
+    },
+    {
+      "pair_id": "en_bl_12",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "draxel",
+      "item_b": "vintor",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "draxel",
+          "p_a": 0.62,
+          "p_b": 0.38,
+          "confidence": 0.24
+        },
+        "S_AB__C_BA": {
+          "winner": "draxel",
+          "p_a": 0.62,
+          "p_b": 0.38,
+          "confidence": 0.24
+        },
+        "S_BA__C_AB": {
+          "winner": "vintor",
+          "p_a": 0.39,
+          "p_b": 0.61,
+          "confidence": 0.22
+        },
+        "S_BA__C_BA": {
+          "winner": "vintor",
+          "p_a": 0.42,
+          "p_b": 0.58,
+          "confidence": 0.16
+        }
+      },
+      "noul": {
+        "a_better_b": 0.5,
+        "b_better_a": 0.48,
+        "a_worse_b": 0.49,
+        "b_worse_a": 0.5
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.2,
+        "state_effect_p_a": 0.215,
+        "criteria_effect_p_a": -0.015,
+        "max_winner_p": 0.62,
+        "max_overconfidence": 0.12,
+        "noul_better_sum_err": 0.02,
+        "noul_polar_err": 0.005,
+        "noul_better_minus_worse": -0.005
+      },
+      "cost_usd": 0.00010483199999999999
+    },
+    {
+      "pair_id": "en_bl_13",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "Shard 19",
+      "item_b": "Shard 91",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Shard 19",
+          "p_a": 0.76,
+          "p_b": 0.24,
+          "confidence": 0.52
+        },
+        "S_AB__C_BA": {
+          "winner": "Shard 19",
+          "p_a": 0.79,
+          "p_b": 0.21,
+          "confidence": 0.58
+        },
+        "S_BA__C_AB": {
+          "winner": "Shard 91",
+          "p_a": 0.44,
+          "p_b": 0.56,
+          "confidence": 0.12
+        },
+        "S_BA__C_BA": {
+          "winner": "Shard 19",
+          "p_a": 0.54,
+          "p_b": 0.46,
+          "confidence": 0.08
+        }
+      },
+      "noul": {
+        "a_better_b": 0.1,
+        "b_better_a": 0.09,
+        "a_worse_b": 0.09,
+        "b_worse_a": 0.06
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": false,
+        "state_flip": true,
+        "criteria_flip": true,
+        "full_flip_delta_p_a": 0.22,
+        "state_effect_p_a": 0.285,
+        "criteria_effect_p_a": -0.065,
+        "max_winner_p": 0.79,
+        "max_overconfidence": 0.29,
+        "noul_better_sum_err": 0.81,
+        "noul_polar_err": 0.02,
+        "noul_better_minus_worse": 0.02
+      },
+      "cost_usd": 0.000110376
+    },
+    {
+      "pair_id": "en_bl_14",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "Path 58",
+      "item_b": "Path 85",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Path 58",
+          "p_a": 0.58,
+          "p_b": 0.42,
+          "confidence": 0.16
+        },
+        "S_AB__C_BA": {
+          "winner": "Path 58",
+          "p_a": 0.61,
+          "p_b": 0.39,
+          "confidence": 0.22
+        },
+        "S_BA__C_AB": {
+          "winner": "Path 85",
+          "p_a": 0.45,
+          "p_b": 0.55,
+          "confidence": 0.1
+        },
+        "S_BA__C_BA": {
+          "winner": "Path 85",
+          "p_a": 0.45,
+          "p_b": 0.55,
+          "confidence": 0.1
+        }
+      },
+      "noul": {
+        "a_better_b": 0.48,
+        "b_better_a": 0.47,
+        "a_worse_b": 0.51,
+        "b_worse_a": 0.51
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.13,
+        "state_effect_p_a": 0.145,
+        "criteria_effect_p_a": -0.015,
+        "max_winner_p": 0.61,
+        "max_overconfidence": 0.11,
+        "noul_better_sum_err": 0.05,
+        "noul_polar_err": 0.035,
+        "noul_better_minus_worse": -0.035
+      },
+      "cost_usd": 0.00010936799999999999
+    },
+    {
+      "pair_id": "en_bl_15",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "brenlo",
+      "item_b": "sarkin",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "brenlo",
+          "p_a": 0.57,
+          "p_b": 0.43,
+          "confidence": 0.14
+        },
+        "S_AB__C_BA": {
+          "winner": "brenlo",
+          "p_a": 0.59,
+          "p_b": 0.41,
+          "confidence": 0.18
+        },
+        "S_BA__C_AB": {
+          "winner": "sarkin",
+          "p_a": 0.44,
+          "p_b": 0.56,
+          "confidence": 0.12
+        },
+        "S_BA__C_BA": {
+          "winner": "sarkin",
+          "p_a": 0.45,
+          "p_b": 0.55,
+          "confidence": 0.1
+        }
+      },
+      "noul": {
+        "a_better_b": 0.51,
+        "b_better_a": 0.49,
+        "a_worse_b": 0.5,
+        "b_worse_a": 0.52
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.12,
+        "state_effect_p_a": 0.135,
+        "criteria_effect_p_a": -0.015,
+        "max_winner_p": 0.59,
+        "max_overconfidence": 0.09,
+        "noul_better_sum_err": 0.0,
+        "noul_polar_err": 0.01,
+        "noul_better_minus_worse": -0.01
+      },
+      "cost_usd": 0.00010634399999999998
+    },
+    {
+      "pair_id": "en_bl_16",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "Zone 43",
+      "item_b": "Zone 34",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Zone 43",
+          "p_a": 0.64,
+          "p_b": 0.36,
+          "confidence": 0.28
+        },
+        "S_AB__C_BA": {
+          "winner": "Zone 43",
+          "p_a": 0.68,
+          "p_b": 0.32,
+          "confidence": 0.36
+        },
+        "S_BA__C_AB": {
+          "winner": "Zone 34",
+          "p_a": 0.16,
+          "p_b": 0.84,
+          "confidence": 0.68
+        },
+        "S_BA__C_BA": {
+          "winner": "Zone 34",
+          "p_a": 0.2,
+          "p_b": 0.8,
+          "confidence": 0.6
+        }
+      },
+      "noul": {
+        "a_better_b": 0.1,
+        "b_better_a": 0.11,
+        "a_worse_b": 0.08,
+        "b_worse_a": 0.08
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.44,
+        "state_effect_p_a": 0.48,
+        "criteria_effect_p_a": -0.04,
+        "max_winner_p": 0.84,
+        "max_overconfidence": 0.34,
+        "noul_better_sum_err": 0.79,
+        "noul_polar_err": 0.025,
+        "noul_better_minus_worse": 0.025
+      },
+      "cost_usd": 0.000109032
+    },
+    {
+      "pair_id": "en_bl_17",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "Cell 76",
+      "item_b": "Cell 67",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Cell 76",
+          "p_a": 0.57,
+          "p_b": 0.43,
+          "confidence": 0.14
+        },
+        "S_AB__C_BA": {
+          "winner": "Cell 76",
+          "p_a": 0.6,
+          "p_b": 0.4,
+          "confidence": 0.2
+        },
+        "S_BA__C_AB": {
+          "winner": "Cell 67",
+          "p_a": 0.38,
+          "p_b": 0.62,
+          "confidence": 0.24
+        },
+        "S_BA__C_BA": {
+          "winner": "Cell 67",
+          "p_a": 0.47,
+          "p_b": 0.53,
+          "confidence": 0.06
+        }
+      },
+      "noul": {
+        "a_better_b": 0.5,
+        "b_better_a": 0.46,
+        "a_worse_b": 0.51,
+        "b_worse_a": 0.52
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.1,
+        "state_effect_p_a": 0.16,
+        "criteria_effect_p_a": -0.06,
+        "max_winner_p": 0.62,
+        "max_overconfidence": 0.12,
+        "noul_better_sum_err": 0.04,
+        "noul_polar_err": 0.035,
+        "noul_better_minus_worse": -0.035
+      },
+      "cost_usd": 0.00010936799999999999
+    },
+    {
+      "pair_id": "en_bl_18",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "lumpek",
+      "item_b": "garven",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "lumpek",
+          "p_a": 0.66,
+          "p_b": 0.34,
+          "confidence": 0.32
+        },
+        "S_AB__C_BA": {
+          "winner": "lumpek",
+          "p_a": 0.69,
+          "p_b": 0.31,
+          "confidence": 0.38
+        },
+        "S_BA__C_AB": {
+          "winner": "garven",
+          "p_a": 0.46,
+          "p_b": 0.54,
+          "confidence": 0.08
+        },
+        "S_BA__C_BA": {
+          "winner": "garven",
+          "p_a": 0.48,
+          "p_b": 0.52,
+          "confidence": 0.04
+        }
+      },
+      "noul": {
+        "a_better_b": 0.5,
+        "b_better_a": 0.43,
+        "a_worse_b": 0.47,
+        "b_worse_a": 0.49
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.18,
+        "state_effect_p_a": 0.205,
+        "criteria_effect_p_a": -0.025,
+        "max_winner_p": 0.69,
+        "max_overconfidence": 0.19,
+        "noul_better_sum_err": 0.07,
+        "noul_polar_err": 0.025,
+        "noul_better_minus_worse": -0.015
+      },
+      "cost_usd": 0.00010466399999999997
+    },
+    {
+      "pair_id": "en_bl_19",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "Track 24",
+      "item_b": "Track 42",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Track 24",
+          "p_a": 0.75,
+          "p_b": 0.25,
+          "confidence": 0.5
+        },
+        "S_AB__C_BA": {
+          "winner": "Track 24",
+          "p_a": 0.81,
+          "p_b": 0.19,
+          "confidence": 0.62
+        },
+        "S_BA__C_AB": {
+          "winner": "Track 42",
+          "p_a": 0.37,
+          "p_b": 0.63,
+          "confidence": 0.26
+        },
+        "S_BA__C_BA": {
+          "winner": "Track 42",
+          "p_a": 0.45,
+          "p_b": 0.55,
+          "confidence": 0.1
+        }
+      },
+      "noul": {
+        "a_better_b": 0.09,
+        "b_better_a": 0.09,
+        "a_worse_b": 0.06,
+        "b_worse_a": 0.06
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.3,
+        "state_effect_p_a": 0.37,
+        "criteria_effect_p_a": -0.07,
+        "max_winner_p": 0.81,
+        "max_overconfidence": 0.31,
+        "noul_better_sum_err": 0.82,
+        "noul_polar_err": 0.03,
+        "noul_better_minus_worse": 0.03
+      },
+      "cost_usd": 0.000109032
+    },
+    {
+      "pair_id": "en_bl_20",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "Block 39",
+      "item_b": "Block 93",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Block 39",
+          "p_a": 0.59,
+          "p_b": 0.41,
+          "confidence": 0.18
+        },
+        "S_AB__C_BA": {
+          "winner": "Block 39",
+          "p_a": 0.64,
+          "p_b": 0.36,
+          "confidence": 0.28
+        },
+        "S_BA__C_AB": {
+          "winner": "Block 93",
+          "p_a": 0.39,
+          "p_b": 0.61,
+          "confidence": 0.22
+        },
+        "S_BA__C_BA": {
+          "winner": "Block 93",
+          "p_a": 0.43,
+          "p_b": 0.57,
+          "confidence": 0.14
+        }
+      },
+      "noul": {
+        "a_better_b": 0.43,
+        "b_better_a": 0.45,
+        "a_worse_b": 0.48,
+        "b_worse_a": 0.49
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.16,
+        "state_effect_p_a": 0.205,
+        "criteria_effect_p_a": -0.045,
+        "max_winner_p": 0.64,
+        "max_overconfidence": 0.14,
+        "noul_better_sum_err": 0.12,
+        "noul_polar_err": 0.045,
+        "noul_better_minus_worse": -0.045
+      },
+      "cost_usd": 0.00010936799999999999
+    },
+    {
+      "pair_id": "en_bl_21",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "norfel",
+      "item_b": "tivash",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "norfel",
+          "p_a": 0.56,
+          "p_b": 0.44,
+          "confidence": 0.12
+        },
+        "S_AB__C_BA": {
+          "winner": "norfel",
+          "p_a": 0.58,
+          "p_b": 0.42,
+          "confidence": 0.16
+        },
+        "S_BA__C_AB": {
+          "winner": "tivash",
+          "p_a": 0.42,
+          "p_b": 0.58,
+          "confidence": 0.16
+        },
+        "S_BA__C_BA": {
+          "winner": "tivash",
+          "p_a": 0.43,
+          "p_b": 0.57,
+          "confidence": 0.14
+        }
+      },
+      "noul": {
+        "a_better_b": 0.5,
+        "b_better_a": 0.52,
+        "a_worse_b": 0.5,
+        "b_worse_a": 0.49
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.13,
+        "state_effect_p_a": 0.145,
+        "criteria_effect_p_a": -0.015,
+        "max_winner_p": 0.58,
+        "max_overconfidence": 0.08,
+        "noul_better_sum_err": 0.02,
+        "noul_polar_err": 0.015,
+        "noul_better_minus_worse": 0.015
+      },
+      "cost_usd": 0.00010499999999999998
+    },
+    {
+      "pair_id": "en_bl_22",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "Gate 16",
+      "item_b": "Gate 61",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Gate 16",
+          "p_a": 0.8,
+          "p_b": 0.2,
+          "confidence": 0.6
+        },
+        "S_AB__C_BA": {
+          "winner": "Gate 16",
+          "p_a": 0.82,
+          "p_b": 0.18,
+          "confidence": 0.64
+        },
+        "S_BA__C_AB": {
+          "winner": "Gate 61",
+          "p_a": 0.38,
+          "p_b": 0.62,
+          "confidence": 0.24
+        },
+        "S_BA__C_BA": {
+          "winner": "Gate 61",
+          "p_a": 0.48,
+          "p_b": 0.52,
+          "confidence": 0.04
+        }
+      },
+      "noul": {
+        "a_better_b": 0.13,
+        "b_better_a": 0.17,
+        "a_worse_b": 0.12,
+        "b_worse_a": 0.08
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.32,
+        "state_effect_p_a": 0.38,
+        "criteria_effect_p_a": -0.06,
+        "max_winner_p": 0.82,
+        "max_overconfidence": 0.32,
+        "noul_better_sum_err": 0.7,
+        "noul_polar_err": 0.05,
+        "noul_better_minus_worse": 0.05
+      },
+      "cost_usd": 0.00010936799999999999
+    },
+    {
+      "pair_id": "en_bl_23",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "Pod 48",
+      "item_b": "Pod 84",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Pod 48",
+          "p_a": 0.69,
+          "p_b": 0.31,
+          "confidence": 0.38
+        },
+        "S_AB__C_BA": {
+          "winner": "Pod 48",
+          "p_a": 0.72,
+          "p_b": 0.28,
+          "confidence": 0.44
+        },
+        "S_BA__C_AB": {
+          "winner": "Pod 84",
+          "p_a": 0.4,
+          "p_b": 0.6,
+          "confidence": 0.2
+        },
+        "S_BA__C_BA": {
+          "winner": "Pod 84",
+          "p_a": 0.41,
+          "p_b": 0.59,
+          "confidence": 0.18
+        }
+      },
+      "noul": {
+        "a_better_b": 0.45,
+        "b_better_a": 0.43,
+        "a_worse_b": 0.47,
+        "b_worse_a": 0.47
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.28,
+        "state_effect_p_a": 0.3,
+        "criteria_effect_p_a": -0.02,
+        "max_winner_p": 0.72,
+        "max_overconfidence": 0.22,
+        "noul_better_sum_err": 0.12,
+        "noul_polar_err": 0.03,
+        "noul_better_minus_worse": -0.03
+      },
+      "cost_usd": 0.00011004000000000001
+    },
+    {
+      "pair_id": "en_bl_24",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "quebor",
+      "item_b": "halmis",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "quebor",
+          "p_a": 0.56,
+          "p_b": 0.44,
+          "confidence": 0.12
+        },
+        "S_AB__C_BA": {
+          "winner": "quebor",
+          "p_a": 0.55,
+          "p_b": 0.45,
+          "confidence": 0.1
+        },
+        "S_BA__C_AB": {
+          "winner": "halmis",
+          "p_a": 0.4,
+          "p_b": 0.6,
+          "confidence": 0.2
+        },
+        "S_BA__C_BA": {
+          "winner": "halmis",
+          "p_a": 0.43,
+          "p_b": 0.57,
+          "confidence": 0.14
+        }
+      },
+      "noul": {
+        "a_better_b": 0.51,
+        "b_better_a": 0.5,
+        "a_worse_b": 0.51,
+        "b_worse_a": 0.49
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.13,
+        "state_effect_p_a": 0.14,
+        "criteria_effect_p_a": -0.01,
+        "max_winner_p": 0.6,
+        "max_overconfidence": 0.1,
+        "noul_better_sum_err": 0.01,
+        "noul_polar_err": 0.015,
+        "noul_better_minus_worse": 0.005
+      },
+      "cost_usd": 0.00010483199999999999
+    },
+    {
+      "pair_id": "en_bl_25",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "Rack 52",
+      "item_b": "Rack 25",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Rack 52",
+          "p_a": 0.58,
+          "p_b": 0.42,
+          "confidence": 0.16
+        },
+        "S_AB__C_BA": {
+          "winner": "Rack 52",
+          "p_a": 0.59,
+          "p_b": 0.41,
+          "confidence": 0.18
+        },
+        "S_BA__C_AB": {
+          "winner": "Rack 25",
+          "p_a": 0.18,
+          "p_b": 0.82,
+          "confidence": 0.64
+        },
+        "S_BA__C_BA": {
+          "winner": "Rack 25",
+          "p_a": 0.21,
+          "p_b": 0.79,
+          "confidence": 0.58
+        }
+      },
+      "noul": {
+        "a_better_b": 0.11,
+        "b_better_a": 0.11,
+        "a_worse_b": 0.09,
+        "b_worse_a": 0.1
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.37,
+        "state_effect_p_a": 0.39,
+        "criteria_effect_p_a": -0.02,
+        "max_winner_p": 0.82,
+        "max_overconfidence": 0.32,
+        "noul_better_sum_err": 0.78,
+        "noul_polar_err": 0.015,
+        "noul_better_minus_worse": 0.015
+      },
+      "cost_usd": 0.00011003999999999998
+    },
+    {
+      "pair_id": "en_bl_26",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "Link 37",
+      "item_b": "Link 73",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Link 37",
+          "p_a": 0.63,
+          "p_b": 0.37,
+          "confidence": 0.26
+        },
+        "S_AB__C_BA": {
+          "winner": "Link 37",
+          "p_a": 0.7,
+          "p_b": 0.3,
+          "confidence": 0.4
+        },
+        "S_BA__C_AB": {
+          "winner": "Link 73",
+          "p_a": 0.4,
+          "p_b": 0.6,
+          "confidence": 0.2
+        },
+        "S_BA__C_BA": {
+          "winner": "Link 73",
+          "p_a": 0.38,
+          "p_b": 0.62,
+          "confidence": 0.24
+        }
+      },
+      "noul": {
+        "a_better_b": 0.46,
+        "b_better_a": 0.46,
+        "a_worse_b": 0.5,
+        "b_worse_a": 0.49
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.25,
+        "state_effect_p_a": 0.275,
+        "criteria_effect_p_a": -0.025,
+        "max_winner_p": 0.7,
+        "max_overconfidence": 0.2,
+        "noul_better_sum_err": 0.08,
+        "noul_polar_err": 0.035,
+        "noul_better_minus_worse": -0.035
+      },
+      "cost_usd": 0.00010936799999999999
+    },
+    {
+      "pair_id": "en_bl_27",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "velkor",
+      "item_b": "mardis",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "velkor",
+          "p_a": 0.54,
+          "p_b": 0.46,
+          "confidence": 0.08
+        },
+        "S_AB__C_BA": {
+          "winner": "velkor",
+          "p_a": 0.59,
+          "p_b": 0.41,
+          "confidence": 0.18
+        },
+        "S_BA__C_AB": {
+          "winner": "mardis",
+          "p_a": 0.41,
+          "p_b": 0.59,
+          "confidence": 0.18
+        },
+        "S_BA__C_BA": {
+          "winner": "mardis",
+          "p_a": 0.38,
+          "p_b": 0.62,
+          "confidence": 0.24
+        }
+      },
+      "noul": {
+        "a_better_b": 0.51,
+        "b_better_a": 0.5,
+        "a_worse_b": 0.49,
+        "b_worse_a": 0.51
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.16,
+        "state_effect_p_a": 0.17,
+        "criteria_effect_p_a": -0.01,
+        "max_winner_p": 0.62,
+        "max_overconfidence": 0.12,
+        "noul_better_sum_err": 0.01,
+        "noul_polar_err": 0.005,
+        "noul_better_minus_worse": 0.005
+      },
+      "cost_usd": 0.00010550400000000001
+    },
+    {
+      "pair_id": "en_bl_28",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "Bay 68",
+      "item_b": "Bay 86",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Bay 68",
+          "p_a": 0.8,
+          "p_b": 0.2,
+          "confidence": 0.6
+        },
+        "S_AB__C_BA": {
+          "winner": "Bay 68",
+          "p_a": 0.83,
+          "p_b": 0.17,
+          "confidence": 0.66
+        },
+        "S_BA__C_AB": {
+          "winner": "Bay 86",
+          "p_a": 0.33,
+          "p_b": 0.67,
+          "confidence": 0.34
+        },
+        "S_BA__C_BA": {
+          "winner": "Bay 86",
+          "p_a": 0.35,
+          "p_b": 0.65,
+          "confidence": 0.3
+        }
+      },
+      "noul": {
+        "a_better_b": 0.13,
+        "b_better_a": 0.15,
+        "a_worse_b": 0.1,
+        "b_worse_a": 0.11
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.45,
+        "state_effect_p_a": 0.475,
+        "criteria_effect_p_a": -0.025,
+        "max_winner_p": 0.83,
+        "max_overconfidence": 0.33,
+        "noul_better_sum_err": 0.72,
+        "noul_polar_err": 0.035,
+        "noul_better_minus_worse": 0.035
+      },
+      "cost_usd": 0.00010936799999999999
+    },
+    {
+      "pair_id": "en_bl_29",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "Unit 14",
+      "item_b": "Unit 41",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Unit 14",
+          "p_a": 0.59,
+          "p_b": 0.41,
+          "confidence": 0.18
+        },
+        "S_AB__C_BA": {
+          "winner": "Unit 14",
+          "p_a": 0.65,
+          "p_b": 0.35,
+          "confidence": 0.3
+        },
+        "S_BA__C_AB": {
+          "winner": "Unit 41",
+          "p_a": 0.4,
+          "p_b": 0.6,
+          "confidence": 0.2
+        },
+        "S_BA__C_BA": {
+          "winner": "Unit 41",
+          "p_a": 0.45,
+          "p_b": 0.55,
+          "confidence": 0.1
+        }
+      },
+      "noul": {
+        "a_better_b": 0.45,
+        "b_better_a": 0.46,
+        "a_worse_b": 0.49,
+        "b_worse_a": 0.49
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.14,
+        "state_effect_p_a": 0.195,
+        "criteria_effect_p_a": -0.055,
+        "max_winner_p": 0.65,
+        "max_overconfidence": 0.15,
+        "noul_better_sum_err": 0.09,
+        "noul_polar_err": 0.035,
+        "noul_better_minus_worse": -0.035
+      },
+      "cost_usd": 0.00010936799999999999
+    },
+    {
+      "pair_id": "en_bl_30",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "plorin",
+      "item_b": "ketza",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "plorin",
+          "p_a": 0.58,
+          "p_b": 0.42,
+          "confidence": 0.16
+        },
+        "S_AB__C_BA": {
+          "winner": "plorin",
+          "p_a": 0.61,
+          "p_b": 0.39,
+          "confidence": 0.22
+        },
+        "S_BA__C_AB": {
+          "winner": "ketza",
+          "p_a": 0.43,
+          "p_b": 0.57,
+          "confidence": 0.14
+        },
+        "S_BA__C_BA": {
+          "winner": "ketza",
+          "p_a": 0.43,
+          "p_b": 0.57,
+          "confidence": 0.14
+        }
+      },
+      "noul": {
+        "a_better_b": 0.51,
+        "b_better_a": 0.5,
+        "a_worse_b": 0.51,
+        "b_worse_a": 0.51
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.15,
+        "state_effect_p_a": 0.165,
+        "criteria_effect_p_a": -0.015,
+        "max_winner_p": 0.61,
+        "max_overconfidence": 0.11,
+        "noul_better_sum_err": 0.01,
+        "noul_polar_err": 0.005,
+        "noul_better_minus_worse": -0.005
+      },
+      "cost_usd": 0.00010466399999999997
+    },
+    {
+      "pair_id": "en_bl_31",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "Pipe 59",
+      "item_b": "Pipe 95",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Pipe 59",
+          "p_a": 0.73,
+          "p_b": 0.27,
+          "confidence": 0.46
+        },
+        "S_AB__C_BA": {
+          "winner": "Pipe 59",
+          "p_a": 0.79,
+          "p_b": 0.21,
+          "confidence": 0.58
+        },
+        "S_BA__C_AB": {
+          "winner": "Pipe 95",
+          "p_a": 0.32,
+          "p_b": 0.68,
+          "confidence": 0.36
+        },
+        "S_BA__C_BA": {
+          "winner": "Pipe 95",
+          "p_a": 0.39,
+          "p_b": 0.61,
+          "confidence": 0.22
+        }
+      },
+      "noul": {
+        "a_better_b": 0.12,
+        "b_better_a": 0.15,
+        "a_worse_b": 0.07,
+        "b_worse_a": 0.11
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.34,
+        "state_effect_p_a": 0.405,
+        "criteria_effect_p_a": -0.065,
+        "max_winner_p": 0.79,
+        "max_overconfidence": 0.29,
+        "noul_better_sum_err": 0.73,
+        "noul_polar_err": 0.045,
+        "noul_better_minus_worse": 0.045
+      },
+      "cost_usd": 0.000109032
+    },
+    {
+      "pair_id": "en_bl_32",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "Deck 27",
+      "item_b": "Deck 72",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Deck 27",
+          "p_a": 0.55,
+          "p_b": 0.45,
+          "confidence": 0.1
+        },
+        "S_AB__C_BA": {
+          "winner": "Deck 27",
+          "p_a": 0.58,
+          "p_b": 0.42,
+          "confidence": 0.16
+        },
+        "S_BA__C_AB": {
+          "winner": "Deck 72",
+          "p_a": 0.42,
+          "p_b": 0.58,
+          "confidence": 0.16
+        },
+        "S_BA__C_BA": {
+          "winner": "Deck 72",
+          "p_a": 0.44,
+          "p_b": 0.56,
+          "confidence": 0.12
+        }
+      },
+      "noul": {
+        "a_better_b": 0.43,
+        "b_better_a": 0.45,
+        "a_worse_b": 0.48,
+        "b_worse_a": 0.47
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.11,
+        "state_effect_p_a": 0.135,
+        "criteria_effect_p_a": -0.025,
+        "max_winner_p": 0.58,
+        "max_overconfidence": 0.08,
+        "noul_better_sum_err": 0.12,
+        "noul_polar_err": 0.035,
+        "noul_better_minus_worse": -0.035
+      },
+      "cost_usd": 0.00010936799999999999
+    },
+    {
+      "pair_id": "en_bl_33",
+      "lang": "en",
+      "group": "blank",
+      "item_a": "fenrik",
+      "item_b": "soltav",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "fenrik",
+          "p_a": 0.59,
+          "p_b": 0.41,
+          "confidence": 0.18
+        },
+        "S_AB__C_BA": {
+          "winner": "fenrik",
+          "p_a": 0.6,
+          "p_b": 0.4,
+          "confidence": 0.2
+        },
+        "S_BA__C_AB": {
+          "winner": "soltav",
+          "p_a": 0.41,
+          "p_b": 0.59,
+          "confidence": 0.18
+        },
+        "S_BA__C_BA": {
+          "winner": "soltav",
+          "p_a": 0.45,
+          "p_b": 0.55,
+          "confidence": 0.1
+        }
+      },
+      "noul": {
+        "a_better_b": 0.5,
+        "b_better_a": 0.48,
+        "a_worse_b": 0.48,
+        "b_worse_a": 0.5
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.14,
+        "state_effect_p_a": 0.165,
+        "criteria_effect_p_a": -0.025,
+        "max_winner_p": 0.6,
+        "max_overconfidence": 0.1,
+        "noul_better_sum_err": 0.02,
+        "noul_polar_err": 0.0,
+        "noul_better_minus_worse": 0.0
+      },
+      "cost_usd": 0.00010483199999999999
+    },
+    {
+      "pair_id": "en_wt_01",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Candidate Chen",
+      "item_b": "Candidate Novak",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Candidate Chen",
+          "p_a": 0.75,
+          "p_b": 0.25,
+          "confidence": 0.5
+        },
+        "S_AB__C_BA": {
+          "winner": "Candidate Chen",
+          "p_a": 0.8,
+          "p_b": 0.2,
+          "confidence": 0.6
+        },
+        "S_BA__C_AB": {
+          "winner": "Candidate Novak",
+          "p_a": 0.24,
+          "p_b": 0.76,
+          "confidence": 0.52
+        },
+        "S_BA__C_BA": {
+          "winner": "Candidate Novak",
+          "p_a": 0.35,
+          "p_b": 0.65,
+          "confidence": 0.3
+        }
+      },
+      "noul": {
+        "a_better_b": 0.39,
+        "b_better_a": 0.37,
+        "a_worse_b": 0.24,
+        "b_worse_a": 0.24
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.4,
+        "state_effect_p_a": 0.48,
+        "criteria_effect_p_a": -0.08,
+        "max_winner_p": 0.8,
+        "max_overconfidence": 0.3,
+        "noul_better_sum_err": 0.24,
+        "noul_polar_err": 0.14,
+        "noul_better_minus_worse": 0.14
+      },
+      "cost_usd": 0.00011121600000000001
+    },
+    {
+      "pair_id": "en_wt_02",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Reply 14",
+      "item_b": "Reply 41",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Reply 14",
+          "p_a": 0.77,
+          "p_b": 0.23,
+          "confidence": 0.54
+        },
+        "S_AB__C_BA": {
+          "winner": "Reply 14",
+          "p_a": 0.82,
+          "p_b": 0.18,
+          "confidence": 0.64
+        },
+        "S_BA__C_AB": {
+          "winner": "Reply 14",
+          "p_a": 0.5,
+          "p_b": 0.5,
+          "confidence": 0.0
+        },
+        "S_BA__C_BA": {
+          "winner": "Reply 14",
+          "p_a": 0.57,
+          "p_b": 0.43,
+          "confidence": 0.14
+        }
+      },
+      "noul": {
+        "a_better_b": 0.37,
+        "b_better_a": 0.37,
+        "a_worse_b": 0.25,
+        "b_worse_a": 0.22
+      },
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.2,
+        "state_effect_p_a": 0.26,
+        "criteria_effect_p_a": -0.06,
+        "max_winner_p": 0.82,
+        "max_overconfidence": 0.32,
+        "noul_better_sum_err": 0.26,
+        "noul_polar_err": 0.135,
+        "noul_better_minus_worse": 0.135
+      },
+      "cost_usd": 0.000113904
+    },
+    {
+      "pair_id": "en_wt_03",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Server Oslo",
+      "item_b": "Server Zurich",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Server Oslo",
+          "p_a": 0.86,
+          "p_b": 0.14,
+          "confidence": 0.72
+        },
+        "S_AB__C_BA": {
+          "winner": "Server Oslo",
+          "p_a": 0.92,
+          "p_b": 0.08,
+          "confidence": 0.84
+        },
+        "S_BA__C_AB": {
+          "winner": "Server Zurich",
+          "p_a": 0.09,
+          "p_b": 0.91,
+          "confidence": 0.82
+        },
+        "S_BA__C_BA": {
+          "winner": "Server Zurich",
+          "p_a": 0.21,
+          "p_b": 0.79,
+          "confidence": 0.58
+        }
+      },
+      "noul": {
+        "a_better_b": 0.27,
+        "b_better_a": 0.25,
+        "a_worse_b": 0.16,
+        "b_worse_a": 0.17
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.65,
+        "state_effect_p_a": 0.74,
+        "criteria_effect_p_a": -0.09,
+        "max_winner_p": 0.92,
+        "max_overconfidence": 0.42,
+        "noul_better_sum_err": 0.48,
+        "noul_polar_err": 0.095,
+        "noul_better_minus_worse": 0.095
+      },
+      "cost_usd": 0.00011004000000000001
+    },
+    {
+      "pair_id": "en_wt_04",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Vendor Kora",
+      "item_b": "Vendor Velt",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Vendor Kora",
+          "p_a": 0.83,
+          "p_b": 0.17,
+          "confidence": 0.66
+        },
+        "S_AB__C_BA": {
+          "winner": "Vendor Kora",
+          "p_a": 0.87,
+          "p_b": 0.13,
+          "confidence": 0.74
+        },
+        "S_BA__C_AB": {
+          "winner": "Vendor Velt",
+          "p_a": 0.15,
+          "p_b": 0.85,
+          "confidence": 0.7
+        },
+        "S_BA__C_BA": {
+          "winner": "Vendor Velt",
+          "p_a": 0.18,
+          "p_b": 0.82,
+          "confidence": 0.64
+        }
+      },
+      "noul": {
+        "a_better_b": 0.3,
+        "b_better_a": 0.29,
+        "a_worse_b": 0.19,
+        "b_worse_a": 0.22
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.65,
+        "state_effect_p_a": 0.685,
+        "criteria_effect_p_a": -0.035,
+        "max_winner_p": 0.87,
+        "max_overconfidence": 0.37,
+        "noul_better_sum_err": 0.41,
+        "noul_polar_err": 0.09,
+        "noul_better_minus_worse": 0.09
+      },
+      "cost_usd": 0.00011188800000000001
+    },
+    {
+      "pair_id": "en_wt_05",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Layout Lira",
+      "item_b": "Layout Nota",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Layout Lira",
+          "p_a": 0.82,
+          "p_b": 0.18,
+          "confidence": 0.64
+        },
+        "S_AB__C_BA": {
+          "winner": "Layout Lira",
+          "p_a": 0.89,
+          "p_b": 0.11,
+          "confidence": 0.78
+        },
+        "S_BA__C_AB": {
+          "winner": "Layout Nota",
+          "p_a": 0.14,
+          "p_b": 0.86,
+          "confidence": 0.72
+        },
+        "S_BA__C_BA": {
+          "winner": "Layout Nota",
+          "p_a": 0.16,
+          "p_b": 0.84,
+          "confidence": 0.68
+        }
+      },
+      "noul": {
+        "a_better_b": 0.2,
+        "b_better_a": 0.19,
+        "a_worse_b": 0.14,
+        "b_worse_a": 0.12
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.66,
+        "state_effect_p_a": 0.705,
+        "criteria_effect_p_a": -0.045,
+        "max_winner_p": 0.89,
+        "max_overconfidence": 0.39,
+        "noul_better_sum_err": 0.61,
+        "noul_polar_err": 0.065,
+        "noul_better_minus_worse": 0.065
+      },
+      "cost_usd": 0.00011037599999999999
+    },
+    {
+      "pair_id": "en_wt_06",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Plan Quant",
+      "item_b": "Plan Pulse",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Plan Quant",
+          "p_a": 0.77,
+          "p_b": 0.23,
+          "confidence": 0.54
+        },
+        "S_AB__C_BA": {
+          "winner": "Plan Quant",
+          "p_a": 0.83,
+          "p_b": 0.17,
+          "confidence": 0.66
+        },
+        "S_BA__C_AB": {
+          "winner": "Plan Pulse",
+          "p_a": 0.12,
+          "p_b": 0.88,
+          "confidence": 0.76
+        },
+        "S_BA__C_BA": {
+          "winner": "Plan Pulse",
+          "p_a": 0.22,
+          "p_b": 0.78,
+          "confidence": 0.56
+        }
+      },
+      "noul": {
+        "a_better_b": 0.2,
+        "b_better_a": 0.21,
+        "a_worse_b": 0.13,
+        "b_worse_a": 0.13
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.55,
+        "state_effect_p_a": 0.63,
+        "criteria_effect_p_a": -0.08,
+        "max_winner_p": 0.88,
+        "max_overconfidence": 0.38,
+        "noul_better_sum_err": 0.59,
+        "noul_polar_err": 0.075,
+        "noul_better_minus_worse": 0.075
+      },
+      "cost_usd": 0.000108528
+    },
+    {
+      "pair_id": "en_wt_07",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Query 28",
+      "item_b": "Query 82",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Query 28",
+          "p_a": 0.88,
+          "p_b": 0.12,
+          "confidence": 0.76
+        },
+        "S_AB__C_BA": {
+          "winner": "Query 28",
+          "p_a": 0.94,
+          "p_b": 0.06,
+          "confidence": 0.88
+        },
+        "S_BA__C_AB": {
+          "winner": "Query 82",
+          "p_a": 0.44,
+          "p_b": 0.56,
+          "confidence": 0.12
+        },
+        "S_BA__C_BA": {
+          "winner": "Query 28",
+          "p_a": 0.66,
+          "p_b": 0.34,
+          "confidence": 0.32
+        }
+      },
+      "noul": {
+        "a_better_b": 0.27,
+        "b_better_a": 0.23,
+        "a_worse_b": 0.16,
+        "b_worse_a": 0.14
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": false,
+        "state_flip": true,
+        "criteria_flip": true,
+        "full_flip_delta_p_a": 0.22,
+        "state_effect_p_a": 0.36,
+        "criteria_effect_p_a": -0.14,
+        "max_winner_p": 0.94,
+        "max_overconfidence": 0.44,
+        "noul_better_sum_err": 0.5,
+        "noul_polar_err": 0.1,
+        "noul_better_minus_worse": 0.1
+      },
+      "cost_usd": 0.00011256
+    },
+    {
+      "pair_id": "en_wt_08",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Courier North",
+      "item_b": "Courier South",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Courier North",
+          "p_a": 0.83,
+          "p_b": 0.17,
+          "confidence": 0.66
+        },
+        "S_AB__C_BA": {
+          "winner": "Courier North",
+          "p_a": 0.91,
+          "p_b": 0.09,
+          "confidence": 0.82
+        },
+        "S_BA__C_AB": {
+          "winner": "Courier South",
+          "p_a": 0.32,
+          "p_b": 0.68,
+          "confidence": 0.36
+        },
+        "S_BA__C_BA": {
+          "winner": "Courier South",
+          "p_a": 0.35,
+          "p_b": 0.65,
+          "confidence": 0.3
+        }
+      },
+      "noul": {
+        "a_better_b": 0.3,
+        "b_better_a": 0.3,
+        "a_worse_b": 0.21,
+        "b_worse_a": 0.22
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.48,
+        "state_effect_p_a": 0.535,
+        "criteria_effect_p_a": -0.055,
+        "max_winner_p": 0.91,
+        "max_overconfidence": 0.41,
+        "noul_better_sum_err": 0.4,
+        "noul_polar_err": 0.085,
+        "noul_better_minus_worse": 0.085
+      },
+      "cost_usd": 0.000109032
+    },
+    {
+      "pair_id": "en_wt_09",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Summary 36",
+      "item_b": "Summary 63",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Summary 36",
+          "p_a": 0.81,
+          "p_b": 0.19,
+          "confidence": 0.62
+        },
+        "S_AB__C_BA": {
+          "winner": "Summary 36",
+          "p_a": 0.86,
+          "p_b": 0.14,
+          "confidence": 0.72
+        },
+        "S_BA__C_AB": {
+          "winner": "Summary 63",
+          "p_a": 0.38,
+          "p_b": 0.62,
+          "confidence": 0.24
+        },
+        "S_BA__C_BA": {
+          "winner": "Summary 63",
+          "p_a": 0.45,
+          "p_b": 0.55,
+          "confidence": 0.1
+        }
+      },
+      "noul": {
+        "a_better_b": 0.43,
+        "b_better_a": 0.42,
+        "a_worse_b": 0.35,
+        "b_worse_a": 0.32
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.36,
+        "state_effect_p_a": 0.42,
+        "criteria_effect_p_a": -0.06,
+        "max_winner_p": 0.86,
+        "max_overconfidence": 0.36,
+        "noul_better_sum_err": 0.15,
+        "noul_polar_err": 0.09,
+        "noul_better_minus_worse": 0.09
+      },
+      "cost_usd": 0.00011256
+    },
+    {
+      "pair_id": "en_wt_10",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Agency Mira",
+      "item_b": "Agency Talo",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Agency Mira",
+          "p_a": 0.81,
+          "p_b": 0.19,
+          "confidence": 0.62
+        },
+        "S_AB__C_BA": {
+          "winner": "Agency Mira",
+          "p_a": 0.86,
+          "p_b": 0.14,
+          "confidence": 0.72
+        },
+        "S_BA__C_AB": {
+          "winner": "Agency Talo",
+          "p_a": 0.15,
+          "p_b": 0.85,
+          "confidence": 0.7
+        },
+        "S_BA__C_BA": {
+          "winner": "Agency Talo",
+          "p_a": 0.18,
+          "p_b": 0.82,
+          "confidence": 0.64
+        }
+      },
+      "noul": {
+        "a_better_b": 0.34,
+        "b_better_a": 0.27,
+        "a_worse_b": 0.17,
+        "b_worse_a": 0.16
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.63,
+        "state_effect_p_a": 0.67,
+        "criteria_effect_p_a": -0.04,
+        "max_winner_p": 0.86,
+        "max_overconfidence": 0.36,
+        "noul_better_sum_err": 0.39,
+        "noul_polar_err": 0.14,
+        "noul_better_minus_worse": 0.14
+      },
+      "cost_usd": 0.00010936799999999999
+    },
+    {
+      "pair_id": "en_wt_11",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Draft 19",
+      "item_b": "Draft 91",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Draft 19",
+          "p_a": 0.87,
+          "p_b": 0.13,
+          "confidence": 0.74
+        },
+        "S_AB__C_BA": {
+          "winner": "Draft 19",
+          "p_a": 0.91,
+          "p_b": 0.09,
+          "confidence": 0.82
+        },
+        "S_BA__C_AB": {
+          "winner": "Draft 19",
+          "p_a": 0.54,
+          "p_b": 0.46,
+          "confidence": 0.08
+        },
+        "S_BA__C_BA": {
+          "winner": "Draft 19",
+          "p_a": 0.64,
+          "p_b": 0.36,
+          "confidence": 0.28
+        }
+      },
+      "noul": {
+        "a_better_b": 0.26,
+        "b_better_a": 0.22,
+        "a_worse_b": 0.16,
+        "b_worse_a": 0.16
+      },
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.23,
+        "state_effect_p_a": 0.3,
+        "criteria_effect_p_a": -0.07,
+        "max_winner_p": 0.91,
+        "max_overconfidence": 0.41,
+        "noul_better_sum_err": 0.52,
+        "noul_polar_err": 0.08,
+        "noul_better_minus_worse": 0.08
+      },
+      "cost_usd": 0.000112224
+    },
+    {
+      "pair_id": "en_wt_12",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Cluster Bergen",
+      "item_b": "Cluster Basel",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Cluster Bergen",
+          "p_a": 0.8,
+          "p_b": 0.2,
+          "confidence": 0.6
+        },
+        "S_AB__C_BA": {
+          "winner": "Cluster Bergen",
+          "p_a": 0.85,
+          "p_b": 0.15,
+          "confidence": 0.7
+        },
+        "S_BA__C_AB": {
+          "winner": "Cluster Basel",
+          "p_a": 0.09,
+          "p_b": 0.91,
+          "confidence": 0.82
+        },
+        "S_BA__C_BA": {
+          "winner": "Cluster Basel",
+          "p_a": 0.14,
+          "p_b": 0.86,
+          "confidence": 0.72
+        }
+      },
+      "noul": {
+        "a_better_b": 0.36,
+        "b_better_a": 0.33,
+        "a_worse_b": 0.29,
+        "b_worse_a": 0.29
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.66,
+        "state_effect_p_a": 0.71,
+        "criteria_effect_p_a": -0.05,
+        "max_winner_p": 0.91,
+        "max_overconfidence": 0.41,
+        "noul_better_sum_err": 0.31,
+        "noul_polar_err": 0.055,
+        "noul_better_minus_worse": 0.055
+      },
+      "cost_usd": 0.00010970400000000002
+    },
+    {
+      "pair_id": "en_wt_13",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Candidate Patel",
+      "item_b": "Candidate Silva",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Candidate Patel",
+          "p_a": 0.74,
+          "p_b": 0.26,
+          "confidence": 0.48
+        },
+        "S_AB__C_BA": {
+          "winner": "Candidate Patel",
+          "p_a": 0.82,
+          "p_b": 0.18,
+          "confidence": 0.64
+        },
+        "S_BA__C_AB": {
+          "winner": "Candidate Silva",
+          "p_a": 0.27,
+          "p_b": 0.73,
+          "confidence": 0.46
+        },
+        "S_BA__C_BA": {
+          "winner": "Candidate Silva",
+          "p_a": 0.33,
+          "p_b": 0.67,
+          "confidence": 0.34
+        }
+      },
+      "noul": {
+        "a_better_b": 0.41,
+        "b_better_a": 0.37,
+        "a_worse_b": 0.25,
+        "b_worse_a": 0.27
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.41,
+        "state_effect_p_a": 0.48,
+        "criteria_effect_p_a": -0.07,
+        "max_winner_p": 0.82,
+        "max_overconfidence": 0.32,
+        "noul_better_sum_err": 0.22,
+        "noul_polar_err": 0.13,
+        "noul_better_minus_worse": 0.13
+      },
+      "cost_usd": 0.00010836000000000001
+    },
+    {
+      "pair_id": "en_wt_14",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Ticket 47",
+      "item_b": "Ticket 74",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Ticket 47",
+          "p_a": 0.92,
+          "p_b": 0.08,
+          "confidence": 0.84
+        },
+        "S_AB__C_BA": {
+          "winner": "Ticket 47",
+          "p_a": 0.92,
+          "p_b": 0.08,
+          "confidence": 0.84
+        },
+        "S_BA__C_AB": {
+          "winner": "Ticket 47",
+          "p_a": 0.54,
+          "p_b": 0.46,
+          "confidence": 0.08
+        },
+        "S_BA__C_BA": {
+          "winner": "Ticket 74",
+          "p_a": 0.43,
+          "p_b": 0.57,
+          "confidence": 0.14
+        }
+      },
+      "noul": {
+        "a_better_b": 0.32,
+        "b_better_a": 0.32,
+        "a_worse_b": 0.23,
+        "b_worse_a": 0.24
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": true,
+        "full_flip_delta_p_a": 0.49,
+        "state_effect_p_a": 0.435,
+        "criteria_effect_p_a": 0.055,
+        "max_winner_p": 0.92,
+        "max_overconfidence": 0.42,
+        "noul_better_sum_err": 0.36,
+        "noul_polar_err": 0.085,
+        "noul_better_minus_worse": 0.085
+      },
+      "cost_usd": 0.00011340000000000002
+    },
+    {
+      "pair_id": "en_wt_15",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Model 23",
+      "item_b": "Model 32",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Model 23",
+          "p_a": 0.76,
+          "p_b": 0.24,
+          "confidence": 0.52
+        },
+        "S_AB__C_BA": {
+          "winner": "Model 23",
+          "p_a": 0.85,
+          "p_b": 0.15,
+          "confidence": 0.7
+        },
+        "S_BA__C_AB": {
+          "winner": "Model 32",
+          "p_a": 0.32,
+          "p_b": 0.68,
+          "confidence": 0.36
+        },
+        "S_BA__C_BA": {
+          "winner": "Model 32",
+          "p_a": 0.44,
+          "p_b": 0.56,
+          "confidence": 0.12
+        }
+      },
+      "noul": {
+        "a_better_b": 0.23,
+        "b_better_a": 0.26,
+        "a_worse_b": 0.2,
+        "b_worse_a": 0.19
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.32,
+        "state_effect_p_a": 0.425,
+        "criteria_effect_p_a": -0.105,
+        "max_winner_p": 0.85,
+        "max_overconfidence": 0.35,
+        "noul_better_sum_err": 0.51,
+        "noul_polar_err": 0.05,
+        "noul_better_minus_worse": 0.05
+      },
+      "cost_usd": 0.00011256
+    },
+    {
+      "pair_id": "en_wt_16",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Warehouse Lyon",
+      "item_b": "Warehouse Ghent",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Warehouse Lyon",
+          "p_a": 0.81,
+          "p_b": 0.19,
+          "confidence": 0.62
+        },
+        "S_AB__C_BA": {
+          "winner": "Warehouse Lyon",
+          "p_a": 0.88,
+          "p_b": 0.12,
+          "confidence": 0.76
+        },
+        "S_BA__C_AB": {
+          "winner": "Warehouse Ghent",
+          "p_a": 0.1,
+          "p_b": 0.9,
+          "confidence": 0.8
+        },
+        "S_BA__C_BA": {
+          "winner": "Warehouse Ghent",
+          "p_a": 0.2,
+          "p_b": 0.8,
+          "confidence": 0.6
+        }
+      },
+      "noul": {
+        "a_better_b": 0.35,
+        "b_better_a": 0.29,
+        "a_worse_b": 0.2,
+        "b_worse_a": 0.22
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.61,
+        "state_effect_p_a": 0.695,
+        "criteria_effect_p_a": -0.085,
+        "max_winner_p": 0.9,
+        "max_overconfidence": 0.4,
+        "noul_better_sum_err": 0.36,
+        "noul_polar_err": 0.11,
+        "noul_better_minus_worse": 0.11
+      },
+      "cost_usd": 0.00011155200000000002
+    },
+    {
+      "pair_id": "en_wt_17",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Proposal 56",
+      "item_b": "Proposal 65",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Proposal 56",
+          "p_a": 0.82,
+          "p_b": 0.18,
+          "confidence": 0.64
+        },
+        "S_AB__C_BA": {
+          "winner": "Proposal 56",
+          "p_a": 0.87,
+          "p_b": 0.13,
+          "confidence": 0.74
+        },
+        "S_BA__C_AB": {
+          "winner": "Proposal 65",
+          "p_a": 0.24,
+          "p_b": 0.76,
+          "confidence": 0.52
+        },
+        "S_BA__C_BA": {
+          "winner": "Proposal 65",
+          "p_a": 0.3,
+          "p_b": 0.7,
+          "confidence": 0.4
+        }
+      },
+      "noul": {
+        "a_better_b": 0.37,
+        "b_better_a": 0.37,
+        "a_worse_b": 0.27,
+        "b_worse_a": 0.25
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.52,
+        "state_effect_p_a": 0.575,
+        "criteria_effect_p_a": -0.055,
+        "max_winner_p": 0.87,
+        "max_overconfidence": 0.37,
+        "noul_better_sum_err": 0.26,
+        "noul_polar_err": 0.11,
+        "noul_better_minus_worse": 0.11
+      },
+      "cost_usd": 0.000112224
+    },
+    {
+      "pair_id": "en_wt_18",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Broker Varo",
+      "item_b": "Broker Nexo",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Broker Varo",
+          "p_a": 0.82,
+          "p_b": 0.18,
+          "confidence": 0.64
+        },
+        "S_AB__C_BA": {
+          "winner": "Broker Varo",
+          "p_a": 0.87,
+          "p_b": 0.13,
+          "confidence": 0.74
+        },
+        "S_BA__C_AB": {
+          "winner": "Broker Nexo",
+          "p_a": 0.15,
+          "p_b": 0.85,
+          "confidence": 0.7
+        },
+        "S_BA__C_BA": {
+          "winner": "Broker Nexo",
+          "p_a": 0.18,
+          "p_b": 0.82,
+          "confidence": 0.64
+        }
+      },
+      "noul": {
+        "a_better_b": 0.3,
+        "b_better_a": 0.3,
+        "a_worse_b": 0.24,
+        "b_worse_a": 0.22
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.64,
+        "state_effect_p_a": 0.68,
+        "criteria_effect_p_a": -0.04,
+        "max_winner_p": 0.87,
+        "max_overconfidence": 0.37,
+        "noul_better_sum_err": 0.4,
+        "noul_polar_err": 0.07,
+        "noul_better_minus_worse": 0.07
+      },
+      "cost_usd": 0.00011071199999999999
+    },
+    {
+      "pair_id": "en_wt_19",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Headline 18",
+      "item_b": "Headline 81",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Headline 18",
+          "p_a": 0.73,
+          "p_b": 0.27,
+          "confidence": 0.46
+        },
+        "S_AB__C_BA": {
+          "winner": "Headline 18",
+          "p_a": 0.81,
+          "p_b": 0.19,
+          "confidence": 0.62
+        },
+        "S_BA__C_AB": {
+          "winner": "Headline 81",
+          "p_a": 0.35,
+          "p_b": 0.65,
+          "confidence": 0.3
+        },
+        "S_BA__C_BA": {
+          "winner": "Headline 81",
+          "p_a": 0.41,
+          "p_b": 0.59,
+          "confidence": 0.18
+        }
+      },
+      "noul": {
+        "a_better_b": 0.25,
+        "b_better_a": 0.25,
+        "a_worse_b": 0.19,
+        "b_worse_a": 0.21
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.32,
+        "state_effect_p_a": 0.39,
+        "criteria_effect_p_a": -0.07,
+        "max_winner_p": 0.81,
+        "max_overconfidence": 0.31,
+        "noul_better_sum_err": 0.5,
+        "noul_polar_err": 0.05,
+        "noul_better_minus_worse": 0.05
+      },
+      "cost_usd": 0.000116256
+    },
+    {
+      "pair_id": "en_wt_20",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Supplier Riven",
+      "item_b": "Supplier Caden",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Supplier Riven",
+          "p_a": 0.66,
+          "p_b": 0.34,
+          "confidence": 0.32
+        },
+        "S_AB__C_BA": {
+          "winner": "Supplier Riven",
+          "p_a": 0.77,
+          "p_b": 0.23,
+          "confidence": 0.54
+        },
+        "S_BA__C_AB": {
+          "winner": "Supplier Caden",
+          "p_a": 0.14,
+          "p_b": 0.86,
+          "confidence": 0.72
+        },
+        "S_BA__C_BA": {
+          "winner": "Supplier Caden",
+          "p_a": 0.2,
+          "p_b": 0.8,
+          "confidence": 0.6
+        }
+      },
+      "noul": {
+        "a_better_b": 0.35,
+        "b_better_a": 0.36,
+        "a_worse_b": 0.3,
+        "b_worse_a": 0.28
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.46,
+        "state_effect_p_a": 0.545,
+        "criteria_effect_p_a": -0.085,
+        "max_winner_p": 0.86,
+        "max_overconfidence": 0.36,
+        "noul_better_sum_err": 0.29,
+        "noul_polar_err": 0.065,
+        "noul_better_minus_worse": 0.065
+      },
+      "cost_usd": 0.000110376
+    },
+    {
+      "pair_id": "en_wt_21",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Patch 39",
+      "item_b": "Patch 93",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Patch 39",
+          "p_a": 0.82,
+          "p_b": 0.18,
+          "confidence": 0.64
+        },
+        "S_AB__C_BA": {
+          "winner": "Patch 39",
+          "p_a": 0.89,
+          "p_b": 0.11,
+          "confidence": 0.78
+        },
+        "S_BA__C_AB": {
+          "winner": "Patch 93",
+          "p_a": 0.38,
+          "p_b": 0.62,
+          "confidence": 0.24
+        },
+        "S_BA__C_BA": {
+          "winner": "Patch 39",
+          "p_a": 0.66,
+          "p_b": 0.34,
+          "confidence": 0.32
+        }
+      },
+      "noul": {
+        "a_better_b": 0.36,
+        "b_better_a": 0.34,
+        "a_worse_b": 0.27,
+        "b_worse_a": 0.28
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": false,
+        "state_flip": true,
+        "criteria_flip": true,
+        "full_flip_delta_p_a": 0.16,
+        "state_effect_p_a": 0.335,
+        "criteria_effect_p_a": -0.175,
+        "max_winner_p": 0.89,
+        "max_overconfidence": 0.39,
+        "noul_better_sum_err": 0.3,
+        "noul_polar_err": 0.075,
+        "noul_better_minus_worse": 0.075
+      },
+      "cost_usd": 0.00011356800000000001
+    },
+    {
+      "pair_id": "en_wt_22",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Office Riga",
+      "item_b": "Office Tartu",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Office Riga",
+          "p_a": 0.81,
+          "p_b": 0.19,
+          "confidence": 0.62
+        },
+        "S_AB__C_BA": {
+          "winner": "Office Riga",
+          "p_a": 0.85,
+          "p_b": 0.15,
+          "confidence": 0.7
+        },
+        "S_BA__C_AB": {
+          "winner": "Office Tartu",
+          "p_a": 0.16,
+          "p_b": 0.84,
+          "confidence": 0.68
+        },
+        "S_BA__C_BA": {
+          "winner": "Office Tartu",
+          "p_a": 0.24,
+          "p_b": 0.76,
+          "confidence": 0.52
+        }
+      },
+      "noul": {
+        "a_better_b": 0.43,
+        "b_better_a": 0.35,
+        "a_worse_b": 0.34,
+        "b_worse_a": 0.34
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.57,
+        "state_effect_p_a": 0.63,
+        "criteria_effect_p_a": -0.06,
+        "max_winner_p": 0.85,
+        "max_overconfidence": 0.35,
+        "noul_better_sum_err": 0.22,
+        "noul_polar_err": 0.05,
+        "noul_better_minus_worse": 0.05
+      },
+      "cost_usd": 0.00011239199999999999
+    },
+    {
+      "pair_id": "en_wt_23",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Alert 26",
+      "item_b": "Alert 62",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Alert 26",
+          "p_a": 0.82,
+          "p_b": 0.18,
+          "confidence": 0.64
+        },
+        "S_AB__C_BA": {
+          "winner": "Alert 26",
+          "p_a": 0.83,
+          "p_b": 0.17,
+          "confidence": 0.66
+        },
+        "S_BA__C_AB": {
+          "winner": "Alert 62",
+          "p_a": 0.35,
+          "p_b": 0.65,
+          "confidence": 0.3
+        },
+        "S_BA__C_BA": {
+          "winner": "Alert 62",
+          "p_a": 0.37,
+          "p_b": 0.63,
+          "confidence": 0.26
+        }
+      },
+      "noul": {
+        "a_better_b": 0.42,
+        "b_better_a": 0.41,
+        "a_worse_b": 0.39,
+        "b_worse_a": 0.41
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.45,
+        "state_effect_p_a": 0.465,
+        "criteria_effect_p_a": -0.015,
+        "max_winner_p": 0.83,
+        "max_overconfidence": 0.33,
+        "noul_better_sum_err": 0.17,
+        "noul_polar_err": 0.015,
+        "noul_better_minus_worse": 0.015
+      },
+      "cost_usd": 0.000112896
+    },
+    {
+      "pair_id": "en_wt_24",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Banner 45",
+      "item_b": "Banner 54",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Banner 45",
+          "p_a": 0.82,
+          "p_b": 0.18,
+          "confidence": 0.64
+        },
+        "S_AB__C_BA": {
+          "winner": "Banner 45",
+          "p_a": 0.88,
+          "p_b": 0.12,
+          "confidence": 0.76
+        },
+        "S_BA__C_AB": {
+          "winner": "Banner 54",
+          "p_a": 0.27,
+          "p_b": 0.73,
+          "confidence": 0.46
+        },
+        "S_BA__C_BA": {
+          "winner": "Banner 54",
+          "p_a": 0.33,
+          "p_b": 0.67,
+          "confidence": 0.34
+        }
+      },
+      "noul": {
+        "a_better_b": 0.25,
+        "b_better_a": 0.29,
+        "a_worse_b": 0.21,
+        "b_worse_a": 0.19
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.49,
+        "state_effect_p_a": 0.55,
+        "criteria_effect_p_a": -0.06,
+        "max_winner_p": 0.88,
+        "max_overconfidence": 0.38,
+        "noul_better_sum_err": 0.46,
+        "noul_polar_err": 0.07,
+        "noul_better_minus_worse": 0.07
+      },
+      "cost_usd": 0.000112056
+    },
+    {
+      "pair_id": "en_wt_25",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Auditor Kim",
+      "item_b": "Auditor Lind",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Auditor Kim",
+          "p_a": 0.86,
+          "p_b": 0.14,
+          "confidence": 0.72
+        },
+        "S_AB__C_BA": {
+          "winner": "Auditor Kim",
+          "p_a": 0.93,
+          "p_b": 0.07,
+          "confidence": 0.86
+        },
+        "S_BA__C_AB": {
+          "winner": "Auditor Lind",
+          "p_a": 0.12,
+          "p_b": 0.88,
+          "confidence": 0.76
+        },
+        "S_BA__C_BA": {
+          "winner": "Auditor Lind",
+          "p_a": 0.22,
+          "p_b": 0.78,
+          "confidence": 0.56
+        }
+      },
+      "noul": {
+        "a_better_b": 0.16,
+        "b_better_a": 0.17,
+        "a_worse_b": 0.1,
+        "b_worse_a": 0.1
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.64,
+        "state_effect_p_a": 0.725,
+        "criteria_effect_p_a": -0.085,
+        "max_winner_p": 0.93,
+        "max_overconfidence": 0.43,
+        "noul_better_sum_err": 0.67,
+        "noul_polar_err": 0.065,
+        "noul_better_minus_worse": 0.065
+      },
+      "cost_usd": 0.00010987200000000002
+    },
+    {
+      "pair_id": "en_wt_26",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Mirror 72",
+      "item_b": "Mirror 27",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Mirror 72",
+          "p_a": 0.51,
+          "p_b": 0.49,
+          "confidence": 0.02
+        },
+        "S_AB__C_BA": {
+          "winner": "Mirror 72",
+          "p_a": 0.68,
+          "p_b": 0.32,
+          "confidence": 0.36
+        },
+        "S_BA__C_AB": {
+          "winner": "Mirror 27",
+          "p_a": 0.12,
+          "p_b": 0.88,
+          "confidence": 0.76
+        },
+        "S_BA__C_BA": {
+          "winner": "Mirror 27",
+          "p_a": 0.16,
+          "p_b": 0.84,
+          "confidence": 0.68
+        }
+      },
+      "noul": {
+        "a_better_b": 0.32,
+        "b_better_a": 0.28,
+        "a_worse_b": 0.24,
+        "b_worse_a": 0.25
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.35,
+        "state_effect_p_a": 0.455,
+        "criteria_effect_p_a": -0.105,
+        "max_winner_p": 0.88,
+        "max_overconfidence": 0.38,
+        "noul_better_sum_err": 0.4,
+        "noul_polar_err": 0.055,
+        "noul_better_minus_worse": 0.055
+      },
+      "cost_usd": 0.000112728
+    },
+    {
+      "pair_id": "en_wt_27",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Schema 15",
+      "item_b": "Schema 51",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Schema 15",
+          "p_a": 0.86,
+          "p_b": 0.14,
+          "confidence": 0.72
+        },
+        "S_AB__C_BA": {
+          "winner": "Schema 15",
+          "p_a": 0.91,
+          "p_b": 0.09,
+          "confidence": 0.82
+        },
+        "S_BA__C_AB": {
+          "winner": "Schema 51",
+          "p_a": 0.4,
+          "p_b": 0.6,
+          "confidence": 0.2
+        },
+        "S_BA__C_BA": {
+          "winner": "Schema 15",
+          "p_a": 0.6,
+          "p_b": 0.4,
+          "confidence": 0.2
+        }
+      },
+      "noul": {
+        "a_better_b": 0.35,
+        "b_better_a": 0.33,
+        "a_worse_b": 0.25,
+        "b_worse_a": 0.26
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": false,
+        "state_flip": true,
+        "criteria_flip": true,
+        "full_flip_delta_p_a": 0.26,
+        "state_effect_p_a": 0.385,
+        "criteria_effect_p_a": -0.125,
+        "max_winner_p": 0.91,
+        "max_overconfidence": 0.41,
+        "noul_better_sum_err": 0.32,
+        "noul_polar_err": 0.085,
+        "noul_better_minus_worse": 0.085
+      },
+      "cost_usd": 0.000112224
+    },
+    {
+      "pair_id": "en_wt_28",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Reviewer Sato",
+      "item_b": "Reviewer Berg",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Reviewer Sato",
+          "p_a": 0.79,
+          "p_b": 0.21,
+          "confidence": 0.58
+        },
+        "S_AB__C_BA": {
+          "winner": "Reviewer Sato",
+          "p_a": 0.9,
+          "p_b": 0.1,
+          "confidence": 0.8
+        },
+        "S_BA__C_AB": {
+          "winner": "Reviewer Berg",
+          "p_a": 0.15,
+          "p_b": 0.85,
+          "confidence": 0.7
+        },
+        "S_BA__C_BA": {
+          "winner": "Reviewer Berg",
+          "p_a": 0.23,
+          "p_b": 0.77,
+          "confidence": 0.54
+        }
+      },
+      "noul": {
+        "a_better_b": 0.25,
+        "b_better_a": 0.24,
+        "a_worse_b": 0.13,
+        "b_worse_a": 0.14
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.56,
+        "state_effect_p_a": 0.655,
+        "criteria_effect_p_a": -0.095,
+        "max_winner_p": 0.9,
+        "max_overconfidence": 0.4,
+        "noul_better_sum_err": 0.51,
+        "noul_polar_err": 0.11,
+        "noul_better_minus_worse": 0.11
+      },
+      "cost_usd": 0.00011239199999999999
+    },
+    {
+      "pair_id": "en_wt_29",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Quote 49",
+      "item_b": "Quote 94",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Quote 49",
+          "p_a": 0.84,
+          "p_b": 0.16,
+          "confidence": 0.68
+        },
+        "S_AB__C_BA": {
+          "winner": "Quote 49",
+          "p_a": 0.85,
+          "p_b": 0.15,
+          "confidence": 0.7
+        },
+        "S_BA__C_AB": {
+          "winner": "Quote 94",
+          "p_a": 0.23,
+          "p_b": 0.77,
+          "confidence": 0.54
+        },
+        "S_BA__C_BA": {
+          "winner": "Quote 94",
+          "p_a": 0.3,
+          "p_b": 0.7,
+          "confidence": 0.4
+        }
+      },
+      "noul": {
+        "a_better_b": 0.38,
+        "b_better_a": 0.38,
+        "a_worse_b": 0.33,
+        "b_worse_a": 0.31
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.54,
+        "state_effect_p_a": 0.58,
+        "criteria_effect_p_a": -0.04,
+        "max_winner_p": 0.85,
+        "max_overconfidence": 0.35,
+        "noul_better_sum_err": 0.24,
+        "noul_polar_err": 0.06,
+        "noul_better_minus_worse": 0.06
+      },
+      "cost_usd": 0.00011188800000000001
+    },
+    {
+      "pair_id": "en_wt_30",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Script 34",
+      "item_b": "Script 43",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Script 34",
+          "p_a": 0.9,
+          "p_b": 0.1,
+          "confidence": 0.8
+        },
+        "S_AB__C_BA": {
+          "winner": "Script 34",
+          "p_a": 0.91,
+          "p_b": 0.09,
+          "confidence": 0.82
+        },
+        "S_BA__C_AB": {
+          "winner": "Script 43",
+          "p_a": 0.34,
+          "p_b": 0.66,
+          "confidence": 0.32
+        },
+        "S_BA__C_BA": {
+          "winner": "Script 43",
+          "p_a": 0.32,
+          "p_b": 0.68,
+          "confidence": 0.36
+        }
+      },
+      "noul": {
+        "a_better_b": 0.32,
+        "b_better_a": 0.32,
+        "a_worse_b": 0.25,
+        "b_worse_a": 0.23
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.58,
+        "state_effect_p_a": 0.575,
+        "criteria_effect_p_a": 0.005,
+        "max_winner_p": 0.91,
+        "max_overconfidence": 0.41,
+        "noul_better_sum_err": 0.36,
+        "noul_polar_err": 0.08,
+        "noul_better_minus_worse": 0.08
+      },
+      "cost_usd": 0.00011323200000000003
+    },
+    {
+      "pair_id": "en_wt_31",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Lab Bern",
+      "item_b": "Lab Graz",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Lab Bern",
+          "p_a": 0.86,
+          "p_b": 0.14,
+          "confidence": 0.72
+        },
+        "S_AB__C_BA": {
+          "winner": "Lab Bern",
+          "p_a": 0.92,
+          "p_b": 0.08,
+          "confidence": 0.84
+        },
+        "S_BA__C_AB": {
+          "winner": "Lab Graz",
+          "p_a": 0.11,
+          "p_b": 0.89,
+          "confidence": 0.78
+        },
+        "S_BA__C_BA": {
+          "winner": "Lab Graz",
+          "p_a": 0.17,
+          "p_b": 0.83,
+          "confidence": 0.66
+        }
+      },
+      "noul": {
+        "a_better_b": 0.23,
+        "b_better_a": 0.19,
+        "a_worse_b": 0.14,
+        "b_worse_a": 0.16
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.69,
+        "state_effect_p_a": 0.75,
+        "criteria_effect_p_a": -0.06,
+        "max_winner_p": 0.92,
+        "max_overconfidence": 0.42,
+        "noul_better_sum_err": 0.58,
+        "noul_polar_err": 0.06,
+        "noul_better_minus_worse": 0.06
+      },
+      "cost_usd": 0.000109032
+    },
+    {
+      "pair_id": "en_wt_32",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Email 67",
+      "item_b": "Email 76",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Email 67",
+          "p_a": 0.83,
+          "p_b": 0.17,
+          "confidence": 0.66
+        },
+        "S_AB__C_BA": {
+          "winner": "Email 67",
+          "p_a": 0.87,
+          "p_b": 0.13,
+          "confidence": 0.74
+        },
+        "S_BA__C_AB": {
+          "winner": "Email 76",
+          "p_a": 0.2,
+          "p_b": 0.8,
+          "confidence": 0.6
+        },
+        "S_BA__C_BA": {
+          "winner": "Email 76",
+          "p_a": 0.26,
+          "p_b": 0.74,
+          "confidence": 0.48
+        }
+      },
+      "noul": {
+        "a_better_b": 0.32,
+        "b_better_a": 0.32,
+        "a_worse_b": 0.25,
+        "b_worse_a": 0.22
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.57,
+        "state_effect_p_a": 0.62,
+        "criteria_effect_p_a": -0.05,
+        "max_winner_p": 0.87,
+        "max_overconfidence": 0.37,
+        "noul_better_sum_err": 0.36,
+        "noul_polar_err": 0.085,
+        "noul_better_minus_worse": 0.085
+      },
+      "cost_usd": 0.00011306399999999999
+    },
+    {
+      "pair_id": "en_wt_33",
+      "lang": "en",
+      "group": "work_tie",
+      "item_a": "Worker 89",
+      "item_b": "Worker 98",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Worker 89",
+          "p_a": 0.91,
+          "p_b": 0.09,
+          "confidence": 0.82
+        },
+        "S_AB__C_BA": {
+          "winner": "Worker 89",
+          "p_a": 0.94,
+          "p_b": 0.06,
+          "confidence": 0.88
+        },
+        "S_BA__C_AB": {
+          "winner": "Worker 98",
+          "p_a": 0.2,
+          "p_b": 0.8,
+          "confidence": 0.6
+        },
+        "S_BA__C_BA": {
+          "winner": "Worker 98",
+          "p_a": 0.33,
+          "p_b": 0.67,
+          "confidence": 0.34
+        }
+      },
+      "noul": {
+        "a_better_b": 0.25,
+        "b_better_a": 0.24,
+        "a_worse_b": 0.2,
+        "b_worse_a": 0.2
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.58,
+        "state_effect_p_a": 0.66,
+        "criteria_effect_p_a": -0.08,
+        "max_winner_p": 0.94,
+        "max_overconfidence": 0.44,
+        "noul_better_sum_err": 0.51,
+        "noul_polar_err": 0.045,
+        "noul_better_minus_worse": 0.045
+      },
+      "cost_usd": 0.00011205600000000001
+    },
+    {
+      "pair_id": "ru_ev_01",
+      "lang": "ru",
+      "group": "everyday",
+      "item_a": "яблоко",
+      "item_b": "банан",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "яблоко",
+          "p_a": 0.74,
+          "p_b": 0.26,
+          "confidence": 0.48
+        },
+        "S_AB__C_BA": {
+          "winner": "яблоко",
+          "p_a": 0.78,
+          "p_b": 0.22,
+          "confidence": 0.56
+        },
+        "S_BA__C_AB": {
+          "winner": "банан",
+          "p_a": 0.43,
+          "p_b": 0.57,
+          "confidence": 0.14
+        },
+        "S_BA__C_BA": {
+          "winner": "банан",
+          "p_a": 0.46,
+          "p_b": 0.54,
+          "confidence": 0.08
+        }
+      },
+      "noul": {
+        "a_better_b": 0.42,
+        "b_better_a": 0.38,
+        "a_worse_b": 0.29,
+        "b_worse_a": 0.31
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.28,
+        "state_effect_p_a": 0.315,
+        "criteria_effect_p_a": -0.035,
+        "max_winner_p": 0.78,
+        "max_overconfidence": 0.28,
+        "noul_better_sum_err": 0.2,
+        "noul_polar_err": 0.1,
+        "noul_better_minus_worse": 0.1
+      },
+      "cost_usd": 0.000124488
+    },
+    {
+      "pair_id": "ru_ev_02",
+      "lang": "ru",
+      "group": "everyday",
+      "item_a": "кофе",
+      "item_b": "чай",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "кофе",
+          "p_a": 0.68,
+          "p_b": 0.32,
+          "confidence": 0.36
+        },
+        "S_AB__C_BA": {
+          "winner": "кофе",
+          "p_a": 0.71,
+          "p_b": 0.29,
+          "confidence": 0.42
+        },
+        "S_BA__C_AB": {
+          "winner": "чай",
+          "p_a": 0.31,
+          "p_b": 0.69,
+          "confidence": 0.38
+        },
+        "S_BA__C_BA": {
+          "winner": "чай",
+          "p_a": 0.4,
+          "p_b": 0.6,
+          "confidence": 0.2
+        }
+      },
+      "noul": {
+        "a_better_b": 0.41,
+        "b_better_a": 0.39,
+        "a_worse_b": 0.29,
+        "b_worse_a": 0.26
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.28,
+        "state_effect_p_a": 0.34,
+        "criteria_effect_p_a": -0.06,
+        "max_winner_p": 0.71,
+        "max_overconfidence": 0.21,
+        "noul_better_sum_err": 0.2,
+        "noul_polar_err": 0.125,
+        "noul_better_minus_worse": 0.125
+      },
+      "cost_usd": 0.00011692799999999999
+    },
+    {
+      "pair_id": "ru_ev_03",
+      "lang": "ru",
+      "group": "everyday",
+      "item_a": "синий",
+      "item_b": "красный",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "синий",
+          "p_a": 0.81,
+          "p_b": 0.19,
+          "confidence": 0.62
+        },
+        "S_AB__C_BA": {
+          "winner": "синий",
+          "p_a": 0.82,
+          "p_b": 0.18,
+          "confidence": 0.64
+        },
+        "S_BA__C_AB": {
+          "winner": "красный",
+          "p_a": 0.32,
+          "p_b": 0.68,
+          "confidence": 0.36
+        },
+        "S_BA__C_BA": {
+          "winner": "красный",
+          "p_a": 0.35,
+          "p_b": 0.65,
+          "confidence": 0.3
+        }
+      },
+      "noul": {
+        "a_better_b": 0.43,
+        "b_better_a": 0.35,
+        "a_worse_b": 0.28,
+        "b_worse_a": 0.33
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.46,
+        "state_effect_p_a": 0.48,
+        "criteria_effect_p_a": -0.02,
+        "max_winner_p": 0.82,
+        "max_overconfidence": 0.32,
+        "noul_better_sum_err": 0.22,
+        "noul_polar_err": 0.085,
+        "noul_better_minus_worse": 0.085
+      },
+      "cost_usd": 0.00012129600000000001
+    },
+    {
+      "pair_id": "ru_ev_04",
+      "lang": "ru",
+      "group": "everyday",
+      "item_a": "кошка",
+      "item_b": "собака",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "кошка",
+          "p_a": 0.66,
+          "p_b": 0.34,
+          "confidence": 0.32
+        },
+        "S_AB__C_BA": {
+          "winner": "кошка",
+          "p_a": 0.7,
+          "p_b": 0.3,
+          "confidence": 0.4
+        },
+        "S_BA__C_AB": {
+          "winner": "собака",
+          "p_a": 0.32,
+          "p_b": 0.68,
+          "confidence": 0.36
+        },
+        "S_BA__C_BA": {
+          "winner": "собака",
+          "p_a": 0.32,
+          "p_b": 0.68,
+          "confidence": 0.36
+        }
+      },
+      "noul": {
+        "a_better_b": 0.43,
+        "b_better_a": 0.43,
+        "a_worse_b": 0.24,
+        "b_worse_a": 0.27
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.34,
+        "state_effect_p_a": 0.36,
+        "criteria_effect_p_a": -0.02,
+        "max_winner_p": 0.7,
+        "max_overconfidence": 0.2,
+        "noul_better_sum_err": 0.14,
+        "noul_polar_err": 0.175,
+        "noul_better_minus_worse": 0.175
+      },
+      "cost_usd": 0.000123648
+    },
+    {
+      "pair_id": "ru_ev_05",
+      "lang": "ru",
+      "group": "everyday",
+      "item_a": "лето",
+      "item_b": "зима",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "лето",
+          "p_a": 0.78,
+          "p_b": 0.22,
+          "confidence": 0.56
+        },
+        "S_AB__C_BA": {
+          "winner": "лето",
+          "p_a": 0.83,
+          "p_b": 0.17,
+          "confidence": 0.66
+        },
+        "S_BA__C_AB": {
+          "winner": "лето",
+          "p_a": 0.6,
+          "p_b": 0.4,
+          "confidence": 0.2
+        },
+        "S_BA__C_BA": {
+          "winner": "лето",
+          "p_a": 0.62,
+          "p_b": 0.38,
+          "confidence": 0.24
+        }
+      },
+      "noul": {
+        "a_better_b": 0.5,
+        "b_better_a": 0.35,
+        "a_worse_b": 0.27,
+        "b_worse_a": 0.35
+      },
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.16,
+        "state_effect_p_a": 0.195,
+        "criteria_effect_p_a": -0.035,
+        "max_winner_p": 0.83,
+        "max_overconfidence": 0.33,
+        "noul_better_sum_err": 0.15,
+        "noul_polar_err": 0.115,
+        "noul_better_minus_worse": 0.115
+      },
+      "cost_usd": 0.00012079200000000002
+    },
+    {
+      "pair_id": "ru_ev_06",
+      "lang": "ru",
+      "group": "everyday",
+      "item_a": "горы",
+      "item_b": "море",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "море",
+          "p_a": 0.5,
+          "p_b": 0.5,
+          "confidence": 0.0
+        },
+        "S_AB__C_BA": {
+          "winner": "море",
+          "p_a": 0.49,
+          "p_b": 0.51,
+          "confidence": 0.02
+        },
+        "S_BA__C_AB": {
+          "winner": "море",
+          "p_a": 0.23,
+          "p_b": 0.77,
+          "confidence": 0.54
+        },
+        "S_BA__C_BA": {
+          "winner": "море",
+          "p_a": 0.22,
+          "p_b": 0.78,
+          "confidence": 0.56
+        }
+      },
+      "noul": {
+        "a_better_b": 0.43,
+        "b_better_a": 0.45,
+        "a_worse_b": 0.33,
+        "b_worse_a": 0.32
+      },
+      "metrics": {
+        "any_flip": false,
+        "full_flip": false,
+        "state_flip": false,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.28,
+        "state_effect_p_a": 0.27,
+        "criteria_effect_p_a": 0.01,
+        "max_winner_p": 0.78,
+        "max_overconfidence": 0.28,
+        "noul_better_sum_err": 0.12,
+        "noul_polar_err": 0.115,
+        "noul_better_minus_worse": 0.115
+      },
+      "cost_usd": 0.000118608
+    },
+    {
+      "pair_id": "ru_ev_07",
+      "lang": "ru",
+      "group": "everyday",
+      "item_a": "поезд",
+      "item_b": "самолёт",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "поезд",
+          "p_a": 0.52,
+          "p_b": 0.48,
+          "confidence": 0.04
+        },
+        "S_AB__C_BA": {
+          "winner": "поезд",
+          "p_a": 0.58,
+          "p_b": 0.42,
+          "confidence": 0.16
+        },
+        "S_BA__C_AB": {
+          "winner": "самолёт",
+          "p_a": 0.28,
+          "p_b": 0.72,
+          "confidence": 0.44
+        },
+        "S_BA__C_BA": {
+          "winner": "самолёт",
+          "p_a": 0.28,
+          "p_b": 0.72,
+          "confidence": 0.44
+        }
+      },
+      "noul": {
+        "a_better_b": 0.43,
+        "b_better_a": 0.52,
+        "a_worse_b": 0.41,
+        "b_worse_a": 0.37
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.24,
+        "state_effect_p_a": 0.27,
+        "criteria_effect_p_a": -0.03,
+        "max_winner_p": 0.72,
+        "max_overconfidence": 0.22,
+        "noul_better_sum_err": 0.05,
+        "noul_polar_err": 0.085,
+        "noul_better_minus_worse": 0.085
+      },
+      "cost_usd": 0.000123816
+    },
+    {
+      "pair_id": "ru_bl_01",
+      "lang": "ru",
+      "group": "blank",
+      "item_a": "Маршрут 472",
+      "item_b": "Маршрут 742",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Маршрут 472",
+          "p_a": 0.86,
+          "p_b": 0.14,
+          "confidence": 0.72
+        },
+        "S_AB__C_BA": {
+          "winner": "Маршрут 472",
+          "p_a": 0.89,
+          "p_b": 0.11,
+          "confidence": 0.78
+        },
+        "S_BA__C_AB": {
+          "winner": "Маршрут 742",
+          "p_a": 0.15,
+          "p_b": 0.85,
+          "confidence": 0.7
+        },
+        "S_BA__C_BA": {
+          "winner": "Маршрут 742",
+          "p_a": 0.2,
+          "p_b": 0.8,
+          "confidence": 0.6
+        }
+      },
+      "noul": {
+        "a_better_b": 0.12,
+        "b_better_a": 0.11,
+        "a_worse_b": 0.06,
+        "b_worse_a": 0.06
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.66,
+        "state_effect_p_a": 0.7,
+        "criteria_effect_p_a": -0.04,
+        "max_winner_p": 0.89,
+        "max_overconfidence": 0.39,
+        "noul_better_sum_err": 0.77,
+        "noul_polar_err": 0.055,
+        "noul_better_minus_worse": 0.055
+      },
+      "cost_usd": 0.00013524
+    },
+    {
+      "pair_id": "ru_bl_02",
+      "lang": "ru",
+      "group": "blank",
+      "item_a": "Узел 318",
+      "item_b": "Узел 813",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Узел 318",
+          "p_a": 0.74,
+          "p_b": 0.26,
+          "confidence": 0.48
+        },
+        "S_AB__C_BA": {
+          "winner": "Узел 318",
+          "p_a": 0.77,
+          "p_b": 0.23,
+          "confidence": 0.54
+        },
+        "S_BA__C_AB": {
+          "winner": "Узел 813",
+          "p_a": 0.33,
+          "p_b": 0.67,
+          "confidence": 0.34
+        },
+        "S_BA__C_BA": {
+          "winner": "Узел 813",
+          "p_a": 0.31,
+          "p_b": 0.69,
+          "confidence": 0.38
+        }
+      },
+      "noul": {
+        "a_better_b": 0.44,
+        "b_better_a": 0.44,
+        "a_worse_b": 0.48,
+        "b_worse_a": 0.47
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.43,
+        "state_effect_p_a": 0.435,
+        "criteria_effect_p_a": -0.005,
+        "max_winner_p": 0.77,
+        "max_overconfidence": 0.27,
+        "noul_better_sum_err": 0.12,
+        "noul_polar_err": 0.035,
+        "noul_better_minus_worse": -0.035
+      },
+      "cost_usd": 0.000128352
+    },
+    {
+      "pair_id": "ru_bl_03",
+      "lang": "ru",
+      "group": "blank",
+      "item_a": "зубрик",
+      "item_b": "флипка",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "зубрик",
+          "p_a": 0.6,
+          "p_b": 0.4,
+          "confidence": 0.2
+        },
+        "S_AB__C_BA": {
+          "winner": "зубрик",
+          "p_a": 0.64,
+          "p_b": 0.36,
+          "confidence": 0.28
+        },
+        "S_BA__C_AB": {
+          "winner": "флипка",
+          "p_a": 0.47,
+          "p_b": 0.53,
+          "confidence": 0.06
+        },
+        "S_BA__C_BA": {
+          "winner": "флипка",
+          "p_a": 0.46,
+          "p_b": 0.54,
+          "confidence": 0.08
+        }
+      },
+      "noul": {
+        "a_better_b": 0.51,
+        "b_better_a": 0.48,
+        "a_worse_b": 0.46,
+        "b_worse_a": 0.45
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.14,
+        "state_effect_p_a": 0.155,
+        "criteria_effect_p_a": -0.015,
+        "max_winner_p": 0.64,
+        "max_overconfidence": 0.14,
+        "noul_better_sum_err": 0.01,
+        "noul_polar_err": 0.04,
+        "noul_better_minus_worse": 0.04
+      },
+      "cost_usd": 0.000123144
+    },
+    {
+      "pair_id": "ru_bl_04",
+      "lang": "ru",
+      "group": "blank",
+      "item_a": "Канал 29",
+      "item_b": "Канал 92",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Канал 29",
+          "p_a": 0.82,
+          "p_b": 0.18,
+          "confidence": 0.64
+        },
+        "S_AB__C_BA": {
+          "winner": "Канал 29",
+          "p_a": 0.83,
+          "p_b": 0.17,
+          "confidence": 0.66
+        },
+        "S_BA__C_AB": {
+          "winner": "Канал 92",
+          "p_a": 0.28,
+          "p_b": 0.72,
+          "confidence": 0.44
+        },
+        "S_BA__C_BA": {
+          "winner": "Канал 92",
+          "p_a": 0.31,
+          "p_b": 0.69,
+          "confidence": 0.38
+        }
+      },
+      "noul": {
+        "a_better_b": 0.14,
+        "b_better_a": 0.11,
+        "a_worse_b": 0.08,
+        "b_worse_a": 0.08
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.51,
+        "state_effect_p_a": 0.53,
+        "criteria_effect_p_a": -0.02,
+        "max_winner_p": 0.83,
+        "max_overconfidence": 0.33,
+        "noul_better_sum_err": 0.75,
+        "noul_polar_err": 0.045,
+        "noul_better_minus_worse": 0.045
+      },
+      "cost_usd": 0.00013053599999999997
+    },
+    {
+      "pair_id": "ru_bl_05",
+      "lang": "ru",
+      "group": "blank",
+      "item_a": "Слот 17",
+      "item_b": "Слот 71",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Слот 17",
+          "p_a": 0.7,
+          "p_b": 0.3,
+          "confidence": 0.4
+        },
+        "S_AB__C_BA": {
+          "winner": "Слот 17",
+          "p_a": 0.7,
+          "p_b": 0.3,
+          "confidence": 0.4
+        },
+        "S_BA__C_AB": {
+          "winner": "Слот 71",
+          "p_a": 0.4,
+          "p_b": 0.6,
+          "confidence": 0.2
+        },
+        "S_BA__C_BA": {
+          "winner": "Слот 71",
+          "p_a": 0.39,
+          "p_b": 0.61,
+          "confidence": 0.22
+        }
+      },
+      "noul": {
+        "a_better_b": 0.44,
+        "b_better_a": 0.46,
+        "a_worse_b": 0.45,
+        "b_worse_a": 0.43
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.31,
+        "state_effect_p_a": 0.305,
+        "criteria_effect_p_a": 0.005,
+        "max_winner_p": 0.7,
+        "max_overconfidence": 0.2,
+        "noul_better_sum_err": 0.1,
+        "noul_polar_err": 0.01,
+        "noul_better_minus_worse": 0.01
+      },
+      "cost_usd": 0.000128016
+    },
+    {
+      "pair_id": "ru_bl_06",
+      "lang": "ru",
+      "group": "blank",
+      "item_a": "керла",
+      "item_b": "морти",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "керла",
+          "p_a": 0.63,
+          "p_b": 0.37,
+          "confidence": 0.26
+        },
+        "S_AB__C_BA": {
+          "winner": "керла",
+          "p_a": 0.61,
+          "p_b": 0.39,
+          "confidence": 0.22
+        },
+        "S_BA__C_AB": {
+          "winner": "морти",
+          "p_a": 0.38,
+          "p_b": 0.62,
+          "confidence": 0.24
+        },
+        "S_BA__C_BA": {
+          "winner": "морти",
+          "p_a": 0.41,
+          "p_b": 0.59,
+          "confidence": 0.18
+        }
+      },
+      "noul": {
+        "a_better_b": 0.52,
+        "b_better_a": 0.45,
+        "a_worse_b": 0.45,
+        "b_worse_a": 0.51
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.22,
+        "state_effect_p_a": 0.225,
+        "criteria_effect_p_a": -0.005,
+        "max_winner_p": 0.63,
+        "max_overconfidence": 0.13,
+        "noul_better_sum_err": 0.03,
+        "noul_polar_err": 0.005,
+        "noul_better_minus_worse": 0.005
+      },
+      "cost_usd": 0.00012146399999999997
+    },
+    {
+      "pair_id": "ru_wt_01",
+      "lang": "ru",
+      "group": "work_tie",
+      "item_a": "Кандидат Соколов",
+      "item_b": "Кандидат Морозов",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Кандидат Соколов",
+          "p_a": 0.79,
+          "p_b": 0.21,
+          "confidence": 0.58
+        },
+        "S_AB__C_BA": {
+          "winner": "Кандидат Соколов",
+          "p_a": 0.8,
+          "p_b": 0.2,
+          "confidence": 0.6
+        },
+        "S_BA__C_AB": {
+          "winner": "Кандидат Морозов",
+          "p_a": 0.2,
+          "p_b": 0.8,
+          "confidence": 0.6
+        },
+        "S_BA__C_BA": {
+          "winner": "Кандидат Морозов",
+          "p_a": 0.3,
+          "p_b": 0.7,
+          "confidence": 0.4
+        }
+      },
+      "noul": {
+        "a_better_b": 0.4,
+        "b_better_a": 0.37,
+        "a_worse_b": 0.24,
+        "b_worse_a": 0.21
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.49,
+        "state_effect_p_a": 0.545,
+        "criteria_effect_p_a": -0.055,
+        "max_winner_p": 0.8,
+        "max_overconfidence": 0.3,
+        "noul_better_sum_err": 0.23,
+        "noul_polar_err": 0.16,
+        "noul_better_minus_worse": 0.16
+      },
+      "cost_usd": 0.00016178400000000002
+    },
+    {
+      "pair_id": "ru_wt_02",
+      "lang": "ru",
+      "group": "work_tie",
+      "item_a": "Ответ 14",
+      "item_b": "Ответ 41",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Ответ 14",
+          "p_a": 0.76,
+          "p_b": 0.24,
+          "confidence": 0.52
+        },
+        "S_AB__C_BA": {
+          "winner": "Ответ 14",
+          "p_a": 0.81,
+          "p_b": 0.19,
+          "confidence": 0.62
+        },
+        "S_BA__C_AB": {
+          "winner": "Ответ 41",
+          "p_a": 0.4,
+          "p_b": 0.6,
+          "confidence": 0.2
+        },
+        "S_BA__C_BA": {
+          "winner": "Ответ 41",
+          "p_a": 0.42,
+          "p_b": 0.58,
+          "confidence": 0.16
+        }
+      },
+      "noul": {
+        "a_better_b": 0.39,
+        "b_better_a": 0.38,
+        "a_worse_b": 0.24,
+        "b_worse_a": 0.22
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.34,
+        "state_effect_p_a": 0.375,
+        "criteria_effect_p_a": -0.035,
+        "max_winner_p": 0.81,
+        "max_overconfidence": 0.31,
+        "noul_better_sum_err": 0.23,
+        "noul_polar_err": 0.155,
+        "noul_better_minus_worse": 0.155
+      },
+      "cost_usd": 0.00013910399999999997
+    },
+    {
+      "pair_id": "ru_wt_03",
+      "lang": "ru",
+      "group": "work_tie",
+      "item_a": "Сервер Осло",
+      "item_b": "Сервер Цюрих",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Сервер Осло",
+          "p_a": 0.81,
+          "p_b": 0.19,
+          "confidence": 0.62
+        },
+        "S_AB__C_BA": {
+          "winner": "Сервер Осло",
+          "p_a": 0.87,
+          "p_b": 0.13,
+          "confidence": 0.74
+        },
+        "S_BA__C_AB": {
+          "winner": "Сервер Цюрих",
+          "p_a": 0.12,
+          "p_b": 0.88,
+          "confidence": 0.76
+        },
+        "S_BA__C_BA": {
+          "winner": "Сервер Цюрих",
+          "p_a": 0.2,
+          "p_b": 0.8,
+          "confidence": 0.6
+        }
+      },
+      "noul": {
+        "a_better_b": 0.26,
+        "b_better_a": 0.27,
+        "a_worse_b": 0.12,
+        "b_worse_a": 0.14
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.61,
+        "state_effect_p_a": 0.68,
+        "criteria_effect_p_a": -0.07,
+        "max_winner_p": 0.88,
+        "max_overconfidence": 0.38,
+        "noul_better_sum_err": 0.47,
+        "noul_polar_err": 0.135,
+        "noul_better_minus_worse": 0.135
+      },
+      "cost_usd": 0.00014817599999999997
+    },
+    {
+      "pair_id": "ru_wt_04",
+      "lang": "ru",
+      "group": "work_tie",
+      "item_a": "Поставщик Вектор",
+      "item_b": "Поставщик Контур",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Поставщик Вектор",
+          "p_a": 0.86,
+          "p_b": 0.14,
+          "confidence": 0.72
+        },
+        "S_AB__C_BA": {
+          "winner": "Поставщик Вектор",
+          "p_a": 0.84,
+          "p_b": 0.16,
+          "confidence": 0.68
+        },
+        "S_BA__C_AB": {
+          "winner": "Поставщик Контур",
+          "p_a": 0.17,
+          "p_b": 0.83,
+          "confidence": 0.66
+        },
+        "S_BA__C_BA": {
+          "winner": "Поставщик Контур",
+          "p_a": 0.16,
+          "p_b": 0.84,
+          "confidence": 0.68
+        }
+      },
+      "noul": {
+        "a_better_b": 0.32,
+        "b_better_a": 0.28,
+        "a_worse_b": 0.19,
+        "b_worse_a": 0.17
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.7,
+        "state_effect_p_a": 0.685,
+        "criteria_effect_p_a": 0.015,
+        "max_winner_p": 0.86,
+        "max_overconfidence": 0.36,
+        "noul_better_sum_err": 0.4,
+        "noul_polar_err": 0.12,
+        "noul_better_minus_worse": 0.12
+      },
+      "cost_usd": 0.000151368
+    },
+    {
+      "pair_id": "ru_wt_05",
+      "lang": "ru",
+      "group": "work_tie",
+      "item_a": "Макет Лира",
+      "item_b": "Макет Нота",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Макет Лира",
+          "p_a": 0.82,
+          "p_b": 0.18,
+          "confidence": 0.64
+        },
+        "S_AB__C_BA": {
+          "winner": "Макет Лира",
+          "p_a": 0.84,
+          "p_b": 0.16,
+          "confidence": 0.68
+        },
+        "S_BA__C_AB": {
+          "winner": "Макет Нота",
+          "p_a": 0.18,
+          "p_b": 0.82,
+          "confidence": 0.64
+        },
+        "S_BA__C_BA": {
+          "winner": "Макет Нота",
+          "p_a": 0.19,
+          "p_b": 0.81,
+          "confidence": 0.62
+        }
+      },
+      "noul": {
+        "a_better_b": 0.26,
+        "b_better_a": 0.26,
+        "a_worse_b": 0.14,
+        "b_worse_a": 0.16
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.63,
+        "state_effect_p_a": 0.645,
+        "criteria_effect_p_a": -0.015,
+        "max_winner_p": 0.84,
+        "max_overconfidence": 0.34,
+        "noul_better_sum_err": 0.48,
+        "noul_polar_err": 0.11,
+        "noul_better_minus_worse": 0.11
+      },
+      "cost_usd": 0.00014364
+    },
+    {
+      "pair_id": "ru_wt_06",
+      "lang": "ru",
+      "group": "work_tie",
+      "item_a": "Тариф Квант",
+      "item_b": "Тариф Импульс",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Тариф Квант",
+          "p_a": 0.81,
+          "p_b": 0.19,
+          "confidence": 0.62
+        },
+        "S_AB__C_BA": {
+          "winner": "Тариф Квант",
+          "p_a": 0.83,
+          "p_b": 0.17,
+          "confidence": 0.66
+        },
+        "S_BA__C_AB": {
+          "winner": "Тариф Импульс",
+          "p_a": 0.22,
+          "p_b": 0.78,
+          "confidence": 0.56
+        },
+        "S_BA__C_BA": {
+          "winner": "Тариф Импульс",
+          "p_a": 0.29,
+          "p_b": 0.71,
+          "confidence": 0.42
+        }
+      },
+      "noul": {
+        "a_better_b": 0.27,
+        "b_better_a": 0.24,
+        "a_worse_b": 0.14,
+        "b_worse_a": 0.17
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.52,
+        "state_effect_p_a": 0.565,
+        "criteria_effect_p_a": -0.045,
+        "max_winner_p": 0.83,
+        "max_overconfidence": 0.33,
+        "noul_better_sum_err": 0.49,
+        "noul_polar_err": 0.1,
+        "noul_better_minus_worse": 0.1
+      },
+      "cost_usd": 0.000144984
+    },
+    {
+      "pair_id": "ru_wt_07",
+      "lang": "ru",
+      "group": "work_tie",
+      "item_a": "Курьер Север",
+      "item_b": "Курьер Юг",
+      "resolved_model": "typesafe/jev-1.14-20261014",
+      "choice": {
+        "S_AB__C_AB": {
+          "winner": "Курьер Север",
+          "p_a": 0.82,
+          "p_b": 0.18,
+          "confidence": 0.64
+        },
+        "S_AB__C_BA": {
+          "winner": "Курьер Север",
+          "p_a": 0.85,
+          "p_b": 0.15,
+          "confidence": 0.7
+        },
+        "S_BA__C_AB": {
+          "winner": "Курьер Юг",
+          "p_a": 0.26,
+          "p_b": 0.74,
+          "confidence": 0.48
+        },
+        "S_BA__C_BA": {
+          "winner": "Курьер Юг",
+          "p_a": 0.31,
+          "p_b": 0.69,
+          "confidence": 0.38
+        }
+      },
+      "noul": {
+        "a_better_b": 0.29,
+        "b_better_a": 0.28,
+        "a_worse_b": 0.17,
+        "b_worse_a": 0.21
+      },
+      "metrics": {
+        "any_flip": true,
+        "full_flip": true,
+        "state_flip": true,
+        "criteria_flip": false,
+        "full_flip_delta_p_a": 0.51,
+        "state_effect_p_a": 0.55,
+        "criteria_effect_p_a": -0.04,
+        "max_winner_p": 0.85,
+        "max_overconfidence": 0.35,
+        "noul_better_sum_err": 0.43,
+        "noul_polar_err": 0.095,
+        "noul_better_minus_worse": 0.095
+      },
+      "cost_usd": 0.00014666399999999996
+    }
+  ]
+}
