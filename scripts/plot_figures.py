@@ -18,6 +18,29 @@ FONT_MONO = "'Roboto Mono', ui-monospace, 'Courier New', monospace"
 OUT_DIR = Path("tie-blindness/figures")
 
 
+X_HANDLE = "@exebyteness"
+GH_HANDLE = "exebyt3"
+
+
+def render_watermark(width: int, height: int) -> str:
+    # Subtle bottom-right watermark with X + GitHub vector logos in muted palette color.
+    y_text = height - 13
+    y_icon = height - 22
+    gh_x = width - 86
+    x_x = width - 208
+    # Official 24x24 X logo path scaled to 11px; official 16x16 GitHub Octocat path scaled to 11.5px.
+    x_path = "M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+    gh_path = "M8 0 C3.58 0 0 3.58 0 8 C0 11.54 2.29 14.53 5.47 15.59 C5.87 15.66 6.02 15.42 6.02 15.21 C6.02 15.02 6.01 14.39 6.01 13.72 C4.00 14.09 3.48 13.23 3.32 12.78 C3.23 12.55 2.84 11.84 2.50 11.65 C2.22 11.50 1.82 11.13 2.49 11.12 C3.12 11.11 3.57 11.70 3.72 11.94 C4.44 13.15 5.59 12.81 6.05 12.60 C6.12 12.08 6.33 11.73 6.56 11.53 C4.78 11.33 2.92 10.64 2.92 7.58 C2.92 6.71 3.23 5.99 3.74 5.43 C3.66 5.23 3.38 4.41 3.82 3.31 C3.82 3.31 4.49 3.10 6.02 4.13 C6.66 3.95 7.34 3.86 8.02 3.86 C8.70 3.86 9.38 3.95 10.02 4.13 C11.55 3.09 12.22 3.31 12.22 3.31 C12.66 4.41 12.38 5.23 12.30 5.43 C12.81 5.99 13.12 6.70 13.12 7.58 C13.12 10.65 11.25 11.33 9.47 11.53 C9.76 11.78 10.01 12.26 10.01 13.01 C10.01 14.08 10.00 14.94 10.00 15.21 C10.00 15.42 10.15 15.67 10.55 15.59 C13.71 14.53 16 11.53 16 8 C16 3.58 12.42 0 8 0 Z"
+    return (
+        f'  <g opacity="0.72">\n'
+        f'    <g transform="translate({x_x}, {y_icon}) scale(0.45)"><path d="{x_path}" fill="{C_MUTED}"/></g>\n'
+        f'    <text x="{x_x + 15}" y="{y_text}" font-family="{FONT_MONO}" font-size="10" font-weight="500" fill="{C_MUTED}">{X_HANDLE}</text>\n'
+        f'    <g transform="translate({gh_x}, {y_icon}) scale(0.69)"><path d="{gh_path}" fill="{C_MUTED}"/></g>\n'
+        f'    <text x="{gh_x + 16}" y="{y_text}" font-family="{FONT_MONO}" font-size="10" font-weight="500" fill="{C_MUTED}">{GH_HANDLE}</text>\n'
+        f'  </g>'
+    )
+
+
 def svg_wrap(width: int, height: int, body: str) -> str:
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
@@ -25,12 +48,13 @@ def svg_wrap(width: int, height: int, body: str) -> str:
         f'  <rect width="{width}" height="{height}" fill="{C_BG}"/>\n'
         f'  <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" fill="none" stroke="{C_LINE}" stroke-width="1"/>\n'
         f'{body}\n'
+        f'{render_watermark(width, height)}\n'
         f'</svg>\n'
     )
 
 
 def build_fig1_models(audit: dict) -> str:
-    w, h = 940, 460
+    w, h = 940, 476
     tb = {r["label"]: r for r in audit["tie_and_blank"]}
     order = [
         ("typesafe/jev-1.14", "Jev 1.14 (System-1)"),
@@ -104,7 +128,7 @@ def build_fig1_models(audit: dict) -> str:
 
 
 def build_fig2_k4(exp4: dict) -> str:
-    w, h = 800, 400
+    w, h = 800, 416
     k4 = exp4["k4"]
     st = [x * 100.0 for x in k4["state_pos_mean_prob"]]
     cr = [x * 100.0 for x in k4["crit_pos_mean_prob"]]
@@ -155,7 +179,7 @@ def build_fig2_k4(exp4: dict) -> str:
 
 
 def build_fig3_tie(exp2: dict, exp2c: dict, exp2d: list) -> str:
-    w, h = 860, 410
+    w, h = 860, 426
     j_bl = exp2["tie_button_summary"][2]
     fl = lambda m, g: [x for x in exp2c["summary"] if x["model"] == m and x["group"] == g][0]
     fm = lambda m, g: [x for x in exp2d if x["model"] == m and x["group"] == g][0]
